@@ -1,0 +1,1118 @@
+DB00002	After administration of a 400 mg/m<sup>2</sup> initial dose followed by a 250 mg/m<sup>2</sup> weekly dose, the mean half-life for cetuximab was approximately 112 hours, with a range of 63 to 230 hours.[L30448]
+DB00005	Etanercept has a mean half-life of elimination of 102 hours in RA patients.[L14862] Population models have shown a mean half-life of 68 hours in healthy adults and 70.7-94.8 hours in pediatric JIA patients.[A215657,A215357]
+DB00006	* Normal renal function: 25 min (in normal conditions) * Creatinine clearance 10-29mL/min: 57min * Dialysis-dependant patients: 3.5h
+DB00007	Leuprolide has a terminal elimination half-life of approximately three hours.[L10310, L13781, L13784, L13787, L13790, L13814, L34415]
+DB00008	The mean terminal half-life of peginterferon alfa-2a is 164 in a range of 84-353 hours [FDA Label].
+DB00009	Alteplase has an initial half-life of less than 5 minutes in patients with acute myocardial infarction (AMI). The dominant initial plasma half-life of the 3-hour and the accelerated regimens for AMI are similar.[L43125]
+DB00014	4-5 hours
+DB00016	**Healthy volunteers:** The half life is approximately 4 hours in healthy volunteers receiving an intravenous injection [F85]. A half-life of approximately 6 hours has been reported in children [F85]. **Adult and paediatric patients with CRF:** The elimination half life following intravenous administration ranges from 4 to 13 hours, which is about 20% longer in CRF patients than that in healthy subjects. The half life is reported to be similar between adult patients receiving or not receiving dialysis [FDA Label]. **Cancer patients receiving cyclic chemotherapy:** Following subcutaneous administration, the average half life is 40 hours with range of 16 to 67 hours [FDA Label].
+DB00019	The serum half-life of Pegfilgrastim is highly variable depending on the absolute neutrophil count, with the range of 15 to 80 hours following subcutaneous administration. The median serum half-life of 42 hours.[A187607,L9746]
+DB00026	In patients with rheumatoid arthritis (RA), the terminal half-life of anakinra ranged from 4 to 6 hours. In patients with neonatal-onset multisystem inflammatory disease (NOMID), the median half-life of anakinra was 5.7 h (range=3.1-28.2, n=12).[L35415]
+DB00028	>20 hours (mammalian reticulocytes, in vitro).
+DB00030	Systemic insulin disposition (apparent terminal half-life) following oral inhalation of 4 to 48 units of human insulin was 120-206 minutes.
+DB00031	1.9 hours (mammalian reticulocytes, in vitro) >20 hours (yeast, in vivo) >10 hours (Escherichia coli, in vivo)
+DB00035	Following an intranasal dose of 1.66 mcg of desmopressin, the median apparent terminal half-life was 2.8 hours [FDA Label]. Terminal half-life significantly increased from 3 hours in normal healthy patients to 9 hours in patients with severe renal impairment [FDA Label]. The oral terminal half life of desmopressin ranges from 2 to 3.11 hours [L1184].
+DB00040	The half life of glucagon is 26 minutes for an intramuscular dose.[L7634] The half life of glucagon nasal powder is approximately 35 minutes.[L7643] The half life of glucagon by a subcutaneous auto-injector or pre-filled syringe is 32 minutes.[L8519]
+DB00043	In asthma patients, the serum elimination half-life averaged 26 days. In CSU patients, at steady state, based on population pharmacokinetics, omalizumab serum elimination half-life averaged 24 days.[L50477]
+DB00044	Biphasic; terminal half-life is approximately 18 hours.
+DB00046	After subcutaneous administration of insulin lispro, the t<sub>1/2</sub> is shorter than that of regular human insulin (1 versus 1.5 hours, respectively).[L47616] For intravenous administration, insulin lispro demonstrated a mean t<sub>1/2</sub> of 0.85 hours (51 minutes) and 0.92 hours (55 minutes), respectively for 0.1 unit/kg and 0.2 unit/kg doses, and regular human insulin mean t1/2 was 0.79 hours (47 minutes) and 1.28 hours (77 minutes), respectively for 0.1 unit/kg and 0.2 unit/kg doses.[L47616]
+DB00050	~62.8 hours
+DB00051	The mean terminal half-life was approximately 2 weeks, ranging from 10 to 20 days across studies.[L35370]
+DB00053	3.6-10.4 min
+DB00059	The mean elimination half-life of pegaspargase was approximately 5.8 days after a single intramuscular dose, and 5.3 days after a single intravenous dose.[L44667]
+DB00060	10 hrs
+DB00065	The median terminal half-life of infliximab is 7.7 to 9.5 days. The data is based on a pharmacokinetic study in patients with Crohn's disease, plaque psoriasis and rheumatoid arthritis receiving a single dose of infliximab [FDA Label].
+DB00066	Circulation half life of 3-4 hours, elimination half life of 35-40 hours
+DB00067	Vasopressin administered at 0.01-0.1 U/min has an apparent t<sub>1/2</sub> of ≤10 minutes,[L31413] although half-lives of up to 44 minutes have been reported in the literature.
+DB00072	The terminal half-life is approximately 28 days,[A40276] but may decrease with lower doses - at the 10mg and 500mg doses, half-lives averaged approximately 1.7 and 12 days, respectively.[L6214]
+DB00073	In patients with non-Hodgkin's lymphoma (NHL) treated with rituximab once a week or once every three weeks (n=298), the median terminal elimination half-life was 22 days (range of 6.1-52 days).[L26641] In patients with chronic lymphocytic leukemia (CLL) treated with rituximab (n=21), the estimated median terminal half-life was 32 days (range of 14-62 days).[L26641] Based on a pharmacokinetic analysis that included 2005 patients with rheumatoid arthritis (RA), the mean terminal elimination half-life of rituximab is 18.0 days.[L26641] In pediatric patients (6-17 years old) with granulomatosis with polyangiitis (GPA) or microscopic polyangiitis (MPA) given four doses of 375 mg/m<sup>2</sup> of rituximab intravenously once a week, the terminal half-life was 22 days (range from 11 to 42 days). In adult patients given the same dose, the terminal half-life was 25 days (range from 11 to 52 days).[L26641] In patients with pemphigus vulgaris given an intravenous infusion of 1000 mg of rituximab, the terminal half-life was 21.1 days (range from 9.3 to 36.2 days) in the first infusion cycle (days 1 and 15), and 26.2 days (range from 16.4 to 42.8 days) in the second infusion cycle (days 168 and 182).[L26641]
+DB00074	7.2 +/- 3.2 days (adults)
+DB00080	Daptomycin has a relatively long half-life, with ranges of 7.5-9 hours depending on dosing schemes and dose strength.[A231449, L32534] The half-life lengthens in patients with increasing renal impairment, being 27.83 ± 14.85 hours in patients with creatinine clearance <30 mL/min, 30.51 ± 6.51 hours in hemodialysis patients, and 27.56 ± 4.53 hours in continuous ambulatory peritoneal dialysis (CAPD) patients. Daptomycin half-life also tends to decrease with decreasing age.[L32534]
+DB00082	~6 days
+DB00083	There is no readily available data about the pharmacokinetics of botulinum toxin in humans.[L32494] The elimination half-life for non-metabolized botulinum toxin in blood and serum ranged from 230 to 260 min in a pharmacokinetic study of rats and mice.[A231854]
+DB00085	Pancrelipase acts locally in the GI tract and it is not absorbed in any significant amount thus, the elimination half-life is not relevant.[L2521]
+DB00087	The elimination half-life was approximately 2 weeks and was comparable between courses. The serum concentrations were generally undetectable (<60 ng/mL) within approximately 30 days following each treatment course.[L43397]
+DB00090	1.5-3.6 hrs
+DB00091	The half-life of cyclosporine is biphasic and very variable on different conditions but it is reported in general to last 19 hours.[A174088] Prescribing information also states a terminal half-life of approximately 19 hours, but with a range between 10 to 27 hours.[L3002]
+DB00098	2-3 days, may increase after multiple doses administration
+DB00099	After intravenous administration, the elimination half-life of filgrastim was approximately 3.5 hours in both normal subjects and patients with cancer. Single parenteral doses or daily intravenous doses‚ over a 14-day period‚ resulted in comparable half-lives. The half-lives were similar for intravenous administration (231 minutes‚ following doses of 34.5 mcg/kg) and for subcutaneous administration (210 minutes‚ following filgrastim dosages of 3.45 mcg/kg).[L40714]
+DB00103	agalsidase beta has a half like of 67 ± 12 min for a 1 mg/kg dose with a mean infusion length of 115 minutes.[L16383]
+DB00104	After a subcutaneous dose, the plasma half-life is estimated to be 0.2 hours. The average elimination half-lives for subcutaneous and oral administration ranged from 2.3 - 2.7 hours and did not differ significantly.[L14528] One pharmacokinetic study revealed a plasma half-life ranging from 72-113 minutes.[A214721]
+DB00105	The elimination half-life following both intramuscular and subcutaneous injections was approximately 2 to 3 hours. The elimination half-life was approximately 2 hours following intravenous injection.
+DB00107	The plasma half-life of oxytocin ranges from 1-6 minutes. The half-life is decreased in late pregnancy and during lactation.[L31433]
+DB00108	Following the repeat intravenous administration of a 300 mg dose of natalizumab in patients with multiple sclerosis, the mean ± SD half-life was 11 ± 4 days. In patients with Crohn's Disease, it was 10 ± 7 days.[L48031]
+DB00110	18-20 days (in adults)
+DB00112	The half-life of bevacizumab is estimated to be 20 days (range of 11-50 days).[L12648,A192921]
+DB00115	Approximately 6 days (400 days in the liver) [F3739].
+DB00126	16 days (3.4 hours in people who have excess levels of vitamin C)
+DB00136	After administration of single oral doses, the elimination half life was 5-8 hours [FDA Label].
+DB00140	66-84 minutes
+DB00148	3 hours
+DB00153	Ergocalciferol can be found circulation for 1-2 days. This quick turnover is presented due to hepatic conversion and uptake by fat and muscle cells where it is transformed to the active form.[T577]
+DB00162	1.9 hours
+DB00163	44 hours in premature neonates given a 20mg/kg intramuscular injection[A176113]. 12 minutes in intravenous injection of intestinal lymph[A176363].
+DB00165	The total adult body pool consists of 16 to 25 mg of pyridoxine. Its half-life appears to be 15 to 20 days.
+DB00169	At this time, there have been resources that document the half-life of cholecalciferol as being about 50 days [T527] while other sources have noted that the half-life of calcitriol (1,25-dihydroxyvitamin D3) is approximately 15 hours while that of calcidiol (25-hydroxyvitamin D3) is about 15 days [L1782]. Moreover, it appears that the half-lives of any particular administration of vitamin d can vary due to variations in vitamin d binding protein concentrations and genotype in particular individuals [A32185].
+DB00175	The reported elimination half-life of pravastatin is reported to be of 1.8 hours.[A34502]
+DB00176	15.6 hours [FDA Label].
+DB00177	After intravenous (IV) administration, valsartan demonstrates bi-exponential decay kinetics, with an average elimination half-life of about 6 hours.[L11305]
+DB00178	Plasma concentrations of ramiprilat decline in a triphasic manner.[FDA Label] Initial rapid decline represents distribution into tissues and has a half life of 2-4 hours. The half life of the apparent elimination phase is 9-18 hours, which is thought to represent clearance of free drug. The half-life of the terminal elimination phase is > 50 hours and thought to represent clearance of drug bound to ACE due to its slow dissociation. The half life of ramiprilat after multiple daily doses (MDDs) is dose-dependent, ranging from 13-17 hours with 5-10 mg MDDs to 27-36 hours for 2.5 mg MDDs.
+DB00181	The half-life is 2-6 hours after oral administration and 1-5 hours following intrathecal administration.[A245338] The apparent elimination half-life of baclofen oral suspension or granules is about 5.6 hours.[L40134]
+DB00182	The half-life of amphetamine highly depends on the isomer. For d-amphetamine, the reported half-life is of approximately 9-11 hours while for l-amphetamine the half-life is reported to be of 11-14 hours. The urine pH can modify this pharmacokinetic parameter which can vary from 7 hours in acid urine to 34 hours for alkaline urine.[A174292]
+DB00184	Cotinine has a half life of 15-20 hours, while nicotine has a half life of 1-3 hours
+DB00186	When administered parentally, the registered half-life of lorazepam is of 14 hours.[T385] Following the administration of 1 mg of lorazepam in healthy adult male volunteers and using a multi-doses equation based on a one-compartment model, the average elimination half-life of lorazepam was estimated to be 11 hours and 8 hours for sublingual and oral doses respectively.[A251115] The absorption half-life was calculated to be 55 minutes for oral doses and 15 minutes for sublingual doses.[A251115]
+DB00187	Rapid distribution half-life of about 2 minutes and an elimination half-life of about 9 minutes. The acid metabolite has an elimination half-life of about 3.7 hours.
+DB00188	The mean elimination half-life of bortezomib ranged from 40 to 193 hours following a multiple dosing regimen at a 1 mg/m<sup>2</sup> dose. The half-life ranged from 76 to 108 hours after multiple dosing of 1.3 mg/m<sup>2</sup> bortezomib.[L14177]
+DB00190	The reported half-life of carbidopa is of approximately 107 minutes.[A173944]
+DB00193	Tramadol reported a half-life of 5-6 hours while the M1 metabolite presents a half-life of 8 hours.[A173980]
+DB00195	14-22 hours
+DB00196	The terminal elimination half-life in the plasma is approximately 30 hours (range: 20-50 hours) after oral administration.[L11043] The long plasma elimination half-life supports a single-dose therapy for vaginal candidiasis, once daily and once weekly dosing for other indications.[L11034] Patients with renal failure may require dosage adjustment, and half-life can be significantly increased in these patients.[A178792]
+DB00198	Plasma concentrations of oseltamivir declined with a half-life of 1 to 3 hours in most subjects after oral administration, although plasma concentrations of oseltamivir carboxylate declined with a half-life of 6 to 10 hours in most subjects after oral administration.[F3094, F3097]
+DB00199	The elimination half-life of oral erythromycin was 3.5 hours according to one study[A174451] and ranged between 2.4-3.1 hours in another study.[A180598] Repetitive dosing of erythromycin leads to increased elimination half-life.[A180601]
+DB00200	Approximately 6 days (peak plasma concentration after 8-12 hours from oral administration)
+DB00201	In an average-sized adult or child above the age of 9, the half-life of caffeine is approximately 5 hours. Various characteristics and conditions can alter caffeine half-life. It can be reduced by up to 50% in smokers. Pregnant women show an increased half-life of 15 hours or higher, especially in the third trimester. The half-life in newborns is prolonged to about 8 hours at full-term and 100 hours in premature infants, likely due to reduced ability to metabolize it. Liver disease or drugs that inhibit CYP1A2 can increase caffeine half-life.[T716,T722]
+DB00202	The mean half-life of elimination following intravenous administration is 47 seconds.[A233225]
+DB00203	The terminal phase half-life observed for sildenafil is approximately 3 to 5 hours [F3850, F3853, F3856, F3859, F3883, F3886, L5611, L5614].
+DB00207	Terminal elimination half-life: 68 hours [FDA label]
+DB00209	The half-life of trospium in patients receiving the extended-release formulation is approximately 35 hours,[L36823] whereas the half-life of immediate-release trospium is approximately 6 hours.[L51629]
+DB00211	The metabolites display a half-life of about 3 to 4 hours.
+DB00213	About 1 hour[F3202]
+DB00215	The mean terminal half-life of citalopram is about 35 hours.[L8126]
+DB00216	The terminal elimination half-life of eletriptan is approximately 4 hours.
+DB00218	11.5-15.6 hours (single dose, oral)
+DB00220	The terminal half-life in plasma was typically 3.5 to 5 hours.[L36485]
+DB00222	The elimination half-life of glimepiride is approximately 5 to 8 hours,[A177715] which can increase up to 9 hours following multiple doses.[A177709]
+DB00225	The mean distribution and elimination half-lives (reported as mean ± SD) were calculated to be of 3.7 ± 2.7 minutes and 77.8 ± 16 minutes, respectively.[L49881]
+DB00227	Lovastatin half-life is reported to be of 13.37 hours.[F4664] The elimination half-life of the hydroxy acid form of lovastatin is reported to be of 0.7-3 hours.[A174583]
+DB00230	The elimination half life of pregabalin is 6.3 hours.[L7066]
+DB00231	The terminal half-life determined for temazepam is recorded as being between 3.5-18 hours, with a mean of 9 hours [F3718, L5539].
+DB00235	Milrinone administered intravenously to congestive heart failure patients had a mean terminal elimination half-life of 2.3 hours (injections between 12.5-125 μg/kg) and 2.4 hours (infusions between 0.2-0.7 μg/kg/min.[L31483]
+DB00242	Cladribine plasma concentration after intravenous administration declines multi-exponentially with an average half-life of 6.7 +/- 2.5 hours.[L50693] Following oral administration, the terminal half-life is approximately one day.[L50688] The intracellular half-life is 15 hours for Cd-AMP and 10 hours for Cd-ATP.[L50688]
+DB00243	The apparent terminal half-life of ranolazine is 7 hours.[A175030,L3580]
+DB00244	For the delayed-release formulation, after intravenous administration, the elimination half-life of mesalamine is reported to be approximately 40 minutes. After oral dosing, the median terminal half life values for mesalamine are usually about 25 hours, but are variable, ranging from 1.5 to 296 hours. There is a large inter-subject and intra-subject variability in the plasma concentrations of mesalamine and N-acetyl-5-aminosalicylic acid and in their terminal half-lives following the administration of mesalazine.[L36275] For the extended-release formulation, following single and multiple doses of mesalazine, the mean half-lives were 9 to 10 hours for 5-ASA, and 12 to 14 hours for N-Ac-5-ASA.[L44196] The mean elimination half-life was 5 hours (CV=73%) for 5-ASA and 5 hours (CV=63%) for N-acetyl-5-ASA in patients taking 500 mg mesalazine as a rectal suppository every 8 hours for 6 days.[L36280] For the rectal enema suspension formulation, the elimination half-life was 0.5 to 1.5 hours for 5-ASA and 5 to 10 hours for N-acetyl-5-ASA.[L40978]
+DB00245	The elimination half-life of benztropine is very variable and it is reported to be of around 36 hours.[F3682]
+DB00246	The half life of ziprasidone is 6-7 hours.[A174562]
+DB00248	The elimination half-life is estimated from urinary data of 12 healthy subjects to range between 63 to 69 hours.
+DB00250	28 hours (range 10-50 hours)
+DB00252	Oral administration: The half-life of phenytoin ranges from 7 to 42 hours, and is 22 hours on average.[A189282,L9362] Intravenous administration: The half-life of phenytoin ranges from 10-15 hours.[L10941]
+DB00254	There is limited information available.
+DB00260	Half-life in patients with normal renal function is 10 hours, and is prolonged in patients with impaired renal function.
+DB00264	The immediate release formulations of metoprolol present a half-life of about 3-7 hours.[A175141]
+DB00268	Approximately 6 hours [FDA label], [A37840].
+DB00273	The elimination half-life is reported to be in the range of 19-23 hours.[A175246] If topiramate is given with enzyme-inducers, the half-life can be reduced to 12-15 hours because of increased metabolism.[A175246]
+DB00275	The mean plasma olmesartan half-life is reported to be from 10-15 hours after multiple oral administration.[A175330]
+DB00276	8-9 hours
+DB00277	8 hours
+DB00278	39 and 51 minutes
+DB00279	The half-life of liothyronine is reported to be between 1 and 2 days.[T460]
+DB00281	The elimination half-life of lidocaine hydrochloride following an intravenous bolus injection is typically 1.5 to 2.0 hours [F4349]. Because of the rapid rate at which lidocaine hydrochloride is metabolized, any condition that affects liver function may alter lidocaine HCl kinetics [F4349]. The half-life may be prolonged two-fold or more in patients with liver dysfunction [F4349].
+DB00282	The mean elimination half life of pamidronate is 28±7 hours.[L13838]
+DB00284	In healthy volunteers, the plasma elimination half-life of acarbose is approximately 2 hours.[L31628]
+DB00285	The apparent elimination half-life is 5 ± 2 hours for venlafaxine and 11 ± 2 hours for ODV.[L43030]
+DB00286	The median half-life of the conjugated estrogens is reported to be of 17 hours.[A175552]
+DB00287	The terminal elimination half-life of travoprost free acid was estimated from fourteen subjects and ranged from 17 minutes to 86 minutes with the mean half-life of 45 minutes.[L49434]
+DB00289	The reported half-life depends on the CYP2D6 genetic polymorphisms of the individual and can range from 3 to 5.6 hours.[A175669]
+DB00290	115 minutes
+DB00291	1.5 hours
+DB00292	75 minutes.
+DB00293	198 hours
+DB00294	The elimination half-life of etonogestrel is reported to be of 25 hours which indicates a reversible contraceptive effect.[L5695]
+DB00295	Morphine has a half life of 2-3 hours.[A176116]
+DB00296	The mean terminal half-life of ropivacaine is 1.8 ± 0.7 hours after intravascular administration and 4.2 ± 1 hour after epidural administration.[L42140]
+DB00297	2.7 hours in adults and 8.1 hours in neonates. Bupivacaine applied together with [meloxicam] for postsurgical analgesia had a median half-life of 15-17 hours, depending on dose and application site.[L34100]
+DB00300	When a single oral dose is given, the terminal elimination half-life is approximately 17 hours [FDA label].
+DB00301	0.75–1 hour
+DB00302	Following intravenous administration, the apparent elimination half-life is approximately 2 hours and the mean terminal half-life is approximately 11 hours.[L31858]
+DB00303	The mean plasma half-life was approximately four hours in healthy young adults and adolescents and approximately 2.5 hours in children three to 12 years of age.[L14339] The long half-life of ertapenem can be explained by its high protein binding.[A10372]
+DB00305	8-48 min
+DB00310	40-50 hours[FDA Label, A176327]
+DB00312	5 to 50 hours (dose dependent)
+DB00313	13-19 hours.[label] The half-life in neonates ranges from 10-67 hours while the half-life in pediatric patients under 2 months of age ranges from 7-13 hours.
+DB00315	Zolmitriptan has a mean elimination half-life of approximately three hours following oral or nasal administration. Its active N-desmethyl metabolite has a slightly longer (approximately 3.5 hours) half-life.[L12978, A198759]
+DB00316	The half-life for adults is 2.5 h after an intravenous dose of 15 mg/kg.[L4396] After an overdose, the half-life can range from 4 to 8 hours depending on the severity of injury to the liver, as it heavily metabolizes acetaminophen.[A35815]
+DB00317	48 hours [IV administration]
+DB00318	Plasma half-lives of codeine and its metabolites have been reported to be approximately 3 hours [FDA label].
+DB00319	36-72 minutes
+DB00320	DHE exhibits a biphasic elimination with half lives of 0.7-1 h and 10-13 h. [A239234]
+DB00321	The elimination half-life (t1⁄2 β) amitriptyline after peroral administration is about 25 hours (24.65 ± 6.31 hours; range 16.49-40.36 hours) [FDA Label].
+DB00327	The half-life of hydromorphone immediate-release is of 2-3 hour while the extended release can range from 8-15 hours.[A176468]
+DB00328	Indometacin disposition from the plasma is reported to be biphasic, with a half-life of 1 hour during the initial phase and 2.6–11.2 hours during the second phase.[A177949] Interindividual and intraindividual variations are possible due to the extensive and sporadic nature of the enterohepatic recycling and biliary discharge of the drug.[A177874,A177949] The mean half-life of oral indomethacin is estimated to be about 4.5 hours.[L6778] The disposition of intravenous indometacin in preterm neonates was shown to vary across premature infants. In neonates older than 7 days, the mean plasma half-life of intravenous indometacin was approximately 20 hours, ranging from 15 hours in infants weighing more than 1000 g and 21 hours in infants weighing less than 1000 g.[L10553]
+DB00330	Ethambutol has a half life of 3.3 hours in patients with normal renal function.[L31748] In patients with renal failure, the half life could be 7 hours or longer.[L31748]
+DB00331	The plasma elimination half-life of metformin is 6.2 hours in the plasma.[L40243] The elimination half-life in the blood is approximately 17.6 hours, suggesting that the erythrocyte mass may be a compartment of distribution.[L40243]
+DB00332	Ipratropium presents a short half-life of about 1.6 hours.[A176945]
+DB00333	Due to interindividual differences in pharmacokinetics, estimates of methadone's half-life have ranged from 15–207 hours[A183995] with official monographs listing it between 7-59 hours.[F4685,F4688,F4691]
+DB00334	Olanzapine presents a half-life ranging between 21 to 54 hours with an average half-life of 30 hours.[A177014]
+DB00335	6-7 hrs.[label]
+DB00338	0.5-1 hour (healthy subjects, delayed-release capsule) [FDA label] Approximately 3 hours (hepatic impairment) [FDA label]
+DB00341	Plasma elimination half-life is 8.3 hours [FDA label].
+DB00343	The plasma elimination half-life is approximately 3.0 to 4.5 hours following single and multiple oral doses. The half-life may slightly increase with dose and the extent of hepatic impairment.[L10556] The apparent elimination half-life for diltiazem as extended-release tablets after single or multiple dosing is 6 to 9 hours.[L10556] The plasma elimination half-life is approximately 3.4 hours following administration of a single intravenous injection.[L6292] The elimination half-lives of pharmacologically active metabolites are longer than that of diltiazem.[A178516]
+DB00346	The apparent elimination half-life of alfuzosin after oral administration is about 10 hours.[L9251] The terminal half-life is 3-5 hours.[L31638]
+DB00348	The arithmetic mean (SD) terminal half-life of nitisinone is 59.3 (±8.9) hours in healthy subjects.
+DB00349	The estimated mean elimination half-lives (t½) of clobazam and N-desmethylclobazam were 36-42 hours and 71-82 hours, respectively.[L44888]
+DB00350	4.2 hours
+DB00351	34 hours
+DB00355	The serum half-life of aztreonam averaged 1.7 hours (1.5 to 2.0) in subjects with normal renal function, independent of the dose. In elderly patients and in patients with impaired renal function, the mean serum half-life of aztreonam increased (4.7 to 6 hours and 2.1 hours, respectively).
+DB00361	The terminal phase half-life averaged 27.7 to 43.6 hours; the mean plasma clearances ranged from 0.97 to 1.26 L/hr/kg [A32354].
+DB00363	The mean elimination half-life of clozapine after a single 75 mg dose was 8 hours (range: 4 to 12 hours), compared to a mean elimination half-life of 12 hours (range: 4 to 66 hours), after achieving a steady state with 100 mg twice daily dosing.[L905] A comparison of single-dose and multiple-dose administration of clozapine demonstrated that the elimination half-life increased significantly after multiple dosing relative to that after single-dose administration, suggesting the possibility of concentration-dependent pharmacokinetics.[L905]
+DB00364	The half-life is not known. In animals, the elimination half-life of the sucrose component of this drug is from 6-20 h [F4537].
+DB00366	10 hours
+DB00367	The elimination half-life of a 0.75 mg dose of 1.5 mg of levonorgestrel ranges between 20-60 hours post-administration.[A181976] A pharmacokinetic study of women with a normal BMI and BMI over revealed an elimination half-life of 29.7 h and 41.0-46.4 hours, respectively.[A181985] Another pharmacokinetic study revealed a mean elimination half-life of 24.4 hours after a 0.75 mg dose of levonorgestrel was administered to 16 patients.[A181979]
+DB00369	2.4 to 3.2 hours
+DB00370	20-40 hours [FDA label, A177826]
+DB00373	Timolol half-life was measured at 2.9 ± 0.3 h hours in a clinical study of healthy volunteers.[A179560]
+DB00374	The terminal elimination half-life of treprostinil is approximately 4 hours, following a two-compartment model.[L41855,L41860]
+DB00375	Colestipol is not absorbed into the systemic circulation nor is it hydrolyzed by any digestive enzymes [FDA Label, L6115, F4555, F4567]. Its action is ultimately limited to the lumen of the gastrointestinal tract, where it is eventually passed into the feces [FDA Label, L6115, F4555, F4567].
+DB00381	The terminal elimination half-life of about 30–50 hours [FDA label]. Plasma elimination half-life is 56 hours in patients with impaired hepatic function, titrate slowly when administering this drug to patients with severe hepatic impairment [FDA label].
+DB00384	The half-life of the drug in plasma ranges from 1.5 to 2 hours.[L6193] In a pharmacokinetic study involving healthy volunteers, the terminal half-lives for triamterene and 4′-hydroxytriamterene sulfate were 255 ± 42 and 188 ± 70 minutes, respectively, after intravenous infusion of the parent drug.[A577,L6163]
+DB00388	Intravenous phenylephrine has an effective half life of 5 minutes and an elimination half life of 2.5 hours.[A187379,L9416,L9410]
+DB00390	Digoxin has a half-life of 1.5-2 days in healthy subjects.[L9143] The half-life in patients who do not pass urine, usually due to renal failure, is prolonged to 3.5-5 days. Since most of the drug is distributed extravascularly, dialysis and exchange transfusion are not optimal methods for the removal of digoxin.[L9143]
+DB00393	1.7-9 hours
+DB00394	Following intravenous administration, the half life of beclomethasone dipropionate was 0.5 hours while the half life of the active metabolite 17-BMP was 2.7 hours. Following oral and intranasal administration, the half life of 17-BMP was 8.8 and 5.7 hours, respectively.[A179839]
+DB00396	Absorption half-life is approximately 25-50 hours and an elimination half-life of 5-20 minutes (progesterone gel) [F3898]. Progesterone, administered orally, has a short serum half-life (approximately 5 minutes). It is rapidly metabolized to _17-hydroxyprogesterone_ during its first pass through the liver [A175657].
+DB00398	The mean elimination half-life of sorafenib was approximately 25 to 48 hours.[L9341]
+DB00399	Zoledronic acid has a terminal elimination half life of 146 hours.[L13712,L13715,L13721]
+DB00402	The half-life is 6.1 hours in healthy patients but is prolonged in various patients, including those with hepatic impairment, elderly patients, in addition to those taking CYP3A enzyme inhibiting drugs.[A179638,L6769]
+DB00404	Alprazolam has a mean plasma elimination half-life of 11.2 hours in healthy patients (range 6.3-26.9 hours).[L34783] The mean half-life is 16.3 hours (range 9.0-26.9 hours) in the elderly, 21.8 hours (range 9.9-40.4 hours) in obese patients, and 19.7 hours (range 5.8-65.3 hours) in patients with alcoholic liver disease.[L34783] The half-life is 25% higher in Asian patients compared to Caucasians.[L34783] Other studies have shown the half-life to be 9-16h.[A177925] The extended-release formulation has a half-life of 10.7-15.8 hours in healthy adult patients.[L34788]
+DB00405	25 hours
+DB00408	Oral-4 hours
+DB00410	In healthy male volunteers, the elimination half-life of mupirocin was about 20 to 40 minutes following intravenous administration. The elimination half-life of monic acid was about 30 to 80 minutes.[L6349]
+DB00412	3-4 hours (single oral dose, independent of dose)
+DB00413	About 8.5-12 hours [FDA label].
+DB00417	Upon oral administration, the half-life is about 30 minutes. It can last up to 4 hours in patients with renal impairment.[L6412]
+DB00421	The mean half-life of spironolactone is 1.4 hours. The mean half-life values of its metabolites, including canrenone, TMS, and HTMS are 16.5, 13.8, and 15 hours, respectively.[L44602]
+DB00422	Concerta: The half-life of methylphenidate in adults following oral administration of Concerta® was approximately 3.5 h.[F4474] Biphentin: Methylphenidate is eliminated from plasma with a mean half-life of 2.4 hours in children and 2.1 hours in adults.[F4480] Methylphenidate (immediate release): Methylphenidate is eliminated from the plasma with a mean half-life of 2.4 hours in children and 2.1 hours in adults.[F4483]
+DB00424	The half life of hyoscyamine is 3.5 hours.[L31548,L31553]
+DB00425	The average zolpidem elimination half-life was 2.6 and 2.5 hours, for the 5 and 10 mg tablets, respectively [FDA label].
+DB00426	10 hours
+DB00432	After administration of LONSURF 35 mg/m<sup>2</sup>, the mean elimination and steady-state half-life (t<sub>1/2</sub>) of trifluridine was 1.4 hours and 2.1 hours respectively.[L47676] For the ophthalmic formulation, the half-life is significantly shorter, approximately only 12 minutes.[L47671]
+DB00433	Following intravenous and single oral dose administration, the terminal elimination half live were 9 and 8 hours, respectively.[A179173]
+DB00435	2&ndash;6 seconds
+DB00437	The plasma half-life of allopurinol is 1-2 hours, due to its rapid renal clearance [FDA label].
+DB00438	Ceftazidime has an elimination half-life of 1.5-2.8 hours in healthy subjects.[A232935, L32935] As ceftazidime is primarily renally excreted, its half-life is significantly prolonged in patients with renal impairment.[L32935] In patients with creatinine clearance < 12 mL/min, the half-life is prolonged to between 14 and 30 hours.[A232935]
+DB00440	Trimethoprim half-life ranges from 8-10 hours, but may be prolonged in patients with renal dysfunction.[L11890]
+DB00441	Following intravenous infusions lasting less than 70 minutes, the terminal half-life ranged from 0.7 to 1.6 hours. Following infusions ranging from 70 to 285 minutes, the terminal half-life ranged from 4.1 to 10.6 hours.[L32960] Females tend to have longer half-lives than male patients. Gemcitabine triphosphate, the active metabolite of gemcitabine, can accumulate in circulating peripheral blood mononuclear cells. The terminal half-life of gemcitabine triphosphate, the active metabolite, from mononuclear cells ranges from 1.7 to 19.4 hours.[L32950]
+DB00442	After reaching peak concentration, entecavir plasma concentrations decreased in a bi-exponential manner with a terminal elimination half-life of approximately 128-149 hours. The phosphorylated metabolite has a half-life of 15 hours.
+DB00443	In a study that included Indian women of reproductive age, the half-life following a single intramuscular dose of betamethasone phosphate was 10.2 ± 2.5 hours.[A192420]
+DB00445	Half-lives for the alpha, beta, and gamma phases of about 3 minutes, 2.5 hours and 33 hours, respectively
+DB00448	One source reports the half life of lansoprazole to be 0.9 - 1.6 hours[A177053], while another source cites 0.9 - 2.1 hours[A174244]. The general consensus is that lansoprazole has a short half life and is approximately 2 hours or less. [FDA Label] These numbers may be misleading since it suggests that lansoprazole has a short duration of action when in practice, lansoprazole can effectively inhibit acid secretion for ~24 hours due to it's mechanism of action. [FDA Label]
+DB00451	T<sub>4</sub> half-life is 6 to 7 days. T<sub>3</sub> half-life is 1 to 2 days.[F4636]
+DB00454	Initial distribution phase (t<sub>1/2 &alpha;</sub>) = 2-11 minutes; terminal elimination phase (t<sub>1/2 &beta;</sub>) = 3-5 hours. In patients with hepatic dysfunction (e.g. liver cirrhosis or active viral hepatitis) the t<sub>1/2 &beta;</sub> is prolonged to 7-11 hours.
+DB00455	The elimination half life is approximately 10 hours for loratadine and 20 hours for descarboethoxyloratadine.[A176438]
+DB00457	The plasma half-life is about 2-3 hours [FDA label].
+DB00458	Imipramine has a mean half life of 12 h. Its active metabolite, desipramine has a mean half life of 22.5 h [A31907].
+DB00459	49 hours (range 33 to 96 hours)
+DB00461	6-MNA has a mean half-life of 24 hours with a range of 19-36 hours.[label]
+DB00465	Ketorolac tromethamine is administered as a racemic mixture, therefore the half-life of each enantiomer must be considered. The half life of the S-enantiomer is ~2.5 hours, while the half life of the R-enantiomer is ~5 hours. Based on this data, the S enantiomer is cleared about twice as fast as the R enantiomer.[L3674]
+DB00468	Approximately 18 hours
+DB00471	Studies have demonstrated that the mean plasma half-life of montelukast varies from 2.7 to 5.5 hours when observed in healthy young adults.[L6301,L6304,L6307,L6325,L6328,L6331]
+DB00472	The half life of fluoxetine is significant with the elimination half-life of the parent drug averaging 1-3 days after acute administration, and 4-6 days after chronic administration.[L7664] Further, the elimination half life of it's active metabolite, norfluoxetine, ranges from 4-16 days after both acute and chronic administration.[L7664] The half-life of fluoxetine should be considered when switching patients from fluoxetine to another antidepressant since marked accumulation occurs after chronic use.[L7664] Fluoxetine's long half-life may even be beneficial when discontinuing the drug since the risk of withdrawal is minimized.[L7721]
+DB00475	24-48 hours
+DB00476	Mean of 12 h with a range of 8-17.[label,A14807]
+DB00477	~ 30 hours
+DB00479	The plasma elimination half-life of amikacin is usually 2-3 hours in adults with normal renal function and is reported to range from 30-86 hours in adults with severe renal impairment.[Label]
+DB00480	In healthy subjects, the mean half-life of lenalidomide is three hours in the clinically relevant dose range (5–50 mg).[A228628] Half-life can range from three to five hours in patients with multiple myeloma, myelodysplastic syndromes, or mantle cell lymphoma.[L16028]
+DB00481	The average plasma elimination half-life of raloxifene ranges from 27 to 32 hours.[A4977,T28] The prolonged half-life has been attributed to the drug's reversible systemic metabolism and significant enterohepatic cycling.[A4977]
+DB00482	The effective half-life of celecoxib is approximately 11 hours when a single 200 mg dose is given to healthy subjects.[L3296,L7646] The terminal half-life of celecoxib varies because of its low solubility, which prolongs absorption.[L7646]
+DB00484	Following ocular administration of 0.2% brimonidine solution, the systemic half-life was approximately 3 hours.[label]
+DB00486	The plasma half-life (T1/2) values for nabilone and total radioactivity of identified and unidentified metabolites are about 2 and 35 hours, respectively.
+DB00489	The terminal elimination half life is 10-20 hours in healthy patients.[Label,A178483] In patients with a creatinine clearance >80mL/min, the half life is 17.5±0.97h.[A178483] In patients with a creatinine clearance 30-80mL/min, the half life is 22.7±6.4h.[A178483] In patients with a creatinine clearance 10-30mL/min, the half life is 64±27.2h.[A178483] In patients with a creatinine clearance <10mL/min, the half life is 97.9±57.3h.[A178483]
+DB00490	In a single-dose pharmacokinetic study of 14C-labeled buspirone, the average elimination half-life of unchanged buspirone following administration of single doses ranging from 10 to 40 mg was about 2 to 3 hours.[L4478]
+DB00492	12 hours
+DB00493	Approximately 1 hour.
+DB00494	0.4-0.7 hour
+DB00495	Elimination half life, HIV-infected patients, IV administration = 1.1 hours (range of 0.5 - 2.9 hours)
+DB00497	The apparent elimination half life of oxycodone is 3.2 hours for immediate release formulations and 4.5 hours for extended release formulations.[Label] Noroxycodone has a half life of 5.8 hours, oxymorphone has a half life of 8.8 hours, noroxymorphone has a half life of 9 hours.[A178639]
+DB00501	Cimetidine's half-life is estimated to be around 2 hours.[L30280]
+DB00502	Following oral administration, the half-life was found to be 14.5-36.7 hours. Following intramuscular injection, mean half-life was found to be 20.7 hours.[A32346]
+DB00512	Half-life in normal renal patients is approximately 6 hours (range 4 to 11 hours). In anephric patients, the average half-life of elimination is 7.5 days [FDA Label].
+DB00514	Dextromethorphan has a half life of 3-30 hours.[A215382]
+DB00515	Cisplatin decays monoexponentially with a half life of 20 to 30 minutes following administrations of 50 or 100 mg/m^2. Cisplatin has a plasma half-life of 30 minutes. The complexes between albumin and the platinum from cisplatin do not dissociate to a significant extent and are slowly eliminated with a minimum half-life of five days or more.
+DB00519	The elimination half lives of trandolapril and trandolaprilat are about 6 and 10 hours, respectively, but, similar to all ACE inhibitors, trandolaprilat also has a prolonged terminal elimination phase that involves a small fraction of administered drug. This likely represents drug binding to plasma and tissue ACE. The effective half life of elimination for trandolaprilat is 16-24 hours.
+DB00520	9-11 hours
+DB00524	Approximately 14 hours.
+DB00526	The decline of ultrafilterable platinum levels following oxaliplatin administration is triphasic with two distribution phases: t1/2α; 0.43 hours and t1/2β; 16.8 hours. This is followed by a long terminal elimination phase that lasts 391 hours (t1/2γ).[L47206]
+DB00529	3.3-6.8 hours
+DB00530	Median half-life of 36.2 hours.
+DB00531	3-12 hours
+DB00533	17 hours
+DB00537	The average half life following a 250mg oral dose was 4.71 hours and 3.65 hours following a 100mg intravenous dose.[A178858] Generally the half life is reported as 4 hours.[Label,A178858]
+DB00540	The average plasma half-life of nortriptyline in healthy volunteers is about 26 hours, but is said to range from 16 to 38 hours.[A191098,L11878,L11911] One study mentions a mean half-life of about 39 hours.[A191101]
+DB00541	When intravenously injected into cancer patients, a triphasic serum decay patten was observed. The initial, middle, and terminal half-lives are 5 minutes, 2.3 hours, 85 hours respectively. The range of the terminal half-life is humans is 19 - 155 hours.
+DB00544	10-20 minutes
+DB00545	Pyridostigmine administered intravenously in healthy, myasthenic, and surgical patients has a range of elimination half-lives, between 0.38 and 1.86 hours.[A231019]
+DB00547	The half-life of the material was 15 &plusmn; 2 hours (for urine) and 17 &plusmn; 2 hours (for feces) between the third and fifth trial day.
+DB00548	The observed half-lives in healthy subjects are approximately 45 minutes after oral dosing and 12 hours after topical dosing, indicating percutaneous absorption rate-limited kinetics.
+DB00550	2 hours
+DB00553	Approximately 2 hours
+DB00554	30 to 86 hours
+DB00555	The average elimination half-life of lamotrigine ranges from approximately 14-59 hours. The value is dependent on the dose administered, concomitant drug therapy, as well as disease status.[A191946,L12183] One pharmacokinetic study revealed a half-life of 22.8 to 37.4 hours in healthy volunteers. It also reported that enzyme-inducing antiepileptic drugs such as pheobarbital, phenytoin, or carbamazepine decrease the half-life of lamotrigine. On the other hand, valproic acid increases the half-life of lamotrigine (in the range of 48-59 hours).[A191946]
+DB00556	The mean half-life of OFP in blood 1.9 minutes
+DB00557	The half-life of hydroxyzine is reportedly 14-25 hours,[A1257] and appears to be, on average, shorter in children (~7.1 hours) than in adults (~20 hours).[A644] Elimination half-life is prolonged in the elderly, averaging approximately 29 hours,[A187814] and is likely to be similarly prolonged in patients with renal or hepatic impairment.[L9680]
+DB00559	Terminal elimination half-life is about 5 hours in healthy adult subjects.
+DB00560	27-43 hours
+DB00563	The half life of low dose methotrexate is 3 to 10 hours in adults.[L7144] The half life for high dose methotrexate is 8 to 15 hours.[L7147] Pediatric patients taking methotrexate for acute lymphoblastic anemia experience a terminal half life of 0.7 to 5.8 hours.[L7144] Pediatric patients taking methotrexate for juvenile idiopathic arthritis experience a half life of 0.9 to 2.3 hours.[L7144]
+DB00564	The mean elimination half-life of carbamazepine was 35 to 40 hours after one dose of carbamazepine extended-release formulations. The half-life ranged from 12-17 hours after several doses of carbamazepine.[L1335] One pharmacokinetic study determined the elimination half-life of carbamazepine to range between 27 to 36.8 hours in healthy volunteers.[A180424]
+DB00567	The half life of cephalexin is 49.5 minutes in a fasted state and 76.5 minutes with food though these times were not significantly different in the study.[A179032]
+DB00569	17-21 hours
+DB00570	Triphasic: 35 min, 53 min, and 19 hours
+DB00571	The elimination half-life of propranolol is approximately 8 hours.[L6907] The plasma half-life of propranolol is 3 to 6 hours.[L6901,L6904]
+DB00572	Following intravenous and intramuscular doses of atropine, half-life values range from approximately 2 to 4 hours.[A251670,L42835] In geriatric patients (65-75 years old), intravenous atropine has a longer half-life (10 hours). Also, the half-life of atropine is slightly shorter (approximately 20 minutes) in females than in males.[L42825] In healthy volunteers given 30 µL of atropine sulfate by topical ocular administration, the half-life of atropine was approximately 2.5 hours.[L42830]
+DB00573	Plasma half-life is approximately 3 hours.
+DB00575	The elimination half life after epidural administration is 30 minutes but otherwise can range from 6-23h.[A180559]
+DB00577	The plasma elimination half-life of acyclovir typically averaged 2.5 to 3.3 hours in several studies of valacyclovir in volunteers with normal renal function [FDA label].
+DB00581	The data regarding the half-life of lactulose is not readily available or accessible.
+DB00582	Voriconazole follows non-linear kinetics and has a terminal half-life of elimination which is dose-dependent.[L9821]
+DB00584	The average terminal half life of enalaprilat is 35-38 hours. The effective half life following multiple doses is 11-14 hours. The prolonged terminal half-life is due to the binding of enalaprilat to ACE.[A179134]
+DB00585	1-2 hours
+DB00586	The terminal half-life of diclofenac is approximately 2 h, however the apparent half-life including all metabolites is 25.8-33 h.[label,A180694]
+DB00588	7.8 hours for intravenous fluticasone propionate[F4358][FDA Label]. A study of 24 healthy Caucasian males shows a half life of 14.0 hours following intravenous administration and 10.8 hours following inhalation[A7490].
+DB00590	The terminal elimination half-life of doxazosin has been estimated at 9-12 hours according to some resources.[A180646,A180658] The FDA label indicates the elimination half-life of doxazosin is 22 hours.[L7282]
+DB00591	The reported half-life of fluocinolone acetonide ranges between 1.3-1.7 hours.[A39536]
+DB00593	53 hours
+DB00594	Plasma half-life varies from 6 to 9 hours.
+DB00596	_In vitro_ experiments show halobetasol propionate, a derivative of ulobetasol, has a half life of 33 minutes.[L15097]
+DB00597	The elimination half-life (mean ± SD) is about 1.57 ± 0.08 hours.[L49871] From population PK model of pediatric subjects receiving a single intravenous dose of 0.1 mmol/kg of gadoteridol, the mean distribution half-life (t<sub>1/2,alpha</sub>) was 0.14 ± 0.04 hours in pediatric subjects 2 years to 6 years of age, 0.18 ± 0.07 hours in pediatric subjects 6 years to 12 years of age, and 0.20 ± 0.07 hours in adolescent subjects older than 12 years of age. The mean elimination half-life (t<sub>1/2,beta</sub>) was 1.32 ± 0.006 hours in pediatric subjects 2 years to 6 years, 1.32 ± 0.07 hours in pediatric subjects 6 years to 12 years of age, and 1.61 ± 0.19 hours in adolescent subjects older than 12 years of age. Pharmacokinetic simulations indicate similar half-life values for gadoteridol in pediatric subjects less than 2 years of age when compared to those reported for adults.[L49871] In patients with impaired renal function, the serum half-life of gadoteridol is prolonged. After intravenous injection of 0.1 mmol/kg, the elimination half-life of gadoteridol was 10.65 ± 0.06 hours in mild to moderately impaired patients (creatinine clearance 30 to 60 mL/min) and 9.10±0.26 hours in severely impaired patients not on dialysis (creatinine clearance 10 to 30 mL/min).[L49871]
+DB00598	Labetalol has a half life of 1.7-6.1 hours.[A181853]
+DB00601	The elimination half-life is estimated to be between 5 and 7 hours.[L33135]
+DB00602	Following oral administration, the half-life of ivermectin is approximately 18 hours.[L31453]
+DB00603	Oral medroxyprogesterone acetate (MPA) has an absorption half life of 15-30min and a biological half life of 40-60 hours.[A186086] Intramuscular MPA has an absorption half life of 0.86±0.30 days and an elimination half life of 24.03±21.74 days.[A186095] Subcutaneous MPA has an absorption half life of 1.05±0.56 days and an elimination half life of 30.90±15.11 days.[A186095]
+DB00604	6-12 hours
+DB00605	The mean half-life of sulindac is 7.8 hours while the mean half-life of the sulfide metabolite is 16.4 hours.
+DB00608	The half life of chloroquine is 20-60 days.[A191676]
+DB00611	The elimination half-life of butorphanol is about 18 hours. In renally impaired patients with creatinine clearances &lt;30 mL/min the elimination half-life is approximately doubled. After intravenous administration to patients with hepatic impairment, the elimination half-life of butorphanol was approximately tripled.
+DB00612	A pharmacokinetic study in 12 healthy individuals determined the mean plasma half-life of bisoprolol to be 10-12 hours.[A180472] Another study comprised of healthy patients determined the elimination half-life to be approximately 10 hours.[A180475] Renal impairment increased the half-life to 18.5 hours.[A180475]
+DB00615	45 (&plusmn; 17) hours
+DB00619	Following oral administration in healthy volunteers, the elimination half-lives of imatinib and its major active metabolite, the N-desmethyl derivative (CGP74588), are approximately 18 and 40 hours, respectively.[L42080]
+DB00620	The half life of triamcinolone is 2.7h.[A184247] The mean terminal elimination half life following an inhaled dose of triamcinolone acetonide is 2.4h.[A184229] The half life of triamcinolone diacetate is 2.8h.[A184247]
+DB00624	The half life of testosterone is highly variable, ranging from 10-100 minutes.[L8983,L8935,L8938,L8986,L8989,L8992,L8995]
+DB00625	40-55 hours
+DB00626	Data regarding the half life of bacitracin in humans is not readily available.[A181997]
+DB00627	The half life of niacin is 0.9h, nicotinuric acid is 1.3h, and nicotinamide is 4.3h.[A181556]
+DB00630	Due to alendronic acid being incorporated into the skeleton, the terminal half life is estimated to be over 10 years[FDA Label].
+DB00633	2 hours
+DB00634	7-12.8 hours
+DB00635	Prednisone and its active metabolite [prednisolone] have half lives of 2-3 hours from both immediate and delayed release preparations.[L10502]
+DB00636	Half-life in normal volunteers averages 18 to 22 hours (range 14 to 35 hours) but can vary by up to 7 hours in the same subject at different times.
+DB00638	2-4 hours
+DB00641	4.85 hours[A181571]
+DB00642	The elimination half-life of pemetrexed is 3.5 hours in patients with normal renal function (creatinine clearance of 90 mL/min).[L43807]
+DB00643	2.5 to 5.5 hours (range 2.5 to 9 hours) in patients with normal hepatic function. Approximately 35 hours in patients with impaired hepatic function (cholestasis).
+DB00644	Very short, initial, 2 to 10 minutes; terminal, 10 to 40 minutes
+DB00648	The plasma terminal half-life of mitotane ranges from 18 to 159 days, with a median of 53 days.[L49570]
+DB00650	6.2 hours
+DB00652	2 to 3 hours
+DB00653	43.2 hours (for newborns)
+DB00654	The elimination half-life of latanoprost from the plasma is about 17 minutes.[A184493,L8357] The elimination half-life of latanoprost from the eye is estimated at 2–3 hours.[A184493]
+DB00655	19 hours
+DB00656	The plasma elimination half-life was markedly prolonged (13.6 versus 6 hours) elderly volunteers in the fasted state when compared with younger volunteers.[A181177] Another study of 8 healthy individuals taking a single dose of trazodone indicated a terminal elimination half-life of 7.3 +/- 0.8 hr.[A181201] A two-phase pattern of trazodone elimination has been reported. Initially, the half-life is reported to range from 3 to 6 hours and the second phase of elimination to range from 5 to 9 hours.[L7547]
+DB00661	Single-dose studies of immediate-release verapamil have demonstrated an elimination half-life of 2.8 to 7.4 hours, which increases to 4.5 to 12.0 hours following repetitive dosing.[L8791] The elimination half-life is also prolonged in patients with hepatic insufficiency (14 to 16 hours) and in the elderly (approximately 20 hours).[L10478] Intravenously administered verapamil has rapid distribution phase half-life of approximately 4 minutes, followed by a terminal elimination phase half-life of 2 to 5 hours.[L10481]
+DB00662	The mean elimination half-life of trimethobenzamide is 7 to 9 hours.
+DB00666	3 hours
+DB00668	The plasma half-life is approximately 2-3 minutes. However, when administered by subcutaneous or intramuscular injection, local vasoconstriction may delay absorption so that epinephrine's effects may last longer than the half-life suggests [L4361].
+DB00669	Subcutaneous sumatriptan has a half life of 1.9h (95% CI of 1.7-2.0h).[A179737] Oral sumatriptan has a half life of 1.7h (95% CI of 1.4-1.9h).[A179737] Rectal sumatriptan has a half life of 1.8h (95% CI of 1.6-2.2h).[A179737] Intranasal sumatriptan has a half life of 1.8h (95% CI of 1.7-2.0h).[A179737]
+DB00671	Cefixime has a serum half-life averaging 3 to 4 hours in healthy subjects and is independent of dosage form.[A262934,L49293] It has ranged up to 9 hours in some normal volunteers.[L49293] In individuals with severe renal impairment (5 to 20 mL/min creatinine clearance), the half-life of cefixime increased to an average of 11.5 hours.[L49293]
+DB00673	9-13 hours
+DB00674	Galantamine has a terminal half-life of about 7 hours.[L13571]
+DB00675	The terminal elimination half-life of tamoxifen is 5 to 7 days, while the half-life of N-desmethyltamoxifen, the primary circulating metabolite, is approximately 14 days.[L7799,L7802]
+DB00678	The terminal elimination half life of losartan is 1.5-2.5 hours while the active metabolite has a half life of 6-9 hours.[A1033]
+DB00679	21-25 hours
+DB00681	An elimination half-life of approximately 15 days follows an initial plasma half-life of about 24 hours.
+DB00682	R-warfarin is cleared more slowly than S-warfarin, at about half the rate.[label] T<sub>1/2</sub> for R-warfarin is 37-89 hours. T<sub>1/2</sub> for S-warfarin is 21-43 hours.
+DB00683	**Intravenous**: Six single-dose pharmacokinetic studies involving healthy adults yield an elimination half-life of 1.8 to 6.4 hours (mean of approximately 3 hours).[L12981] **Intramuscular** Following IM administration of 10 mg midazolam, the mean (±SD) elimination half-life of midazolam was 4.2 (±1.87) hours.[L45048] **Intranasal** Following the administration of NAYZILAM in clinical trials, median midazolam and 1-hydroxy-midazolam elimination half-lives ranged from 2.1 to 6.2 hours and 2.7 to 7.2 hours, respectively, independent of dose.[L44773] **Oral** The mean elimination half-life of midazolam ranged from 2.2 to 6.8 hours following single oral doses of 0.25, 0.5, and 1.0 mg/kg of midazolam HCl syrup.[L5092] **Buccal* The initial and terminal elimination half-lives are 27 and 204 minutes, respectively.[L45053]
+DB00684	Tobramycin has an apparent serum terminal half-life of ~3 hours following a single 112 mg inhaled dose in cystic fibrosis patients.[L32739]
+DB00686	4.8 hours
+DB00687	The plasma half-life of fludrocortisone has been variably reported to be between 1-3.5 hours,[A187159,A187169,A187181] though prescribing information gives an approximate half-life of 18-36 hours.[L8974]
+DB00688	The average apparent half-life of mycophenolate mofetil is 17.9 (±6.5) hours after oral administration and 16.6 (±5.8) hours after intravenous administration.[L7363]
+DB00690	The mean apparent half-life of flurazepam is 2.3 hours. The half life of elimination of N1-des-alkyl- flurazepam ranged from 47 to 100 hours
+DB00692	Phentolamine has a half-life of 19 minutes following intravenous administration.[L48420] The terminal elimination half-life of phentolamine was approximately two to three hours following submucosal administration.[L48415]
+DB00694	Daunorubicin has been determined to have a terminal half-life of 18.5 h (+/- 4.9).[A237395] Daunorubicinol, the primary active metabolite has been determined to have a terminal half-life of 26.7 h (+/- 12.8). The mean half-life of elimination of liposomal daunorubicin has been reported to be 22.1 h in pharmacokinetic studies and 31.5 h in official FDA labeling.[A237405 ,L32843]
+DB00695	The half-life from the dose of 40 mg furosemide was 4 hours following oral administration and 4.5 hours following intravenous administration. The terminal half-life of furosemide is approximately 2 hours following parenteral administration.[L7958] The terminal half-life may be increased up to 24 hours in patients with severe renal failure.[L9659]
+DB00696	2 hours
+DB00697	Approximately 2.5 hours [FDA label].
+DB00698	The half life of nitrofurantoin is 0.72-0.78h.[A179830]
+DB00700	4-6 hours
+DB00703	14 hours
+DB00704	4 hours for naltrexone and 13 hours for the active metabolite 6 beta-naltrexol.
+DB00706	The half life in fasted patients is 14.9±3.9 hours.[Label] The elimination half life is 5-7 hours and the apparent half life is 9 to 13 hours in healthy subjects.[Label] In patients who require tamsulosin, the apparent half life is 14-15 hours.[Label]
+DB00709	5 to 7 hours (healthy or HBV-infected patients)
+DB00712	R-flurbiprofen, 4.7 hours; S-flurbiprofen, 5.7 hours
+DB00714	The terminal elimination half life of a 15mg sublingual dose of apomorphine is 1.7h,[L13919] while the terminal elimination half life of an intravenous dose is 50 minutes.[L13922]
+DB00715	The mean elimination half-life of paroxetine is about 21 hours.[L3358] In healthy young subjects, mean elimination half-life was found to be 17.3 hours.[L7706]
+DB00717	The half-life of norethisterone has been variably estimated as 8-10 hours.[A188072,A188069,A10367,L9527,L10313]
+DB00720	The mean plasma half life of clodronate is 5.6h.[L13910]
+DB00721	7.7 minutes
+DB00722	Lisinopril has an effective half life of accumulation of 12.6h[A184754,L8384,L8387,L8390] and a terminal half life of 46.7h.[A184754]
+DB00724	20 hours (topical dose), 2 hours (subcutaneous dose)
+DB00727	Following intravenous administration, the plasma half-life is about three minutes.[A180178,L7099] The estimated plasma half-life following sublingual administration is approximately six minutes.[A180175] The elimination half-lives of metabolites 1,2-dinitroglycerin and 1,3-dinitroglycerin range between 32 to 26 minutes.[L38369]
+DB00728	The rapid distribution half-life is 1-2 minutes and the slower distribution half-life is 14-18 minutes. Renal impairment has no net effect on half-life, however, half-life is almost doubled in patients with impaired liver function.
+DB00734	3 hours in extensive metabolizers[A31772] Up to 20 hours in poor metabolizers[A31772]
+DB00736	1-1.5 hours
+DB00738	9.1-13.2 hours
+DB00740	The mean elimination half-life of riluzole is 12 hours (CV=35%) after repeated doses.
+DB00741	Total hydrocortisone via the oral route has a half life of 2.15h while the free fraction has a half life of 1.39h.[A188354] A 20mg IV dose of hydrocortisone has a terminal half life of 1.9±0.4h.[A188381]
+DB00742	Mannitol has an elimination half-life of 4.7 hours following oral administration; the mean terminal elimination half-life is similar regardless of administration route (oral, inhalation, and intravenous.[L20024]
+DB00743	Gadobenate ion has a rapid distribution half-life (reported as mean ± SD) of 0.084 ± 0.012 to 0.605 ± 0.072 hours. The mean elimination half-life ranged from 1.17 ± 0.26 to 2.02 ± 0.60 hours.[L49936]
+DB00745	23-215 hours
+DB00746	Biphasic elimination pattern in healthy volunteers with a first rapid phase half life of 1 hour and a second slow phase half-life of 6 hours.
+DB00747	The half-life of scopolamine differs depending on the route. Intravenous, oral, and intramuscular administration have similar half-lives of 68.7 ± 1.0, 63.7 ± 1.3, and 69.1 ±8/0 min, respectively. The half-life is greater with subcutaneous administration at 213 min.[A228758] Following removal of the transdermal patch system, scopolamine plasma concentrations decrease in a log-linear fashion with a half-life of 9.5 hours.[L31578]
+DB00752	1.5-3.2 hours in patients with normal renal and hepatic function
+DB00755	The terminal elimination half-life of tretinoin following initial dosing is 0.5 to 2 hours in patients with APL.[L45349]
+DB00758	That half life of clopidogrel is approximately 6 hours following a 75mg oral dose while the half life of the active metabolite is approximately 30 minutes.[L7213]
+DB00759	6-12 hours
+DB00760	Approximately 1 hour in adults and children 2 years of age and older with normal renal function. Approximately 1.5 hours in children 3 months to 2 years of age.
+DB00762	After intravenous infusion of irinotecan in humans, the mean terminal elimination half-life of irinotecan is about 6 to 12 hours. The mean terminal elimination half-life of the active metabolite SN-38 is about 10 to 20 hours.[L50181]
+DB00763	Following a single intravenous bolus injection of 10mg of methimazole, the t<sub>1/2</sub> of the distribution phase was 0.17 hours and the t<sub>1/2</sub> of the elimination phase was 5.3 hours.[A184499] Methimazole's primary active metabolite, 3-methyl-2-thiohydantoin, has a half-life approximately 3 times longer than its parent drug.[A184541] Renal impairment does not appear to alter the half-life of methimazole, but patients with hepatic impairment showed an increase in half-life roughly proportional to the severity of their impairment - moderate insufficiency resulted in a elimination t<sub>1/2</sub> of 7.1 hours, while severe insufficiency resulted in an elimination t<sub>1/2</sub> of 22.1 hours.[A184499] There does not appear to be any significant differences in half-life based on thyroid status (i.e. no difference between euthyroid and hyperthyroid patients).[A184499,A184502,A184514]
+DB00764	5.8 hours
+DB00766	The half-life of clavulanic acid is reported to be similar to amoxicillin, and last 45-90 minutes.[A182261] A study of radiolabeled clavulanic acid administered to 4 healthy volunteers determined a half-life of 0.8 h.[A182267]
+DB00768	Following ocular administration, the elimination half-life of olopatadine was 3.4 ± 1.2 hours. In oral pharmacokinetics study, the elimination half-life was reported to be 8 to 12 hours.[L6787]
+DB00773	4-11 hours
+DB00776	The plasma half-life of oxcarbazepine is approximately 2 hours and the plasma half-life of MHD is approximately 9 hours.[L8627,L8630,L8633]
+DB00780	After administration phenelzine presents a very short half-life of 11.6 hours in humans.[L1365]
+DB00783	The terminal half-lives for various estrogen products post oral or intravenous administration has been reported to range from 1-12 hours.[A12102] One pharmacokinetic study of oral estradiol valerate administration in postmenopausal women revealed a terminal elimination half-life of 16.9 ± 6.0 h.[A190651] A pharmacokinetic study of intravenous estradiol administration in postmenopausal women showed an elimination half-life of 27.45 ± 5.65 minutes.[A190654] The half-life of estradiol appears to vary by route of administration.
+DB00784	2 hours
+DB00787	The clearance of acyclovir varies from 2.5-3 hours depending on the creatinine clearance of the patient.[A180757] The plasma half life of acyclovir during hemodialysis is approximately 5 hours.[L7315] The mean half life in patients from 7 months to 7 years old is 2.6 hours.[L7315]
+DB00788	The elimination half-life of naproxen is reported to be 12-17 hours.[A178975][L6583]
+DB00789	Distribution half life 12 minutes, elimination half 100 minutes
+DB00790	Perindopril, 1.2 hours; Peridoprilat, 30-120 hours. The long half life of peridoprilat is due to its slow dissociation from ACE binding sites.
+DB00794	The half life of primidone is 7-22h in adults, 5-11h in children, and 8-80h in newborns.[A189486]
+DB00795	The observed plasma half-life for intravenous sulfasalazine is 7.6 ± 3.4 hours.[L39065]In fast acetylators, the mean plasma half-life of sulfapyridine is 10.4 hours while in slow acetylators, it is 14.8 hours.[L39065]Due to low plasma levels produced by 5-aminosalicylic acid after oral administration, reliable estimates of plasma half-life are not possible.[L39065]
+DB00796	Approximately 9 hours.
+DB00798	One study assessing the pharmacokinetics of gentamicin in children and adults reported a mean half-life of 75 minutes after intravenous administration.[A234200] The mean half-life associated with intramuscular administration was about 29 minutes longer.[A234200] Fever and anemia may result in a shorter half-life although dose adjustments are not usually necessary.[A234200,L33254] Severe burns are also associated with a shorter half-life and may result in lower gentamicin serum concentrations.[L33254]
+DB00799	The half-life of the active form of the drug, tazarotenic acid, is approximately 18 hours in normal and psoriatic patients.
+DB00803	5 hours
+DB00804	The mean plasma elimination half life is approximately 1.8 hours.[A182525,L7967]
+DB00806	Overall, pentoxifylline has an elimination half-life of between 0.39 and 0.84 hours, while its primary metabolites have elimination half-lives of between 0.96 and 1.61 hours.[A226415]
+DB00808	Indapamide is characterized by biphasic elimination.[A203663] In healthy subjects, indapamide's elimination half-life can range from 13.9 to 18 hours.[A203627,A203519] The long half-life is conducive to once-daily dosing.[A203663]
+DB00811	The terminal half-life of ribavirin following administration of a single oral dose of 1200 mg is about 120 to 170 hours [FDA Label].
+DB00813	The half life of fentanyl is 7 hours.[L6601] The half life of fentanyl sublingual spray is 5-12 hours.[L6607]
+DB00814	The half-life of meloxicam is approximately 20 hours[A190195], which is considerably longer than most other NSAIDS. It can therefore be dosed without the need for slow-release formulations.[A190189] Meloxicam applied together with [bupivacaine] for postsurgical analgesia had a median half-life of 33-42 hours, depending on dose and application site.[L34100]
+DB00818	Initial distribution phase t<sub>1/2&alpha;</sub>=1.8-9.5 minutes. Second redistirubtion phase t<sub>1/2&beta;</sub>=21-70 minutes. Terminal elimination phase t<sub>1/2&gamma;</sub>=1.5-31 hours.
+DB00819	3 to 9 hours
+DB00820	The mean half-life of elimination of tadalafil is 15-17.5h in healthy adults.[A242270, L39095, L39100] The mean half-life of elimination in adults with PAH is reported as 35h.[L39100]
+DB00828	The mean elimination half-life of fosfomycin is 5.7 (∓2.8) hours.[L31818]
+DB00829	Diazepam has a biphasic half-life with an initial rapid distribution phase followed by a prolonged terminal elimination phase of 1 or 2 days; its action is further prolonged by the even longer half-life of 2-5 days of its principal active metabolite, desmethyldiazepam (nordiazepam), the relative proportion of which increases in the body on long-term administration [L5188]. The plasma half-life of diazepam is prolonged in neonates, in the elderly, and in patients with kidney or liver disease [L5188].
+DB00831	10-20 hours
+DB00833	0.6-0.9 hour
+DB00834	18 hours
+DB00836	The apparent elimination half-life of loperamide is 10.8 hours with a range of 9.1 to 14.4 hours.[L42790]
+DB00841	2 minutes
+DB00842	The mean elimination half-life of oxazepam is 8.2 hours.[L13895]
+DB00843	The average elimination half-life of donepezil is about 70 hours according to the results of various studies and the FDA label for donepezil.[A182333,L7916]. One pharmacokinetic study determined the average terminal half-life to be 81.5±22.0 h[A182324]
+DB00845	The mean elimination half-life is approximately 25 days.[L13802]
+DB00847	The half-life of cysteamine is about 3.7 hours.[A218941]
+DB00851	5 hours
+DB00852	The mean elimination half life of pseudoephedrine is 6.0h.[L11031]
+DB00853	Temozolomide has a mean elimination half-life of 1.8 hours.[L32033]
+DB00857	Oral terbinafine has an effective half life of approximately 36 hours.[L9065] However, the terminal half life ranges from 200-400 hours as it distributes into skin and adipose tissue.[L9065] 1% topical terbinafine's half life increases over the first seven days from approximately 10-40 hours.[A188168]
+DB00859	1 hour
+DB00860	Prednisolone has a plasma half life of 2.1-3.5 hours.[A187394] This half life is shorter in children and longer in those with liver disease.[A187394]
+DB00863	The elimination half-life or ranitidine is about 2.5-3 hours.[A188817,L10818] It may be longer after oral administration versus injection.[A188817] The plasma half-life is longer for elderly patients population due to a decrease in renal function, and is measured at 3-4 hours.[A188817,L10818]
+DB00864	The elimination half life in adult healthy volunteers, kidney transplant patients, liver transplants patients, and heart transplant patients are approximately 35, 19, 12, 24 hours, respectively. The elimination half life in pediatric liver transplant patients was 11.5±3.8 hours, in pediatric kidney transplant patients was 10.2±5.0 (range 3.4-25) hours.
+DB00868	The half life of benzonatate following oral administration of 100 mg in healthy Chinese volunteers was 1.01 ± 0.41 h.[A190267]
+DB00871	An oral dose of terbutaline has an elimination half life of 3.4 hours,[L32098] while a subcutaneous dose has an elimination half life of 2.9 hours.[L32093]
+DB14596	The terminal half-life of loteprednol etabonate as determined when administered intravenously at a dose of 5 mg/kg in the dog animal model is 2.8 hours [A38682].
+DB00874	The half-life in plasma observed for guaifenesin is approximately one hour [A177676, L6079, L6100, F4522, F4525].
+DB00875	The elimination half-life is about 35 hours following oral administration and three weeks following intramuscular administration.[L31808]
+DB00877	The mean ± SD terminal elimination half-life (t½) of sirolimus after multiple dosing in stable renal transplant patients was estimated to be about 62 ± 16 hours.[L19809]
+DB00879	The half life of emtricitabine is approximately 10 hours.[L9019]
+DB00881	The active metabolite quinaprilat has an elimination half life of 2.3 hours.[A1329,L8420]
+DB00883	1 hour
+DB00884	The initial half life of risedronic acid is approximately 1.5 hours[T536], with a terminal half life of 561 hours[FDA Label].
+DB00888	15 minutes
+DB00889	4-6 hours in healthy patients, 9-12 hours in cancer patients
+DB00893	5 hours (some indications that it can be as long as 10 hours)
+DB00897	1.5-5.5 hours
+DB00899	1-20 minutes
+DB00904	The half-life of ondansetron after either an 8 mg oral dose or intravenous dose was approximately 3-4 hours and could be extended to 6-8 hours in the elderly [F3181, F3184].
+DB00905	The elimination half-life of bimatoprost is approximately 45 minutes.[L6877,L6892]
+DB00907	1 hour
+DB00911	The elimination half-life is 13.2±1.4 hours and the plasma half-life is 12 to 14 hours.
+DB00912	1 hour
+DB00915	Mean half-lives ranged from 10 to 14 hours, however renal function impairment causes a severe increase in half life to 7 to 10 days.
+DB00916	The elimination half-life of metronidazole is 7.3 ± 1.0 after a single 500mg IV dose in healthy subjects.[L7432] Another resource indicates that the elimination half-life for metronidazole ranges from 6 to 10 hours.[A181045]
+DB00917	Less than 5 minutes.
+DB00918	3-4 hours
+DB00920	Ketotifen clearance is biphasic - the half-life of the distribution phase is approximately 3-5 hours and the half-life of the elimination phase is 22 hours.[A231214]
+DB00921	Buprenorphine demonstrates slow dissociation kinetics (~166 min), which contributes to its long duration of action and allows for once-daily or even every-second-day dosing.[A187430] In clinical trial studies, the half-life of sublingually administered buprenorphine/naloxone 2mg/0.5mg was found to be 30.75 hours.[L46571]
+DB00924	The effective half-life of cyclobenzaprine in young healthy subjects is approximately 18 hours.[A184940,L8408,L8411] These values are extended in the elderly and those with hepatic insufficiency, with a mean effective half-life of 33.4 hours and 46.2 hours in these groups, respectively.[A184940]
+DB00927	The elimination half-life is about 2 to 4 hours.[A189474] The half-life is expected to increase nonlinearly in patients with decreased renal function.[A189459]
+DB00928	The mean half-life of azacitidine after subcutaneous administration is 41 minutes. The mean elimination half-life of azacitidine and its metabolites was about 4 hours for intravenous and subcutaneous administrations.[L46861]
+DB00929	The half life of an 800µg oral dose is 1.0401±0.5090h, for a sublingual dose is 0.8542±0.1170h, and for a buccal dose is 0.8365±0.1346h.[A181592]
+DB00935	Following ocular administration in healthy adults, the mean terminal half-life was 8.3 hours, ranging from 5.6 to 13.9 hours.[L15067] The terminal half-life of oxymetazoline following nasal administration of the combination product containing tetracaine and oxymetazoline in adult subjects is approximately 5.2 hours.[L15057]
+DB00938	The half life of salmeterol is 5.5h.[A183737]
+DB00945	The half-life of ASA in the circulation ranges from 13 - 19 minutes. Blood concentrations drop rapidly after complete absorption. The half-life of the salicylate ranges between 3.5 and 4.5 hours [FDA label].
+DB00947	40 days
+DB00950	The terminal elimination half-life is approximately 11-15 hours.[L10779,A1495]
+DB00951	Fast acetylators: 0.5 to 1.6 hours. Slow acetylators: 2 to 5 hours.
+DB00952	5-8 hours
+DB00953	The plasma half-life of rizatriptan in males and females ranges from two to three hours.[L46018]
+DB00956	The half-life of elimination reported for hydrocodone is 7-9 h.[label,A182564,A182582]
+DB00957	Norgestimate is rapidly deacetylated.[A190981,A35883] The active metabolites of norgestimate, 17-desacetyl norgestimate, has a half life of 12-30h,[A190981] while norgestrel has a half life of 36.4±10.2h.[L11848]
+DB00958	The distribution half life of carboplatin is 1.1-2 hours, and the elimination half life was2.6-5.9 hours.[L32253]
+DB00959	Methylprednisolone has a half life of 2.3h.[A188757,A188802]
+DB00960	The half life of pindolol varies from 3-4 hours[L32388] but can be as high as 30 hours in patients with cirrhosis of the liver.[L32353]
+DB00961	The half-life of mepivacaine in adults is 1.9 to 3.2 hours and in neonates 8.7 to 9 hours.
+DB00966	Telmisartan displays bi-exponential decay kinetics with a terminal elimination half-life of approximately 24 hours.[L44652]
+DB00967	Desloratadine has a mean plasma elimination half-life of approximately 27 hours.
+DB00970	36 hours
+DB00972	Based on intravenous and oral administration, azelastine demonstrated an elimination half-life of 22 hours.[L8240,L8270] Its primary active metabolite, desmethylazelastine, has an elimination half-life of 54 hours.[A1518]
+DB00973	Both ezetimibe and ezetimibe-glucuronide display an approximate half-life of 22 hours.[L11347]
+DB00975	40 minutes
+DB00977	A 30µg oral dose has a half life of 8.4±4.8h and a 1.2mg topical dose has a half life of 27.7±34.2h.[A191185]
+DB00982	The half life ranges from 7-39 hours[L6589] with a mean elimination half life of 20 hours.[A179089] The half life of 4-oxo-13-cis-retinoic acid ranges from 17-50 hours with a mean elimination half life of 25 hours.[L6589]
+DB00983	The average terminal elimination half-life of formoterol following inhalation is 7-10 hours, depending on the formulation given.[L10986,L11223,A189537] The plasma half-life of formoterol has been estimated to be 3.4 hours following oral administration and 1.7-2.3 hours following inhalation.[A1533]
+DB00985	The plasma elimination half life of dimenhydrinate is 5-8 hours.[L33000]
+DB00986	The half life after inhalation is approximately 33-53 hours.[L33110] The mean half life of a 6 µg/kg intravenous dose is 0.83 ± 0.27 hours.[L33120] The mean half life of oral glycopyrronium is 3.0 hours.[L33140]
+DB00987	10 minutes
+DB00988	2 minutes
+DB00989	1.5 hours
+DB00990	24 hours
+DB00993	The half life of azathioprine is approximately 5 hours.[L11214]
+DB00996	The elimination t<sub>1/2</sub> of gabapentin in patients with normal renal function is 5-7 hours.[L8717,L8720,A186143] In patients with reduced renal function, the elimination t<sub>1/2</sub> may be prolonged - in patients with a creatinine clearance of <30 mL/min, the reported half-life of gabapentin was approximately 52 hours.[L8717,L8720]
+DB00997	The terminal half-life of doxorubicin ranges from 20 hours to 48 hours.[L45231] The distribution half-life of doxorubicin is approximately 5 minutes.[L45231] For the liposomal formulation, the first-phase and second-phase half-lives were calculated to be 4.7 ± 1.1 and 52.3 ± 5.6 hours respectively for a 10 mg/m<sup>2</sup> of doxorubicin in patients with AIDS-Related Kaposi’s Sarcoma.[L45226]
+DB00998	26 hours
+DB00999	The plasma half life of hydrochlorothiazide is 5.6-14.8h.[L8447]
+DB01001	The elimination half-life of inhaled or oral salbutamol has been recorded as being between 2.7 and 5 hours while the apparent terminal plasma half-life of albuterol has been documented as being approximately 4.6 hours.[F3265,Label]
+DB01003	1.3 hours
+DB01004	2.5 to 3.6 hours (mean 2.9 hours) when administered intravenously in adults. 3.1 to 5.5 hours when administered orally in adults. Renal function impairment causes a marked increase in half life (9 to 30 hours intravenously, 15.7 to 18.2 hours orally).
+DB01005	In adult cancer patients, hydroxyurea was eliminated with a half-life of approximately 2-3 hours. In a single-dose study in children with Sickle Cell Disease, the mean half-life was reported to be 1.7 hours.[L47137]
+DB01006	The terminal elimination half life of letrozole is approximately 42h in healthy volunteers, but longer in breast cancer patients.[A190546,A190555,L11623]
+DB01008	2.6 hours
+DB01009	Conventional capsules: 1.1-4 hours <p>Extended release capsules: 5.4 hours due to delayed absorption (intrinsic clearance is same as conventional capsules)</p>
+DB01012	Terminal half-life is 30 to 40 hours. The mean half-life of cinacalcet is prolonged by 33% and 70% in patients with moderate and severe hepatic impairment, respectively.
+DB01013	Data regarding the half life of clobetasol propionate are not readily available.[A190957]
+DB01015	The average serum half-life of sulfamethoxazole is 10 hours and may be increased in patients with severely impaired renal function.[L11830]
+DB01016	Elderly patients have a terminal elimination half life of 4.0-13.4h, while younger patients have a terminal elimination half life of 4.0-13.9h.[A183554]
+DB01017	The half life of minocycline pellet filled capsules is 11.1-22.1 hours.[L11710] Minocycline intravenous injections have a half live of 15-23 hours.[A190702,L11713]
+DB01018	Guanfacine has a half life of 17 hours, but this may range from 10-30 hours.[A189796] The half life is largely independant of renal function.[A189802]
+DB01022	Intravenous phylloquinone has an initial half life of 22 minutes, followed by a half life of 125 minutes.[A234104]
+DB01024	The mean elimination half-life of mycophenolic acid ranges between 8 and 16 hours, while the mean elimination half-life of mycophenolic acid glucuronide, its major metabolite, ranges between 13 and 17 hours.[L42165]
+DB01026	Ketoconazole experiences biphasic elimination with the first phase having a half-life of 2 hours and a terminal half life of 8 hours.[A181802]
+DB01029	The terminal elimination half life of irbesartan is 11-15 hours.[L7456,L7459]
+DB01030	2-3 hours
+DB01032	6-12 hours
+DB01033	Triphasic: 45 minutes, 2.5 hours, and 10 hours.
+DB01035	~2.5-4.5 hours
+DB01036	1.9-3.7 hours
+DB01039	Fenofibric acid, the active metabolite of fenofibrate, has a half life of 23 hours.[L8588,L8591] Fenofibrate has a half life of 19-27 hours in healthy subjects and up to 143 hours in patients with renal failure.[A36366]
+DB01041	The half-life of thalidomide in healthy male subjects after a single dose of 200 mg is 6.17 ± 2.56 h. [A246130]
+DB01042	In patients given a single oral dose of 0.6 mg/kg of melphalan, the terminal elimination plasma half-life (± SD) was 1.5 ± 0.83 hours.[L40928] Following intravenous administration, the terminal elimination half-life is approximately 75 minutes.[L47890]
+DB01043	The terminal elimination half-life of memantine ranges from 60 to 80 hours in humans.[A251130,L42570] Following administration of a single oral dose of 10 mg/kg memantine in rats, the elimination half-life was 2.36 ± 0.20 hours. Following a single intravenous dose of 2 mg/kg in rats, the elimination half-life was 2.28 ± 0.48 hours.[A251125]
+DB01044	7-14 hours
+DB01045	In healthy adults, the mean biological half-life of rifampin in serum averages 3.35±0.66 hours after a 600 mg oral dose, with increases up to 5.08±2.45 hours reported after a 900 mg dose. With repeated administration, the half-life decreases and reaches average values of approximately two to three hours. The half-life does not differ in patients with renal failure at doses not exceeding 600 mg daily, and, consequently, no dosage adjustment is required.[L50718] Following a single 900 mg oral dose of rifampin in patients with varying degrees of renal insufficiency, the mean half-life increased from 3.6 hours in healthy adults to 5.0, 7.3, and 11.0 hours in patients with glomerular filtration rates of 30 to 50 mL/min, less than 30 mL/min, and in anuric patients, respectively.[L50718]
+DB01046	0.9 to 1.4 hours
+DB01048	1.54 ± 0.63 hours
+DB01050	The serum half-life of ibuprofen is 1.2-2 hours.[A39092] In patients with a compromised liver function, the half-life can be prolonged to 3.1-3.4 hours.[A39190]
+DB01053	In adults with normal renal function is reportedly 0.4–0.9 hours
+DB01058	Following oral administration, the elimination half-life of praziquantel in serum ranges between 0.8 to 1.5 hours.[L50021]
+DB01060	The half life of amoxicillin is 61.3 minutes.[A190675]
+DB01062	The plasma elimination half-life is about 2 hours. In the elderly, the elimination half-life is prolonged up to 5 hours.[A183782,A185990]
+DB01065	35 to 50 minutes
+DB01068	The mean elimination half-life determined for clonazepam is independent of the dose given and has been documented as being about 30-40 hours [F3763, F3796].
+DB01069	The elimination half life of promethazine is approximately 12-15h.[A189925]
+DB01072	The mean elimination half-life of atazanavir in healthy subjects (n=214) and adult subjects with HIV-1 infection (n=13) was approximately 7 hours at steady state following a dose of 400 mg daily with a light meal. Elimination half-life in hepatically impaired is 12.1 hours (following a single 400 mg dose).[L48636]
+DB01073	20 hours
+DB01075	The elimination half-life ranges from 2.4-9.3 hours in healthy adults [F3394, L5287]. The terminal elimination half-life is prolonged in liver cirrhosis [L5287].
+DB01076	The half-life of atorvastatin is 14 hours while the half-life of its metabolites can reach up to 30 hours.[F4670,F4673]
+DB01080	The terminal half-life of vigabatrin is approximately 5.7 hours for infants (5m - 2y), 6.8 hours for children (3y - 9y), 9.5 hours for adolescents (10y - 16y), and 10.5 h for adults.[L13616]
+DB01083	The half-life of orlistat of the small amount of absorbed orlistat ranges between 1-2 hours.[A229918,L11130]
+DB01085	The elimination half-life was 0.76 and 1.35 hours following administration of a 5mg or lOmg dose 3 times daily, respectively.[A262036] Following ophthalmic administration in healthy subjects, the half-life was 3.96 hours.[L48556]
+DB01095	3 hours
+DB01097	2 weeks
+DB01098	The elimination half-life (t½) of rosuvastatin is approximately 19 hours and does not increase with increasing doses.[F4649, F4652]
+DB01099	2.4 to 4.8 hours.
+DB01101	The elimination half-lives of capecitabine and fluorouracil were approximately 0.75 hour.[L44657]
+DB01104	The elimination half-life of sertraline is approximately 26 hours.[A1846,L9016] One reference mentions an elimination half-life ranging from 22-36 hours.[A187066]
+DB01107	6-16 hours
+DB01109	The plasma half-life is dose-dependent, and it ranges from 0.5 to 2 h.[L47396] For the purpose of choosing a protamine dose, heparin can be assumed to have a half-life of about 30 minutes after intravenous injection.[L47396] The plasma half-life of heparin increases from about 30 min after an IV bolus of 25 units/kg to 60 minutes with a 100 unit/kg dose or to about 150 minutes with a 400 unit/kg dose.[A1870]
+DB01110	Miconazole has a terminal half-life of 24 hours.[L14021]
+DB01112	Approximately 80 minutes following intramuscular or intravenous injection.
+DB01114	21-27 hours
+DB01115	The terminal elimination half life of nifedipine is approximately 2 hours.[A190210,A190261]
+DB01117	2.2 to 3.2 days
+DB01118	The terminal half-life of amiodarone varies according to the patient, but is long nonetheless, and ranges from about 9-100 days. The half-life duration varies according to different sources. [A1903,A189666] According to the prescribing information for amiodarone, the average apparent plasma terminal elimination half-life of amiodarone is of 58 days (ranging from 15 to 142 days). The terminal half-life range was between 14 to 75 days for the active metabolite, (DEA).[L3561] The plasma half-life of amiodarone after one dose ranges from 3.2 to 79.7 hours, according to one source.[A36817]
+DB01119	Following oral administration, the plasma half-life of diazoxide varies from 9.5 to 24 hours in children with normal renal function and from 20 to 72 hours in adults with normal renal function.[A255627]
+DB01120	10.4 hours. Duration of action is 10-24 hours.
+DB01126	The terminal elimination half-life of dutasteride is approximately 5 weeks at steady state. This long half-life accounts for the serum concentrations remaining detectable for up to 4 to 6 months after discontinuation of treatment.[L10568]
+DB01128	5.9 days
+DB01129	1-2 hours (in plasma)
+DB01136	The half life of carvedilol is between 7-10 hours, though significantly shorter half lives have also been reported.[A182306,L7889,L7892]
+DB01137	The average terminal elimination half-life of levofloxacin is 6-8 hours.[A190663,L11638]
+DB01140	1.5 hours
+DB01142	The mean elimination half-life is reported to be of 15 hours.[T388]
+DB01150	1.3 hours
+DB01151	7-60+ hours; 70% eliminated renally
+DB01156	24 hours
+DB01162	Terazosin has a mean half life 12 hours though this can be as high as 14 hours in patients over 70 years and as low as 11.4 hours in patients 20 to 39 years old[FDA Label][A176831].
+DB01167	The terminal half-life of itraconazole generally ranges from 16 to 28 hours after a single dose and increases to 34 to 42 hours with repeated dosing.[L50051] The metabolite of itraconazole is excreted from the plasma more rapidly than the parent compound.[A34257]
+DB01168	10 minutes
+DB01171	1-2 hours (4 hours in cirrhotic patients); metabolites are renally excreted
+DB01173	13-20 hours
+DB01174	53 to 118 hours (mean 79 hours)
+DB01175	The elimination half-life of escitalopram is 27-32 hours, though this is increased by approximately 50% in the elderly and doubled in patients with reduced hepatic function.[A185420,L8513,L8516,L8522] The elimination half-life of escitalopram's primary metabolite, S-desmethylcitalopram, is approximately 54 hours at steady state.[A39738]
+DB01177	22 hours
+DB01181	7-15 hours. The elimination half-life increase appeared to be related to the increase in ifosfamide volume of distribution with age.
+DB01182	2-10 hours
+DB01183	The mean half life of naloxone hydrochloride is 1.8-2.7 hours intranasally, 1.4 hours intramuscularly, and 1.2 hours intravenously.[L33699] In neonates, the mean half life is 3.1 ± 0.5 hours.[L33699]
+DB01184	7 hours
+DB01188	1.7 hours for 1% topical solution.
+DB01190	The elimination half-life of clindamycin is about 3 hours in adults and 2.5 hours in children.[L11602,L11599] Half-life is increased to approximately 4 hours in the elderly.[L11602,L11599]
+DB01192	1.3 (+/-0.7) hours
+DB01193	The plasma elimination half-life is approximately 3 to 4 hours. The half-life of its metabolite, diacetolol, is 8 to 13 hours.
+DB01194	Due to its affinity for CAII, brinzolamide distributes extensively into the red blood cells (RBCs) and exhibits a long half-life in whole blood (approximately 111 days).[L46377]
+DB01195	In healthy subjects, intravenous flecainide has an average half life of 13 hours for a single dose and 16 hours for multiple oral doses.[A186853,L8878,L5056] In patients with a ventricular premature complex, flecainide has a half life of 20 hours.[A186853,L5056] The half life of meta-O-dealkylated flecainide, a major metabolite of flecainide, is 12.6h.[A186853]
+DB01197	2 hours
+DB01198	Elimination half life is approximately 5 hours (range 3.8 to 6.5 hours) and is prolonged to 11.9 hours in patients with hepatic insufficiency.
+DB01200	2-8 hours
+DB01202	The plasma half-life of levetiracetam is 6-8 hours and is not affected by dose or repeat administration. Half-life is increased in the elderly (by about 40%)[L8615] and those with renal impairment.[L8606,L8600]
+DB01203	The half life of nadolol is 20 to 24 hours.[L7922,L7925]
+DB01204	75 hours
+DB01205	Initial distribution half-life is 4 to 11 minutes and the terminal half-life is 40 to 80 minutes. Prolongation of the half-life to 1.3 hours in patients with moderate hepatic impairment and 2.4 hours in severely impaired patients. Compared to adults, the elimination half-life in pediatric patients was more variable, averaging 40 minutes (range: 20 to 75 minutes).
+DB01206	Approximately 94 minutes, however the metabolites have a serum half-life of 16 to 48 hours.
+DB01211	3-4 hours
+DB01212	The elimination half-life of ceftriaxone is 5.8-8.7 hours.[L15082] The half-life of ceftriaxone in the middle ear fluid has been estimated to be 25 hours.[L15082,A215627]
+DB01213	The plasma half-life of Antizol varies with dose, even in patients with normal renal function, and has not been calculated.
+DB01216	In healthy young subjects receiving finasteride, the mean elimination half-life in plasma was 6 hours ranging from 3 to 16 hours. In elderly patients over the age of 70 years, the half-life is prolonged to 8 hours.[L10565]
+DB01217	The elimination half-life of anastrozole is approximately 50 hours.[L8863,L8869,A186877]
+DB01220	Approximately 6 hours.
+DB01221	The reported half-life in preclinical studies for ketamine is 186 min.[A31883]
+DB01222	Budesonide has a plasma elimination half life of 2-3.6h.[L10601,L10604,L10607,L10622] The terminal elimination half life in asthmatic children 4-6 years old is 2.3h.[L10613]
+DB01224	The average terminal half-life of quetiapine is about 6-7 hours.[A185441,L8546]
+DB01225	The half-life of enoxaparin is about 4 hours after a single dose administered subcutaneously and about 7 hours after several doses.[L31538] One source mentions a half-life ranging from 1 hour to 4.5 hours.[A228363]
+DB01229	When a 24 hour infusion of 135 mg/m^2 is given to ovarian cancer patients, the elimination half=life is 52.7 hours.
+DB01233	The mean elimination half-life of metoclopramide in people with healthy renal function ranges from 5 to 6 hours but is prolonged in patients with renal impairment. Downward dose adjustment should be considered.[A184886,A185153,L8414]
+DB01234	The mean terminal half life of a 20mg oral tablet is 4 hours.[L10710] A 1.5mg oral dose of dexamethasone has a half life of 6.6±4.3h, while a 3mg intramuscular dose has a half life of 4.2±1.2h.[A188718]
+DB01235	2.3 hours for orally inhaled levodopa[FDA Label]. Oral levodopa has a half life of 50 minutes but when combined with a peripheral dopa decarboxylase inhibitor, the half life is increased to 1.5 hours[F4579].
+DB01236	The terminal elimination half-life of sevoflurane from the peripheral fat compartment is approximately 20 hours.[A249885]
+DB01238	The mean elimination half-lives are about 75 hours and 94 hours for aripiprazole and dehydro-aripiprazole, respectively.[L45859] For populations that are poor CYP2D6 metabolizers, the half-life of aripiprazole is 146 hours and these patients should be treated with half the normal dose.[L45859] Other studies have reported a half-life of 61.03±19.59 hours for aripiprazole and 279±299 hours for the active metabolite.[A177904]
+DB01240	The in vitro half-life of epoprostenol in human blood at 37&deg;C and pH 7.4 is approximately 6 minutes; the in vivo half-life of epoprostenol in humans is therefore expected to be no greater than 6 minutes.
+DB01242	Following oral administration of a single 150 mg dose of clomipramine, the average elimination half-life of clomipramine was 32 hours (range: 19-37 hours) and of desmethylclomipramine was 69 hours (range: 54-77 hours). Elimination half-life may vary substantially with different doses due to saturable kinetics (i.e. metabolism).
+DB01248	With plasma sampling up to 8 to 22 days after docetaxel infusion, the terminal elimination half-life was 116 hours.[L46466] Doses between 70 and 115 mg/m<sup>2</sup> with infusion times of 1 to 2 hours produce a triphasic elimination profile. The half-life of the alpha, beta, and gamma phases are 4 minutes, 36 minutes, and 11.1 hours, respectively.[L46476]
+DB01249	2.1 hours. In patients with significantly impaired renal function (mean creatinine clearance rate, 9.91 [&plusmn; 3.58] mL per minute), the plasma half-life is increased to 23 hours.
+DB01250	Olsalazine has a very short serum half-life, approximately 0.9 hours. Olsalazine-S has a half-life of seven days due to slow dissociation from the protein binding site.[A257063,L45023]
+DB01254	The terminal half-life of dasatinib is 3-5 hours.[L45171]
+DB01255	Plasma concentrations of unconverted lisdexamfetamine are low and transient, generally becoming non-quantifiable by 8 hours after administration. The plasma elimination half-life of lisdexamfetamine typically averaged less than one hour in volunteers ages six years and older. The plasma elimination half-life of dextroamphetamine was approximately 8.6 to 9.5 hours in pediatric patients six to 12 years and 10 to 11.3 hours in healthy adults.[L48280]
+DB01257	The half life of eculizumab is 270-375h[L6919] or 272±82h.[A2247]
+DB01259	Single-dose terminal half life: 14.2 hours Effective multiple-dose half life: 24 hours
+DB01261	Approximately 12.4 hours[FDA label]. Other studies have reported a half life of approximately 11 hours[A2260].
+DB01262	Decitabine has a half-life of 0.62 hours (49% CV) when administered intravenously at 15 mg/m<sup>2</sup> for three hours every eight hours over three days, and a half-life of 0.54 hours (43% CV) at 20 mg/m<sup>2</sup> for one hour once daily over five days.[L14962]
+DB01263	Posaconazole is eliminated with a mean half-life (t&frac12;) of 35 hours (range 20 to 66 hours).
+DB01264	The terminal elimination half-life of darunavir is approximately 15 hours when it is combined with ritonavir.[A2277,L9227]
+DB01267	The terminal elimination half-life of paliperidone is approximately 23 hours.
+DB01268	Following administration of a single oral dose in healthy volunteers, the terminal half-lives of sunitinib and its primary active metabolite are approximately 40 to 60 hours and 80 to 110 hours, respectively.
+DB01269	7.5 days (range: 4-11 days)
+DB01270	The estimated average vitreous elimination half-life is approximately nine days following intravitreal injection.[L38978] The half-life of ranibizumab implant is approximately 25 weeks.[L38983]
+DB01271	44 &plusmn; 19 minutes
+DB01273	The elimination half-life of varenicline is approximately 24 hours
+DB01275	Hydralazine has a half life of 2.2-7.8h in rapid acetylators and 2.0-5.8h in slow acetylators.[A186310,L8782] The half life in heart failure patients is 57-241 minutes with an average of 105 minutes and in hypertensive patients is 200 minutes for rapid acetylators and 297 minutes for slow acetylators.[A186817] Hydralazine is subject to polymorphic acetylation;[A244480] slow acetylators generally have higher plasma levels of hydralazine and require lower doses to maintain control of pressure. However, other factors, such as acetylation being a minor metabolic pathway for hydralazine, will contribute to differences in elimination rates.
+DB01276	2.4 hours[Label]
+DB01280	Nelarabine and ara-G are rapidly eliminated from plasma with a mean half-life of 18 minutes and 3.2 hours, respectively, in adult patients.[L40878] For pediatric patients, the half-life of nelarabine and ara-G are 13 minutes and 2 hours, respectively.[L40878] Because the intracellular levels of ara-GTP were so prolonged, its elimination half-life could not be accurately estimated.[L40878]
+DB01281	16.7 (12-23) days in healthy subjects; 13.1 (8-25) days in RA subjects; 14.3 days when subcutaneously administered to adult RA patients.
+DB01284	About 15 minutes following intravenous administration.
+DB01285	About 15 minutes following intravenous administration.
+DB01294	The terminal half-life of salicylic acid following a single oral dose of 525 mg bismuth subsalicylate is ranges from two to five hours. Bismuth has an intermediate half-life of 5 to 11 days and a terminal half-life of 21 to 72 days.[L32363]
+DB01296	The estimated half-life for glucosamine is 15 hours after an oral dose.[A232279] After a bolus intravenous injection of 1005 mg crystalline glucosamine sulfate, the parent drug has an apparent half life of 1.11 hours.[A232274]
+DB01306	Elimination half-life was found to be 81 minutes (following subcutaneous administration in healthy subjects).
+DB01307	After subcutaneous administration in patients with type 1 diabetes, insulin detemir has a terminal half-life of 5 to 7 hours depending on dose.[L42375]
+DB01309	Elimination half life= 42 minutes (following subcutaneous injection)
+DB01327	The serum half-life is approximately 1.8 hours following IV administration and approximately 2.0 hours following IM administration.
+DB01340	Half-lives for the periods 1 to 4 hours and 1 to 7 days after the intravenous administration of 2.5 mg cilazaprilat are 0.90 and 46.2 hours respectively.
+DB01362	Intrathecal half-life is 3.4 hours (mean). Intravascular is approximately 2 hours (with normal renal function).
+DB01393	1-2 hours
+DB01394	After several doses of 0.6 mg twice daily, the average elimination half-life of colchicine ranges from 26.6 to 31.2 hours.[L8138] Another study reported the elimination half-life ranging to be 20 to 40 hours.[A183608]
+DB01395	The serum half-life of drospirenone is estimated to be 30 hours.[A182591] The half-life of drospirenone metabolite excretion in the urine and feces is approximately 40 hours.[L7997]
+DB01403	Approximately 20 hours.
+DB01406	Approximately 24 hours.
+DB01409	The terminal half life of tiotropium is 24 hours in patients with COPD and 44 hours in patients with asthma.[L7090,L7093]
+DB01413	Healthy adult male volunteers (n=9) given cefepime had an average half-life of 2 hours. In patients requiring hemodialysis, the average half-life was 13.5 hours, and in patients requiring continuous peritoneal dialysis, the average half-life was 19 hours.[L42095,L42100]
+DB01416	2.09 to 2.84 hours
+DB01418	8 to 11 hours.
+DB01432	6 minutes
+DB01436	The half-life of alfacalcidol ranges from three to four hours.[L33284,L33369]
+DB01438	The mean elimination half-life of phenazopyridine is 7.35 hours in rats with healthy renal function.[A182174] The half-life in man is not readily vailable in the literature.
+DB01440	30 to 60 minutes
+DB01452	In humans, administered diamorphine has a half-life of approximately two to three minutes [L4999].
+DB01558	10-20 hours
+DB01576	11.75 hours.[L52145] In a study of post-stroke patients the half life was 16.0 hours in females and 12.4 hours in males.[A2505] Studies in healthy populations show a half life of 7.9 hours.[A177247]
+DB01577	The biological half-life has been reported in the range of 4 to 5 hours.
+DB01586	The estimated half-life ranges from 3.5 to 5.8 days.[A256277,A256678]
+DB01590	~30 hours.
+DB01591	The elimination half life of solifenacin ranges from 33-85 hours.[A181247]
+DB01593	The half-life of zinc in humans is approximately 280 days [L2091].
+DB01595	15-38 hours (mean elimination half life 26 hours).
+DB01597	The half-life of cilastatin is approximately 1h.[L7568,L7526,A181271]
+DB01603	25-60 minutes
+DB01609	The mean elimination half-life ranged from 8 to 16 hours following oral administration.
+DB01610	Approximately 4.08 hours. Increased in patients with renal function impairment.
+DB01611	A half-life of 123.5 days in plasma was observed following a single 200 mg oral PLAQUENIL dose to healthy male volunteers. Urine hydroxychloroquine levels were still detectable after 3 months with approximately 10% of the dose excreted as the parent drug. Results following a single dose of a 200 mg tablet versus i.v. infusion (155 mg), demonstrated a half-life of about 40 days and a large volume of distribution. Following chronic oral administration of hydroxychloroquine, the absorption half-life was approximately 3 to 4 hours and the terminal half-life ranged from 40 to 50 days.[L47576]
+DB01620	The terminal half-life of pheniramine administered via IV is 8-17 h.[A181640]
+DB01624	20 hours (range 12-28 hours) for the tablet form, 19 days for the depot form.
+DB01628	22 hours
+DB01656	Following oral administration, the plasma half-lives of roflumilast and roflumilast N-oxide are 17 hours and 30 hours, respectively.[L37564]
+DB01708	12 hours
+DB01914	The approximate half-life is 14.3 minutes following intravenous infusion. Gut glucose half-life was markedly higher in females (79 ± 2 min) than in males (65 ± 3 min, P < 0.0001) and negatively related to body height (r = -0.481; P < 0.0001).[A19407]
+DB02546	2 hours
+DB02703	Approximately 5 to 6 hours in adults.
+DB04339	The plasma half-life of carbicostine is 1.33 hours.[A230988]
+DB04794	1-2 hours
+DB04835	14-18 hours
+DB04839	Elimination Following oral or intramuscular administration, the plasma half-life is 38 and 96 hours, respectively.
+DB04841	18 days
+DB04849	12 to 35 hours
+DB04854	The apparent mean terminal elimination half-life of approximately 5 to 8 hours.[L32238]
+DB04861	d-nebivolol has a half life of 12 hours in CYP2D6 extensive metabolizers and 19 hours in poor metabolizers.[A182615,L7985]
+DB04868	15 hours
+DB04908	≈11 hours
+DB04911	The average terminal half-life of oritavancin is about 245 hours.[L8492] A pharmacokinetic study revealed a terminal half-life ranging from 135.8-273.8 hours.[A2933]
+DB04918	The half-life of active [ceftobiprole] following multiple-dose administration is approximately 3.3 hours.[L50442,L50472]
+DB04932	t1/2-alpha = minutes (10-20 minutes in rat); t1/2-beta = a few hours
+DB04951	The mean terminal half-life is approximately three hours in healthy subjects.[L26801]
+DB05018	The mean elimination half-life (t1/2) of migalastat ranges from approximately 3 to 5 hours for a single oral dose of 150 mg.[L47057] For the dose of 123 mg, the mean elimination half-life was estimated to be 4 hours.[L47036]
+DB05039	Indacaterol serum concentrations declined in a multi-phasic manner with an average terminal half-life ranging from 45.5 to 126 hours. The effective half-life, calculated from the accumulation of indacaterol after repeated dosing with once daily doses between 75 mcg and 600 mcg ranged from 40 to 56 hours which is consistent with the observed time-to-steady state of approximately 12-15 days.
+DB05109	33-50 hours
+DB05239	Following oral administration of COTELLIC 60 mg once daily in cancer patients, the mean elimination half-life (t1/2) was 44 (range: 23–70) hours.[L43717]
+DB05259	Not available.
+DB05271	After removal of the patch, plasma levels decreased with a terminal half-life of 5 to 7 hours. The pharmacokinetic profile showed a biphasic elimination with an initial half-life of 3 hours.
+DB05311	Following subcutaneous administration of 30 mg ecallantide, the mean elimination half-life was 2.0 ± 0.5 hours [FDA Label].
+DB05332	Immune thrombocytopenia patients, subQ = 3.5 days (median) (range 1-34 days)
+DB05351	Dexlansoprazole is eliminated with a half-life of approximately one to two hours.[A19573, L48827]
+DB05521	Telaprevir has a half-life of elimination of 4.0-4.7 hours after a single dose and an effective half life of 9-11 hours at steady state [FDA Label].
+DB05541	7-8h [A19180].
+DB05578	15 days
+DB05676	The average elimination half-life of this drug ranges from 6-9 hours.[A181226,L7501]
+DB05679	Following administration of a single subcutaneous dose of 45 mg or 90 mg in patients with psoriasis, the median half-life was 19.8 days and 21.2, respectively.[L9491] The estimated median terminal half-life of approximately 19 days in patients with Crohn’s disease or ulcerative colitis.[L9386]
+DB05812	In patients with mCRPC, the mean (± SD) terminal half-life of abiraterone in plasma is 12 (± 5) hours.[L40968, L40193]
+DB05829	1.5 hours.
+DB05889	In patients with relapsed or refractory ALL, the terminal half-life was 12.3 days.[L938, L50542]
+DB05990	The biological half-life of obeticholic acid is reported to be 24 hours.[L12738]
+DB06016	Cariprazine and its active metabolites have long half lives.[A247095] Terminal half-lives of cariprazine, DCAR, and DDCAR ranged from 31.6 to 68.4, 29.7 to 37.5, and 314 to 446 hours, respectively. The effective half-life, calculated from time to steady state, or the functional half-life of total active moieties was approximately one week.[A247060]
+DB06043	Estimated value of 11 days
+DB06081	The reported half-life is reported to be in the range of 16-27 hours.[F3457]
+DB06119	The terminal half life of cenobamate is 50-60h.[L10653]
+DB06151	The mean terminal half life of acetylcysteine in adults is 5.6 hours[L31383] and in pre-term neonates is 11 hours.[A228093]
+DB06153	The elimination half-life for pizotifen and N-glucuronide conjugate is about 23 hours [L2292].
+DB06168	26 days
+DB06186	Ipilimumab has a half life of 14.7 days.[A35118]
+DB06196	Following subcutaneous administration, mean elimination half-life was 1.4 ± 0.4 hours.[L49756]
+DB06204	The terminal half-life is about four hours after oral administration.[L47286]
+DB06206	About 2 hours
+DB06207	The elimination half-life of silodosin is 13.3 ± 8.07 hours. KMD-3213G, the main metabolite of silodosin, has an extended half-life of approximately 24 hours.[L32368]
+DB06209	The active metabolite has an elimination half-life of about 7.4 hours (range 2-15 hours).
+DB06210	About 21-32 hours in healthy patients. About 26-35 hours in patients with idiopathic thrombocytopenic purpura.
+DB06212	Terminal half life, oral dose = 12 hours.
+DB06216	24 hours (range of 13.4 - 39.2 hours)
+DB06218	The elimination half-life of the unchanged drug is approximately 13 hours and is not altered by different doses, multiple dosing or intravenous administration. The major O-desmethyl metabolite of lacosamide has an elimination half-life ranging from 15 to 23 hours).[L49191]
+DB06228	The terminal half life is 5-9 hours in adults and 11-13 hours in the elderly.
+DB06234	In post-transplant patients, the mean half-life of elimination was 4.32 hours.[L39322]
+DB06243	The terminal plasma elimination half-life of eflornithine was 3.5 hours, and the apparent steady-state plasma half-life of eflornithine was approximately 8 hours.[L49298,L49298]
+DB06273	The half life of tocilizumab is concentration dependent.[L12789] The terminal half life in rheumatoid arthritis patients is 21.5 days.[L12789] The absorption half life in rheumatoid arthritis and giant cell arteritis patients was 4 days, and in polyarticular juvenile idiopathic arthritis patients and systemic juvenile idiopathic arthritis patients was 2 days.[L12789]
+DB06282	The average half life of levocetirizine is 7.05±1.54 hours.[A181727]
+DB06285	The half-life of teriparatide in serum was approximately one hour following subcutaneous administration.[L42590]
+DB06287	Temsirolimus exhibits a bi-exponential decline in whole blood concentrations and the mean half-lives of temsirolimus and sirolimus were 17.3 hr and 54.6 hr, respectively.
+DB06288	Elimination is biphasic.[A232269] The elimination half-life of amisulpride is approximately 12 hours after an oral dose.[L32764] The mean elimination half-life is approximately four to five hours in both healthy subjects and patients undergoing surgery receiving intravenous amisulpride.[L32759]
+DB06290	The elimination half-life of simeprevir following 200mg dose administration is about 41 hours in HCV-positive patients and 10 to 13 hours in individuals without HCV infection.
+DB06292	The mean plasma terminal half-life (t<sub>1/2</sub>) for dapagliflozin is approximately 12.9 hours following a single oral dose of 10 mg.[L48246] In healthy subjects given a single oral dose of 50 mg of dapagliflozin, the mean terminal half-life was 13.8 hours.[A6757]
+DB06335	Saxagliptin = 2.5 hours; 5-hydroxy saxagliptin = 3.1 hours;
+DB06366	The median half-life of pertuzumab was determined to be 18 days based on a population pharmacokinetic analysis.[L14642]
+DB06401	~30 hours.
+DB06403	Ambrisentan has a terminal half-life of 15 hours. It is thought that steady state is achieved after around 4 days of repeat-dosing.
+DB06404	Following intravenous administration of a single dose, the half-life was 56 ± 36 hours.[L16586] Subcutaneous administration produces a half-life of 199.6 hours.[A19661]
+DB06480	The reported half-life of prucalopride is of around 18-20 hours.[A40255]
+DB06589	35 hours. Oral absorption is not the rate limiting step of elimination from the plasma.
+DB06590	1.60 hours (600 mg dose).
+DB06595	Elimination half life is approximately 21 hrs for midostaurin, 32 hrs for CGP62221 and 482 hrs for CGP52421.
+DB06602	The half-life is approximately 24 days [FDA Label].
+DB06605	12.7±8.55h[Label,A177565,A6897].
+DB06612	Mepolizumab has a mean terminal half-life of between 16 and 22 days.[L16518]
+DB06616	The mean (SD) bosutinib terminal phase elimination half-life (t<sup>1/2</sup>) was 22.5 ± 1.7 hours following a single oral dose of bosutinib.[L48355]
+DB06626	Axitinib has a half life of 2.5 to 6.1 hours.
+DB06636	Based on a population pharmacokinetics analysis of healthy subjects and patients, the mean plasma half-life of isavuconazole was 130 hours.[L49211]
+DB06637	Immediate release form = 3.5 hours; Extended release form = 5.47 hours;
+DB06643	After C<sub>max</sub>, serum denosumab concentrations declined over a period of 4 to 5 months with a mean half-life of 25.4 days (SD = 8.5 days; n = 46).[L49796]
+DB06650	In patients with CLL, the mean half-life at steady state was 17.1 days.[L12612] Similarly, in patients given ofatumumab subcutaneously, the steady-state elimination half-life was estimated at 16 days.[L15581]
+DB06655	Terminal half life of 13 hours[A6932].
+DB06663	The half-life is 12 hours.
+DB06674	Golimumab has a long half-life of about 2 weeks.
+DB06684	25 hours[Label,A38477]. Other studies show a half life of 24±5.2h with a single 40mg dose and 28.9±3.2h with repeated doses[A177628].
+DB06692	Following this distribution phase, a plasma half-life of about 150 minutes is observed. At later time points, (i.e., beyond 5 hours after dosing) there is a terminal elimination phase with a half-life of about 10 hours.
+DB06694	No information is available on xylometazoline pharmacokinetics.
+DB06695	Dabigatran has a half-life of 12-17 hours in adult patients and 12-14 hours in pediatric patients.[L34675, L34680]
+DB06698	The half-life of betahistine is 3-4 hours.[A220438,A220563,L16388]
+DB06699	Terminal half-life: 41.5 - 70.2 days; Absorption half-life: 32.9 hours; Half-life from injection site: 1.17 days.
+DB06700	The mean terminal half-life is 11.1 hours and may be prolonged in patients with renal and/or moderate to severe hepatic impairment.[A6991]
+DB06702	7-8 hours for the active metabolite 5-hydroxymethyl tolterodine
+DB06703	For adult patients, the half-life was estimated to be 1.80 (1.20, 6.55) hours. For pediatric aged 0 to <2 years, 2 to 6 years, 7 to 11 years, and 12 to < 18 years, the half-life was calculated to be 2.91 (1.60, 12.4), 1.91 (1.04, 2.70), 1.66 (0.91, 2.71), and 1.68 (1.31, 2.48) hours respectively.[L49891]
+DB06704	Physical half life = 13.2 hours
+DB06711	Half life has not been determined but effects last for 4 to 8 hours[L5807]. Other imidazoline compounds have half lives varying from 2 to 12 hours[T530].
+DB06720	11-12 minutes.
+DB06742	7-12 hours
+DB06756	In healthy volunteers (n=12) given 50 mg/kg of betaine, the elimination half-life was 14.38 h.[A252230] In volunteers given 100 mg/kg/day of betaine for 5 days, the distribution half-life was significantly longer, suggesting that the transport and redistribution processes of betaine were saturated.[L43110]
+DB06764	Following ocular administration of 0.05% tetryzoline, the mean serum half-life was approximately 6 hours.[A7044]
+DB06769	40 minutes
+DB06772	Following a one-hour intravenous infusion, plasma concentrations of cabazitaxel can be described by a three-compartment pharmacokinetic model with α-, β-, and γ- half-lives of four minutes, two hours, and 95 hours, respectively.[L47366]
+DB06774	Following oral ingestion of equipotent dose of 26.6 mg of pure capsaicin, the half life was approximately 24.9 ± 5.0 min [A32319]. Following topical application of 3% solution of capsaicin, the half-life of capsaicin was approximately 24 h [A32319]. The mean population elimination half-life was 1.64 h following application of a topical patch containing 179 mg of capsaicin [A32319].
+DB06779	Terminal Half life: Intravenous - 2 hours. Subcutaneous - 3-5hours
+DB06782	The drug has a short half life.
+DB06785	The elimination half-life (t½) following subcutaneous administration of a single 250-mcg dose is approximately 13 hours.[L43040, L43045]
+DB06791	Half-life is approximately 22 days
+DB06812	Povidone-Iodine is intended for topical application and is not eliminated.
+DB06817	9 hours
+DB06822	Anti-Xa activity is 82 minutes. Anti-IIa activity is 71 minutes.
+DB06825	The pharmacokinetics of triptorelin follows a 3 compartment model. The half lives are estimated to be 6 minutes, 45 minutes, and 3 hours respectively.
+DB08604	The terminal plasma half life of triclosan is 21 h.[A263242]
+DB08815	40 mg dose= 18 hours 120 mg - 160 mg dose = 29-37 hours
+DB08816	Ticagrelor has a plasma half life of approximately 8 hours, while the active metabolite has a plasma half life of approximately 12 hours.[A17595]
+DB08818	When injected by the intra-articular route hyaluronic acid has a half-life ranging from 17 hours to 1.5 days. The half-life of hyaluronic acid is longer for purified or formulations or preparations with high molecular weight.[L32193] It can vary according to the molecular weight of the administered HA, according to studies in animals. The metabolic half-life of hyaluronic acid in sheep was determined to be approximately 27 hours in pharmacokinetic studies. In sheep, HA is believed to undergo rapid elimination via the blood and liver.[A230128]
+DB08820	In a clinical study, the apparent terminal half-life was approximately 12 hours following a single dose of ivacaftor.[L6979] One source mentions the half-life ranges from 12 to 14 hours.[A179674]
+DB08822	The elimination half-life of azilsartan is approximately 11 hours.[L32918]
+DB08826	The half-life is 1.9 hours.
+DB08827	Lomitapide half-life is about 39.7 hours.
+DB08828	The half-life of vismodegib after a single dose is 12 days, and after continuous daily dosing is 4 days.[L45803]
+DB08864	Rilpivirine has a terminal half-life of 34-55 hours.[A31331]
+DB08865	Following single doses of crizotinib, the plasma terminal half-life was 42 hours.[L42460]
+DB08867	Mean elimination half-life, single oral dose, healthy subject = 32.4 ± 6.3 hours
+DB08868	The half-life of fingolimod and its active metabolite ranges from 6-9 days.[A38022,L12651]
+DB08870	The terminal half-life is approximately 4-6 days.[L39789]
+DB08871	about 40 hours
+DB08873	Boceprevir has a mean half-life of elimination of 3.4 hours [FDA Label].
+DB08874	Following oral administration of a single dose of 200 mg fidaxomicin in healthy adults, the elimination half-life of fidaxomicin was approximately 11.7 ± 4.80 hours.[L11575]
+DB08875	Cabozantinib has a long half-life of 55 hours.
+DB08876	The half life is between 18.9 to 28.7 min.
+DB08877	The mean elimination half-life of ruxolitinib is approximately 3 hours and the mean half-life of its metabolites is approximately 5.8 hours.[L31938]
+DB08879	Following administration of 10 mg/kg belimumab via intravenous infusion in adults with SLE, the distribution and terminal half-lives were 1.8 days and 19.4 days, respectively. Following subcutaneous administration of 200 mg belimumab once-weekly in adults with SLE, the distribution and terminal half-lives were 1.1 days and 18.3 days, respectively.[L42630]
+DB08880	The median half-life is 18 to 19 days.
+DB08881	The elimination half-life of Vemurafenib is estimated to be 57 hours (range of 30-120 hours).[A31274]
+DB08882	The terminal half life of linagliptin is 155 hours[A176948].
+DB08883	Perampanel has a long elmination half-life of about 105 hours.
+DB08884	The mean terminal elimination half-life of gadoxetate disodium (0.01 to 0.1 mmol/kg) has been observed in healthy volunteers of 22–39 years of age to be 0.91 to 0.95 hours.[L49926]
+DB08885	For the intravitreal formulation, the half-life was estimated to be 7.13 days.[A261130] For the intravenous formulation, following a dose of 4 mg per kg every two weeks administered intravenously, the elimination half-life of free ziv-aflibercept was approximately 6 days (range 4-7 days).[L45141]
+DB08886	The apparent half-life (%CV) of asparaginase _Erwinia chrysanthemi_ (recombinant)-rywn is 18.2 hours (16%).[L34719] Asparaginase _Erwinia chrysanthemi_ has a shorter half-life compared with the E. coli-derived preparations.[A7464]
+DB08887	The half life of EPA is 89 hours.
+DB08889	Following intravenous administration of doses ≥ 15 mg/m^2, carfilzomib was rapidly cleared from the systemic circulation with a half-life of ≤ 1 hour on Day 1 of Cycle 1.
+DB08893	The mean terminal elimination half-life of mirabegron in adults being treated for overactive bladder is approximately 50 hours.[L32853] In pediatric patients receiving the granule formulation for the treatment of neurogenic detrusor overactivity, the mean terminal elimination half-life is approximately 26-31 hours.[L32853]
+DB08895	~3 hours
+DB08896	Regorafenib, 160 mg oral dose = 28 hours (14 - 58 hours); M2 metabolite, 160 mg oral dose = 25 hours (14-32 hours); M5 metabolite, 160 mg oral dose = 51 hours (32-72 hours);
+DB08897	Plasma half-life = 2.4 minutes (indicating that aclidinium is very rapidly hydrolyzed in plasma into its two inactive metabolites and has a low chance of causing systemic side effects). Effective half-life = 5-8 hours.
+DB08898	Following intravenous administration of glucarpidase 50 units/kg in healthy adults, serum glucarpidase activity levels declined with a mean elimination half-life (t1/2) of 5.6 hours and serum total glucarpidase concentration declined with a mean elimination half-life of 9 hours. [L39855]
+DB08899	The mean terminal half-life (t1/2) for enzalutamide in patients after a single oral dose is 5.8 days (range 2.8 to 10.2 days). Following a single 160 mg oral dose of enzalutamide in healthy volunteers, the mean terminal t1/2 for N-desmethyl enzalutamide is approximately 7.8 to 8.6 days.[L43227]
+DB08901	After oral administration of 45 mg ponatinib once daily for 28 days in cancer patients, the terminal elimination half-life is 24 hours (range of 12 - 66 hours).[L52425]
+DB08904	The circulatory half-life of certolizumab is of 14 days.[A176606]
+DB08906	Following repeat-dose inhaled administration, the plasma elimination phase half-life averaged 24 hours.[L40838,L44456,L46481] A study of 24 healthy Caucasian males showed a half-life of 13.6 hours following intravenous administration and 17.3-23.9 hours following inhalation.[A7490]
+DB08907	In a clinical study, the terminal half-life of canagliflozin was 10.6 hours for the 100mg dose and 13.1 hours for the 300 mg dose [FDA label].
+DB08908	The dimethyl fumarate metabolite monomethyl fumarate (MMF) has a short half-life of about 1 hour. MMF does not accumulate after repeated doses of dimethyl fumarate.[L43752]
+DB08910	Healthy subjects = 9.4 hours; Multiple myeloma patients = 7.5 hours.
+DB08911	The estimated elimination half-life is 3.9 to 4.8 days.[L45558]
+DB08912	The mean terminal half-life of dabrafenib is 8 hours after oral administration. Hydroxy-dabrafenib's terminal half-life (10 hours) parallels that of dabrafenib while the carboxy- and desmethyl-dabrafenib metabolites exhibit longer half-lives (21 to 22 hours).[L41955]
+DB08913	The half-life is relatively long at 11.4 days for radium-223.
+DB08916	Afatinib is eliminated with an effective half-life of approximately 37 hours [L2937]. Thus, steady-state plasma concentrations of afatinib were achieved within 8 days of multiple dosing of afatinib resulting in an accumulation of 2.77-fold (AUC0-∞) and 2.11-fold (Cmax) [L2937]. In patients treated with afatinib for more than 6 months, a terminal half-life of 344 h was estimated [L2937].
+DB08917	The terminal half-life of ferric carboxymaltose ranges from 7-12 hours.[L49379] The elimination half-life in pediatric patients was approximately 9.7 hours.[L49379]
+DB08918	The apparent terminal elimination half-life of extended-release levomilnacipran is approximately 12 hours.[L47946]
+DB08930	The half-life of dolutegravir is 14 hours.[A7514]
+DB08931	About 12 hours in patients and 7 hours in healthy subjects.
+DB08932	The half-life of elimination of macitentan is 16 hours.[L39105, A174082] The half-life of elimination of the active metabolite is 40-66h.
+DB08934	Sofosbuvir has a terminal half life of 0.4 hours [FDA Label].
+DB08935	The terminal half-life was 25.5 days in patients with CLL and 35.3 days in patients with relapsed or refractory FL. In patients with LN, the median elimination half-life was 22.4 days.[L54521]
+DB08936	about 12 h.
+DB09020	Data regarding the half life of bisacodyl is not readily available. The half life of the active metabolite, BHPM, in lactating women was 7.3 h after a single 10 mg oral dose and 10.0 h after multiple doses.[A207700]
+DB09029	The half-life ranged from 22 to 31 days in plaque psoriasis subjects following intravenous and subcutaneous administration across all psoriasis trials.[L39600] The mean elimination half-life was 27 days.[L42280]
+DB09033	Vedolizumab has a long terminal elimination half-life of 25 days.[L48216,L48221]
+DB09035	The serum half life of nivolumab is approximately 20 days[A35187] with an elimination half life of 26.7 days.[A35290]
+DB09037	The terminal half-life of pembrolizumab is 22 days.[L38934]
+DB09038	The apparent terminal elimination half-life was found to be 12.4 h based on population pharmacokinetic analysis.[L13688]
+DB09040	29.9 hours in healthy patients.
+DB09045	In a pharmacokinetic study of 20 healthy adults, the average half-life of dulaglutide administered at various doses was approximately 3.75 days (89.9 hours). This extended half-life allows for once-weekly dosing.[A234419] Prescribing information indicates a half-life of approximately 5 days.[L30380]
+DB09048	96 hours with CV% of 61.
+DB09049	6-11 hours.
+DB09051	week 0: 7.52 min week 22: 35.9 min
+DB09052	Blinatumomab has a half-life of 2.10 hours. In pediatric patients, the half-life was 2.19 hours in the first cycle of blinatumomab at the recommended dose.[L44311]
+DB09053	The elimination half-life of ibrutinib is of approximately 4-6 hours.[T148]
+DB09061	The CBD component of sublingual Sativex was found to have a half life (t1/2) of 1.44hr, while buccal Sativex was found to have a half life (t1/2) of 1.81hr.
+DB09063	The terminal half life is 41 hours.
+DB09065	The terminal plasma half-life of cobicistat is approximately 3 to 4 hours.
+DB09066	Corifollitropin alfa has a longer half-life compared with FSH and thus requires less frequent dosing [A32516]. Corifollitropin alfa has an elimination half-life of 70 hours (59-82 hours) [L2270].
+DB09068	Mean terminal half­life is approximately 66 hours
+DB09070	The elimination half-life is approximately 45 h [L1720].
+DB09073	The mean plasma elimination half-life of palbociclib is 29 hours.[A176792]
+DB09074	Following a single oral dose in patients with cancer, the mean terminal half-life was 6.10 hours.[A246025]
+DB09075	The terminal elimination half-life of edoxaban following oral administration is 10 to 14 hours.
+DB09076	The effective half-life after once-daily inhaled dosing is 11 hours.[L44466]
+DB09077	The terminal half-life is 10 days
+DB09078	The terminal elimination half­life of lenvatinib is approximately 28 hours.
+DB09079	The terminal elimination half-life of nintedanib is approximately 10-15 hours.[L8459,A185123] In patients with idiopathic pulmonary fibrosis, the effective half-life of nintedanib has been estimated to be approximately 9.5 hours.[L8453,A185123]
+DB09082	The effective half-life for vilanterol, as determined from inhalation administration of multiple doses, is 11 hours.[L44461] The plasma elimination half-life, as determined from inhalation administration of multiple doses of vilanterol 25 mcg, is 21.3 hours in patients with COPD and 16.0 hours in patients with asthma.[L46481] For a single dose inhaled administration, the plasma elimination phase half-life averaged 2.5 hour.[L46606]
+DB09083	2 hours.
+DB09084	Approximately 13 h after oral administration [L1121], with a terminal half life of about 7.7 h [A31528].
+DB09085	Tetracaine is hydrolyzed rapidly in the plasma; therefore, half-life has not been determined.
+DB09089	The elimination half life is approximately 1 hour following a single oral dose of 2mg/kg [A19692], and 2.77 hours following a single oral dose 200 mg [L872].
+DB09090	The mean elimination half life is approximately 1.5 hours [L873].
+DB09099	The half-life of endogenous somatostatin is 1-3 minutes due to rapid degradation by peptidase enzymes present in the plasma and tissues [A20384].
+DB09100	Data regarding the half life of thyroid extract is not readily available as it is a mixture of many compounds.[L11755] Levothyroxine, a synthetic form of T4, has a half life of 6.2 days in euthyroid patients and 7.5 days in hypothyroid patients.[A190894] T3 has a half life of 1.0 days in euthyroid patients and 1.4 days in hypothyroid patients.[A190894]
+DB09102	Following multiple dose administration of daclatasvir in HCV-infected subjects, with doses ranging from 1 mg to 100 mg once daily, the terminal elimination half-life of daclatasvir ranged from approximately 12 to 15 hours.
+DB09104	N/A
+DB09105	Approximately 5 days.
+DB09107	In CKD patients on peritoneal dialysis with IV administration: 134 ± 65 hours In CKD patients on peritoneal dialysis with SC administration: 139 ± 67 hours
+DB09108	At initial assessment following administration of 50 IU/kg simoctocog alfa in adolescent or adult patients with severe haemophilia A, the mean terminal half-life (T1/2) was 17.05 ± 11.23 h [L1115]. The mean T1/2 in pediatric patients was 12.50 ± 4.17 h [L1115]. At 6-month assessment in adolescent or adult patients with the same dose, the value was 14.05 ± 4.70 h [L1115].
+DB09119	The apparent plasma half-life of eslicarbazepine is 10-20 hours in healthy subjects and 13-20 hours in epilepsy patients. Steady-state plasma concentrations are attained after 4 to 5 days of once daily dosing.
+DB09122	The mean half life of peginterferon beta-1a is approximately 78 h in patients with MS[L31438], however, the half-life is highly variable and depends on duration of treatment and other factors.[A227983]
+DB09123	Elimination half-life of dienogest is around 9-10 hours. The half-life of urinary metabolites excretion is 14 hours [L931].
+DB09128	After multiple once-daily administrations, the terminal elimination half-lives of brexpiprazole and its major metabolite, DM-3411, were 91 hours and 86 hours, respectively.[L46417]
+DB09134	The elimination half-life was 1.5 hr in healthy volunteers (n=12) receiving 50 and 150 mL of ioversol 68%.[L41780] In patients with renal dysfunction, the elimination half-life of ioversol is prolonged.[L41785]
+DB09140	Approximately 122.24 seconds
+DB09143	Half-life ~ 28 days (2)
+DB09146	6 hours.
+DB09153	17 minutes
+DB09154	18-54 min [A19414]
+DB09156	After intravenous administration to healthy adult subjects, the plasma iopromide concentration-time profile shows an initial distribution phase with a half-life of 0.24 hours; a main elimination phase with a half-life of 2 hours; and a terminal elimination phase with a half-life of 6.2 hours.[L46906]
+DB09161	Technetium Tc 99m decays by isomeric transition with a physical half-life of 6.02 hours. Blood clearance studies indicate that the fast clearing component clears with a t½ of 4.3 minutes at rest, and clears with a t½ of 1.6 minutes under exercise conditions. The myocardial biological half-life is approximately six hours after a rest or exercise injection. The biological half-life for the liver is approximately 30 minutes after a rest or exercise injection.
+DB09166	The average elimination half life of etizolam following a single oral dose of 0.5mg is 3.4 hours but may be increased up to 17 hours depending on the rate of metabolism [L884]. The main metabolite α-hydroxyetizolam displays a longer elimination half life of 8.2 hours [A19776].
+DB09220	The elimination half life is approximately 1 hour [A20328].
+DB09268	The terminal half-life of sodium picosulfate is 7.4 hours in adults and 7 hours in pediatric patients.[L43832]
+DB09270	The pharmacokinetic properties may vary between different brands but studies have reported a half-life of ubidecarenone of 21.7 h.[A31414]
+DB09272	The mean plasma elimination half-life ranged from 3.7 hours to 6 hours.
+DB09285	2h [L1498]
+DB09287	Following a two-day split-dosing regimen of an oral suspension containing 140 grams of PEG 3350 in healthy subjects, the mean half life was 4.1 hours.[L6421]
+DB09292	The half life of sacubitril is 1.1 to 3.6 hours, and the half life of it's metabolite LBQ657 is 9.9 to 11.1 hours.
+DB09299	The reported half-life for tenofovir alafenamide is of 0.51 hours.[A178231]
+DB09300	The half life of elimination is 1-5 hours [A7905].
+DB09302	In monotherapy, the median half-life of alirocumab at steady state was 17–20 days in patients receiving alirocumab at SC doses of 75 or 150 mg every 2 weeks. As statin therapy increases the production of PCSK9, statin co-administration is thought to shorten alirocumab half-life; therefore the median apparent half-life of alirocumab was reduced to 12 days at equivalent alirocumab doses. However, this difference is not considered clinically significant and does not change dosing recommendations.
+DB09312	The half-life of equine immunoglobulin after ATGAM infusion was found to be 5.7 ± 3.0 days in one group of recipients. The range for half-life was 1.5 to 13 days.
+DB09320	Intramuscular injection of benzylpenicillin has a plasma half-life of 30 minutes [L783].
+DB09325	The terminal plasma elimination half-life following the ingestion of fluoridated drinking water generally ranges from 3 to 10 hours.[L7685] The half-life of sodium fluoride in the bones is 20 years.[L7697]
+DB09329	14.69 ± 3.79h for adults aged ≥18 years [FDA label] 13.43 ± 4.05 for children 12 to <18 years [FDA label]
+DB09330	The population estimated mean half-life is 48 hours.[L43453]
+DB09331	Intravenous daratumumab has a terminal half life of 18 ± 9 days.[L13290] Subcutaneous daratumumab has a half life of 20 days.[L13296]
+DB09353	Intended for local use only, no systemic absorption.
+DB09407	Elimination half-life has been reported to be 27.7 hours following an overdose of 400 mEq magnesium in an adult.
+DB09462	30 - 45 minutes
+DB09481	Half life of 27.7 hours reported with overdose of 400mEq of magnesium in an adult [L593].
+DB09488	The mean terminal half-life for acrivastine was 1.9 ± 0.3 hours following single oral doses and increased to 3.5 ± 1.9 hours at steady state. The terminal half-life for the propionic acid metabolite was 3.8 ± 1.4 hours.
+DB09493	Technetium Tc 99m decays by isomeric transition with a physical half-life of 6.02 hours. The technetium Tc 99m is well retained in the blood pool with an estimated biological half-life of approximately 29 hours [FDA Label].
+DB09512	Simethicone is not systemically absorbed and so these data are not readily available.[A228308]
+DB09517	The terminal elimination half-life for drug-bound iron was approximately 1 hour, with the value varying by dose but not by rate of administration. In adults, the shortest terminal elimination half-life of 0.825h occurs with the 62.5 mg/4 min dosing regimen and the longest value of 1.45h is achieved with 125 mg/7 min regimen. In pediatric patients, the half-life was 2 hours following administration of 1.5 mg/kg dose and 2.5 hours following administration of 3.0mg/kg dose.[L666]
+DB09532	The elimination half life of synthetic human secretin is 45 minutes [FDA Label].
+DB09543	The plasma half-life for salicylate is 2 to 3 hr in low doses and about 12 hr at usual anti-inflammatory doses. The half-life of salicylate may be as long as 15 to 30 hr at high therapeutic doses or when there is intoxication.
+DB09564	The half-life after subcutaneous administration is determined primarily by the rate of absorption from the subcutaneous tissue. On average, the half-life at a steady state is approximately 25 hours independent of dose.[L42400]
+DB09570	The terminal half-life (t1/2) of ixazomib was 9.5 days based on a population PK analysis.[L51234]
+DB11059	No pharmacokinetic data available.
+DB11061	This pharmacokinetic data does not apply to povidone.
+DB11073	No readily available data regarding the half-life of cetylpyridinium chloride is available [L2757] and various products that actually contain cetylpyridinium chloride as an active ingredient suggest that no pharmacokinetic data are available for the agent [L2760].
+DB11077	Great than 24h [L1789].
+DB11082	Intended for local use only, no systemic absorption.
+DB11092	The half-life for the decay of the salivary elimination rate constant was 13 min [A19597].
+DB11094	Although certain studies suggest the half-life of 1,25-hydroxyvitamin D3 may be approximately 15 hours, the half-life of 25-hydroxyvitamin D3 appears to have a half-life of about 15 days [L1782]. Intriguingly however, the half-lives of any particular administration of vitamin d can vary and in general the half-lives of vitamin D2 metabolites have been demonstrated to be shorter overall than vitamin D3 half-lives with this being affected by vitamin d binding protein concentrations and genotype in particular individuals [A32185].
+DB11097	The half-life of psyllium husk is not formally documented at this time. Regardless, because psyllium husk is largely not adsorbed when administered, it is believed that the drug may not exhibit any kind of half-life [T145].
+DB11098	Some reports have shown that after absorption, most body potassium exchanges rapidly with a half-life of less than 7 hours.[A32222]
+DB11100	When studied in cattle, sheep, and horses, the half-life of allantoin is in the range of 1 to 2.5 hours [FDA Label].
+DB11104	The terminal half-life of SF6 in blood was approximately 10 minutes for the 0.3 mL/kg dose. (At the 0.03 mL/kg dose, terminal half-life could not be estimated.)
+DB11110	The study of the half-life of magnesium citrate is very difficult due to the half-life of the available isotopes for magnesium.[A19349]
+DB11117	No information regarding half-life.
+DB11118	In normal rat brain, blood-derived ammonia was rapidly converted to glutamine, indicating very short half-life of less than 3 seconds [L2033].
+DB11124	To refer to the pharmacokinetic data of L-epinephrine, refer to the drug entry for [DB00668].
+DB11130	The half-life of opium ranges between 3-10 hours.[T136]
+DB11133	Approximate half-life values in a compartmental study of ALA, EPA and DHA are 1h, 39-67h and 20h, respectively [A19369, A19370].
+DB11156	In pigs, following intravenous administration, pyrantel exhibited a half-life of 1.75 +/- 0.19 h [A32291].
+DB11158	Pharmacokinetic studies have not been performed as pectin is not absorbed.
+DB11168	The terminal-phase elimination half-life following a single oral dose of 2025 mg calcium theronate in healthy adult Chinese subjects was approximately 2.7 hours [A27266].
+DB11181	No pharmacokinetic data available.
+DB11242	Half-life is about 4 hr [L2115].
+DB11311	Approximately 60h [A19411].
+DB11312	Initial half life = 7.8 hr Terminal half life = 9.9 hr
+DB11321	As cod liver oil consists of the component compounds of eicosapentaenoic acid (EPA), docosahexaenoic acid (DHA), vitamin A, and vitamin D [A33159, L2872, L2871] further information about the half-lives of these cod liver oil components can be found by searching for fish oil, vitamin A, and vitamin D on DrugBank.
+DB11326	According to human cases of poisoning, the elimination half-life of boric acid ranges from 13 to 24 hours [A32450, L2140].
+DB11358	No pharmacokinetic data available.
+DB11362	Selexipag's terminal half life is 0.8-2.5 hours. The active metabolite's terminal half life is 6.2-13.5 hours.
+DB11363	The mean elimination half life is 33 hr for alectinib and 31 hr for M4.
+DB11365	The half life of radiolabelled intravenous sennoside B in rats was 8.568±0.651h[A176990].
+DB11431	Moxidectin reporter terminal half-life is 20.2 days.[A33398]
+DB11563	The mean half-life of sebelipase alfa following intravenous administration ranged from 5.4 to 6.6 minutes.[L39337]
+DB11569	13 days
+DB11580	The mean (%CV) terminal elimination half-life of ravulizumab is 49.6 (18.3) days in patients with paroxysmal nocturnal hemoglobinuria and 51.8 (31.3) days in patients with atypical hemolytic uremic syndrome.[L39690]
+DB11581	The half-life of venetoclax is reported to be 19-26 hours, after administration of a single 50-mg dose [A40022], [FDA label].
+DB11588	The half-life of carbon monoxide at room air temperature is 3-4 hours. 100% oxygen reduces the half-life to 30-90 minutes; hyperbaric oxygen at 2.5 atm (atmosphere units) with 100% oxygen reduces it to 15-23 minutes [L2552].
+DB11591	The mean half life of elimination is 14.5h [FDA Label].
+DB11595	The half life of atezolizumab is 27 days.[A18492,A181223]
+DB11597	The half life is 16 ± 4 days following IV administration and 18 ± 5 days following IM administration.
+DB11607	Following a single intravenous dose of 50 IU/kg in previously-treated adult patients with severe haemophilia A, mean half life (t1/2) ranged from 19 to 20.9 h. Mean t1/2 in adolescent patients 12 to 18 years of age ranged from 16 to 17.5 h. Mean t1/2 in pediatric patients < 12 years of age ranged from 12.3 to 15.9 h [FDA Label].
+DB11608	Following administration of a single intravenous dose of 50 IU/kg of eftrenonacog alfa in patients ≥19 years of age with hemophilia B, the mean terminal half life (t1/2) was 77.6 hours [FDA Label]. In pediatric and adolescent patients (< 18 years of age) receiving the same dose, the mean t1/2 ranged from 66.49 to 82.22 hours [FDA Label].
+DB11611	Not possible to calculate plasma elimination half-life based on plasma concentrations of lifitegrast, but reported to be relatively short in rat I.V. pharmacokinetics study [A19223].
+DB11614	The half life of elimination is 15.9 h in children 2-5 years old, 12.3 h in children 6-11 years old, 5.9 h in adults, and 8.7 h in geriatric patients [FDA Label].
+DB11627	Evaluation of pharmacokinetic properties is not required for vaccines.
+DB11640	The average elimination half-life of amifampridine was 3.6 to 4.2 hours and 4.1 to 4.8 hours for the 3-N-acetyl amifampridine metabolite.[L36425]
+DB11642	Pitolisant has a plasma half-life of 10-12 hours.[L1471] After administration of a single dose of 35.6 mg, the median half-life of pitolisant was approximately 20 hours.[L8063]
+DB11644	The half life of tafamidis is 49h.[L11280]
+DB11652	A pharmacokinetic study revealed a half-life of approximately 5.38 hours.[A193593] Prescribing information mentions a geometric mean half-life of about 8.21 hours.[L12945]
+DB11660	The half-life after application of latanoprostene bunod in rabbits was 1.8 hours in cornea, 2.1 hours in aqueous humor, and 4.6 hours in the iris/ciliary body [A31285].
+DB11677	Due to multiple peak concentrations of the heptanoate metabolite, the half life of triheptanoin could not be determined.[L14612]
+DB11689	Selumetinib is characterized by a short half-life.[A193536] The elimination half-life associated with a dose of 25 mg/m<sup>2</sup> in pediatric patients is 6.2 hours.[L12852] In a study observing the pharmacokinetic effects of various selumetinib regimens in select Japanese patients, the half-life ranged from 9.2- 10.6 hours.[A193536] In other studies where selumetinib 75 mg is administered twice daily, the half-life is reported to be approximately 13 hours.[A193422]
+DB11700	The elimination had life of setmelanotide is approximately 11 hours.[L24569]
+DB11703	After administering a single oral dose of 100 mg acalabrutinib, the median terminal elimination half-life of the drug was found to be 0.9 (with a range of 0.6 to 2.8) hours.[L10241] The half-life of the active metabolite, ACP-5862, is about 6.9 hours.[L10241]
+DB11712	The apparent half-life of tezacaftor is approximately 57.2 hours.[A179665,L6829]
+DB11714	Based on baseline clearance rate, the geometric mean terminal half-life is 18 days.[L12621,L12627]
+DB11718	The mean (CV%) terminal half-life (t<sub>1/2</sub>) of encorafenib is 3.5 hours (17%).[L12216]
+DB11730	At steady-state in patients with advanced cancer, the mean plasma effective half-life of ribociclib was 32 hours.[L51529] In healthy adults receiving the 600 mg dose, the mean apparent plasma terminal half-life of ribociclib ranged from 29.7 to 54.7 hours and mean apparent oral clearance of ribociclib ranged from 39.9 to 77.5 L/h.[L51529]
+DB11751	The mean half life of oral cabotegravir is 41 hours.[L31188] The mean half life of intramuscular extended-release cabotegravir is 5.6-11.5 weeks.[L31193]
+DB11753	The reported half-life when a dose of 250 mg of rifamycin was administered is 3 h.[A39998]
+DB11761	Tenapanor's FDA label states that its half-life could not be determined during clinical trials due to its minimal systemic absorption resulting in plasma concentrations below the limit of quantitation (i.e. less than 0.5 ng/mL).[L8558]
+DB11763	The elimination half-life of momelotinib and the M21 metabolite is four to eight hours.[L48186]
+DB11767	The half-life will depend on the administered concentration. At 200 mg every 2 weeks, half-life is up to 10 days in patients with rheumatoid arthritis (RA) at steady state. At 150 mg every 2 weeks, half-life is up to 8 days in patients with RA at steady state. After the last steady state dose of 150 and 200 mg, the time to reach nondetectable concentration is 28 and 43 days, respectively.[L45454]
+DB11771	The geometric mean (CV%) terminal half-life of tremelimumab was 16.9 days (19%) after a single dose and 18.2 days (19%) during steady-state.[L43652]
+DB11793	Following multiple daily doses of 300 mg of niraparib, the mean half-life (t<sub>1/2</sub>) is 36 hours.[L43277]
+DB11817	The elimination half-life in patients with rheumatoid arthritis is approximately 12 hours. The elimination half-life was 10.8 hours in intubated patients with COVID-19 who received baricitinib via nasogastric (NG) or orogastric (OG) tube.[L41760]
+DB11823	The mean terminal half-life (t1/2) ranges from 7 to 12 hours.[L12999]
+DB11828	The mean half life of elimination ranges from 7-17 h following a single dose [FDA Label]. The mean plasma half life during multiple doses is 14.6 h for neratinib, 21.6 h for M3, 13.8 h for M6, and 10.4 h for M7.
+DB11834	Mean half-life of guselkumab is approximately 15 to 18 days in subjects with plaque psoriasis [L52700].
+DB11866	12.8 days[L9554].
+DB11901	The mean effective half-life for apalutamide in patients with NM-CRPC was approximately 3 days at steady-state.[L45538]
+DB11914	The mean elimination half-life was approximately 24.5 days.[L49369]
+DB11921	The half-life of deflazacort ranges from 1.1 to 1.9 h [A18725,L6703]
+DB11942	Selinexor has a mean half-life of elimination of 6-8 hours.[label,A180151,A180154,A180157]
+DB11945	The terminal half-life is approximately 6.1 days in patients with solid tumours receiving 10 mg/kg.[L48121]
+DB11951	The half-life for lemborexant at doses of 5mg and 10mg is 17 and 19 hours, respectively.[L10863]
+DB11967	The mean (CV%) terminal half-life (t1/2) of binimetinib is 3.5 hours (28.5%).[L48606]
+DB11976	The serum elimination half life anifrolumab in a phase 1 trial in patients with scleroderma was 0.84 days for a 0.1 mg/kg single dose, 1.24 days for a 0.3 mg/kg single dose, 2.96 days for a 1.0 mg/kg single dose, 4.07 days for a 3.0 mg/kg single dose, and 7.70 days for a 10.0 mg/kg single dose.[A237044]
+DB11978	The reported half-life of glasdegib is of 17.4 hours.[T367]
+DB11979	The terminal phase elimination half-life of elagolix is recorded as being 4 to 6 hours [FDA Label].
+DB11986	Entrectinib has a half-life of elimination of 20 h.[L8081] The active metabolite, M5, has a half-life of 40 h.
+DB11988	The terminal elimination half-life of ocrelizumab was 26 days.[L42895]
+DB11994	4-10h [A19300].
+DB11995	The mean plasma elimination half-life (%CV) of avatrombopag is approximately 19 hours (19%).[L49941]
+DB12001	The mean plasma elimination half-life for abemaciclib in patients was 18.3 hours (72% CV) [FDA Label].
+DB12010	R406 has a half-life of elimination of approximately 15 h [A32934,L52150].
+DB12015	The mean half life of alprelisib is 8 to 9 hours.[L6652]
+DB12023	The half-life of Benralizumab is estimated to be 15-18 days.[A31293]
+DB12095	Following a single 500 mg oral dose of telotristat ethyl in healthy subjects, the apparent half-life was approximately 0.6 hours for telotristat ethyl and 5 hours for telotristat.[L43342]
+DB12130	The mean plasma half-life (t½) of lorlatinib was 24 hours (40%) after a single oral 100 mg dose of lorlatinib [FDA Label].
+DB12141	The reported median half-life of gilteritinib was of approximate 45-159 hours.[L4833]
+DB12159	There is limited human data on the half-life of dupilumab.[L7192] In single-dose pharmacokinetic studies, the mean half-life of dupilumab following intravenous or subcutaneous administration ranged from 4.8 to 7 days in rats and 11.7 to 20.5 days in cynomolgus monkeys.[L7369,L7372] In these studies, the mean half-life was comparable was comparable following intravenous and subcutaneous administration.[L7369]
+DB12169	The half-life of tralokinumab is approximately 22 days.[L39287]
+DB12218	The half-life of capivasertib is 8.3 hours.[L48691]
+DB12240	The terminal half-life of polatuzumab vedotin is approximately 12 days (95% CI: 8.1 to 19.5 days) at Cycle 6. The terminal half-life of unconjugated MMAE is approximately four days after the first dose of polatuzumab vedotin.[L6658]
+DB12243	The mean terminal elimination half-life of edaravone is approximately 4.5 to nine hours. The half-lives of its metabolites range from three to six hours.[L41810]
+DB12267	The half-life of brigatinib at steady-state was 25 hours.[L1028]
+DB12278	In three studies including a total of 37 healthy volunteers mean elimination half-life was 14.1, 20.1 and 22.1 hours, respectively [L2315].
+DB12281	The average half-life of luspatercept is approximately 11 days.[L42455]
+DB12301	The elimination half-life determined of doravirine is 15 hours.[L12729]
+DB12371	The apparent elimination half-life is approximately 30 hours [FDA label].
+DB12499	There is limited information on the half life of clascoterone.[L15626]
+DB12500	The half life of fedratinib is 41 hours with a terminal half life of 114 hours.[L8090]
+DB12513	Omaveloxolone has a terminal half-life of 57 hours.[L45424]
+DB12597	The terminal elimination half-life asciminib is 5.5 hours when administered at 40mg twice daily and 9.0 hours when administered at 200mg twice daily.[L38995]
+DB12612	The half-life of ozanimod ranges from 17-21 hours.[A189321,A192744,L12582]
+DB12893	Sacituzumab govitecan has a mean half-life of 16 hours, while free SN-38 has a mean half-life of 18 hours.[L13002, A193731]
+DB12917	The mean terminal elimination half-life of bimekizumab in patients with plaque psoriasis was 23 days.[L39665]
+DB12941	The half-life of darolutamide and its active metabolite, keto-darolutamide is about 20 hours.[L10872] A phase 1 study determined a terminal half life ranging between 10-15 hours.[A189054]
+DB13007	The elimination half-lives of enfortumab vedotin and MMAE are 3.4 days and 2.4 days, respectively.[L10836]
+DB13133	In patients with Type 3 von Willebrand disease who were previously treated on-demand with any vWF product prior to study entry, the mean (SD) half-life of recombinant vWF at steady state was 16.5 (4.13) hours. In patients who were previously treated prophylactically with a plasma-derived vWF product, the mean (SD) half-life was 14.1 (6.13) hours.[L40049]
+DB13139	3.3 - 4 hours
+DB13147	Please refer to [DB00085].
+DB13161	The mean terminal elimination half-life is estimated to be 135 to 177 days in CSF, and 63 to 87 days in plasma [FDA Label].
+DB13170	half-life (t½) cannot be calculated due to negligible systemic absorbance
+DB13173	Following intraventricular infusions of 300 mg of cerliponase alfa, the median CSF half-life was 6.2, 7.4 and 7.7 hours on day 1, week 5 and week 13, respectively.[A264354, L51319]
+DB13192	The mean half-life of human antihemophilic factor administered in hemophilic A patients is 14.8 hours.[L1056]
+DB13231	No pharmacokinetic data available.
+DB13761	Tilactase half-life at 35ºC is registered to be 123.77 min. This half-life can be affected by temperature in an inversely proportional manner.[A32597]
+DB13853	Despite the medication being studied and discussed as early as the 1980s, detailed pharmacokinetic information about it is not readily accessible and limited new pharmacokinetic data has only been determined for the drug for the first time only very recently (as recently as 2007) [A32615]. Consequently, after anethole trithione was administered to twenty-two healthy Chinese volunteers, the half-life observed was about 3.78 +/- 2.12 hours [A32615].
+DB13867	15.1 hours for intranasal [DB08906][F4361] and 24 hours for the inhaled formulation[F4364]. A study of 24 healthy Caucasian males showed a half life of 13.6 hours following intravenous administration and 17.3-23.9 hours followed inhalation[A7490]. 7.8 hours for intravenous [DB00588][F4358][FDA Label]. A study of 24 healthy Caucasian males shows a half life of 14.0 hours following intravenous administration and 10.8 hours following inhalation[A7490].
+DB13874	Enasidenib has a terminal half-life of 7.9 days.[L49981]
+DB13879	The elimination half life (t1/2) is approximately 6 hours [FDA Label].
+DB13881	The mean half life was 16.8 days in pediatric and young adult relapsed/refractory B-cell acute lymphoblastic leukemia (ALL) patients.[L41230]
+DB13886	IgG1 has a half-life of 23—25 days, whereas, the half-life of IgG3 is only 9 days [L2227].
+DB13923	Emcicizumab presents a long half-life ranging from 27.8 to 34.4 days.[FDA label, A31279]
+DB13928	One of the major properties of semaglutide is its long half-life of 168 h.[A31425] The long half-life is attributed to its albumin binding. This lowers the renal clearance and protects semaglutide from metabolic breakdown.[L8678,L8681]
+DB13932	Based on the pharmacokinetic preclinical studies performed with VN-rzyl and previous studies with different AAVV, it is possible to determine that the half-life of VN-rzyl is approximately 1.7 hours.[A31485]
+DB13944	Testosterone enanthate presents a long half-life in the range of 7-9 days.[A31616]
+DB13961	The half-life of EPA is recorded to be about 37 hours while that of DHA is documented to be about 46 hours [FDA Label].
+DB13968	The registered clearance rate is reported to be in a range of 5-60 h. This value depends on the studied factor.[L2266]
+DB13985	The mean (± standard deviation) effective blood elimination half-life is 3.5 (±1.4) hours and the mean terminal blood half-life is 71 (± 28) hours [L42160].
+DB14004	The half-life is approximately 23 days (23%) [L1858].
+DB14007	In preclinical studies, DTPA has been shown to present a very short half-life of 18.5-31.8 min after intravenous administration.
+DB14012	About 19 days [L2347].
+DB14039	Erenumab exhibits non-linear kinetics as a result of binding to the CGRP receptor [FDA Label]. Lower than 2-fold accumulation was recorded in trough serum concentrations (Cmin) for episodic and chronic migraine patients following subcutaneous administration of 70 mg once-monthly and 140 mg once-monthly doses [FDA Label]. Serum trough concentrations approached steady state by 3 months of dosing [FDA Label]. The effective half-life of erenumab was observed to be 28 days [FDA Label].
+DB14040	The plasma half-life after an intravenous infusion is approximately 27 days.[L12318]
+DB14041	The mean half-life recorded for fremanezumab was similar across doses for Japanese and Caucasian study subjects and was estimated to be approximately 31-39 days.[A33125,L11749]
+DB14042	Between 1 and 600 mg of galcanezumab, the mean serum half-life ranged from 25 to 30 days.[A33112] On average, the elimination half-life of galcanezumab was approximately 27 days.[L42060]
+DB14112	The mean half-life was determined to be a range from approximately 26 to 30 days [FDA Label].
+DB14126	The reported half-life of tenofovir is of 32 hours.[A178231]
+DB14500	In one clinical study, the apparent half-life of oral potassium was between 1.6 and 14 hours.[A186967] A radio tracer study determined that the biological half-life of radiolabeled potassium ranges from 10 to 28 days.[A186973]
+DB14509	The half life of lithium carbonate is 18 to 36 hours[FDA Label]. Other sources say it may be 7 to 20 hours[L5858].
+DB14512	The terminal half life of an inhaled dose is approximately 5 hours[FDA Label] though it has been reported as 5.8 hours by other sources[F4292,A176906].
+DB14513	Magnesiums biologic half-life is reported to be approximately 1000 hours or 42 days.[A39559]
+DB14539	6-8 hours
+DB14540	6-8 hours
+DB14544	6-8 hours
+DB14568	The terminal half-life at steady state is 58 hours in patients with relapsed or refractory AML, 98 hours in patients with newly diagnosed AML who were also treated with azacitidine, and 129 hours in patients with cholangiocarcinoma.[L41870]
+DB14582	Patisiran has a terminal elimination half-life of 3.2 ± 1.8 days [FDA Label].
+DB14597	Lanadelumab has a half-life of approximately 2 weeks after subcutaneous administration.[L45108]
+DB14669	The half life of betamethasone in an intramuscular injection of 3mg betamethasone acetate and 3mg betamethasone phosphate is 12.47 ± 1.91 h.[A214277]
+DB14707	The elimination half-life (CV%) at steady state is 20.3 days (29%).[L39804]
+DB14713	The terminal elimination half-life (mean and 90% confidence interval) for inotersen is 32.3 (29.4, 35.5) days.[L49711]
+DB14723	In healthy subjects, the half-life of larotrectinib following oral administration is 2.9 hours.[L49816]
+DB14740	Hyaluronidase has a half life of two minutes, but a duration of action of 24-48 hours due to its high potency.[A199053,A199065]
+DB14754	7.1 hours[FDA Label]. Other studies have found the mean half life to be 6.1 ± 1.2 hours in fasted subjects and 5.9 ± 1.2 hours in fed subjects[A176744].
+DB14761	Remdesivir has an elimination half-life of 1 hour following a single 30-minute intravenous infusion. Under the same conditions, the elimination half-lives of the remdesivir metabolites [GS-441524] and GS-704277 are 27 hours and 1.3 hours, respectively.[L18438] A 10mg/kg intravenous dose in non-human primates has a plasma half-life of 0.39h.[A191379] The nucleoside triphosphate metabolite has a half-life of 14h in non-human primates.[A191379] The nucleoside triphosphate metabolite has a half-life of approximately 20 hours in humans.[A191382]
+DB14762	The terminal elimination half-life was approximately 28 days in patients with plaque psoriasis and 21 days in patients with Crohn’s disease.[L39885]
+DB14766	The mean plasma elimination half-life (t<sub>1/2</sub>) of etrasimod is approximately 30 hours.[L48496]
+DB14840	The average half-life of ripretinib is 14.8 hours.[L13769]
+DB14864	The systemic half life of bolucizumab is 4.4±2.0 days.[L9089] The elimination half life is 108h for a 3mg dose and 103h for a 6mg dose.[L9104]
+DB14901	The terminal elimination half-life of inclisiran is approximately 9 hours.[L30468]
+DB14910	The geometric mean elimination half-life in patients with ulcerative colitis was approximately 9.3 days.[L48646]
+DB14921	Mavacamten has a variable terminal t1/2 that depends on CYP2C19 metabolic status. Mavacamten's terminal half-life is 6-9 days in CYP2C19 normal metabolizers (NMs), which is prolonged in CYP2C19 poor metabolizers (PMs) to 23 days.[L41680]
+DB14960	Following subcutaneous administration of 0.66 mg/kg/wk in pediatric patients with growth hormone deficiency, the half-life was 28.3 hours. Somatrogon was detected in the circulation for about 6 days after the last dose.[L39362]
+DB14962	In a pharmacokinetic study, the median elimination half-life of trastuzumab deruxtecan was about 5.8 days.[L10842]
+DB14973	The mean elimination half-lives of abrocitinib and its two active metabolites, M1 and M2, range from three to five hours.[L39769]
+DB14999	The mean terminal elimination half-life of interferon-beta varies from 8 minutes to about 4 hours.[A191859,L12081]
+DB15011	A single 30 mg dose of avacopan given with food to healthy subjects resulted in mean elimination half-lives of 97.6 and 55.6 hours for avacopan and its M1 metabolite, respectively.[L38919]
+DB15035	Following administration of a single oral dose of 160 mg or 320 mg of zanubrutinib, the mean half-life is approximately 2 to 4 hours.[L10163]
+DB15044	The terminal elimination half-life of tafasitamab is approximately 17 days.[L15292]
+DB15090	Tezepelumab has an elimination half-life of ~26 days.[L39504]
+DB15091	The mean terminal elimination half-life of upadacitinib ranged from 8 to 14 hours following administration of the extended-release formulation.[L10896,L10905] In clinical trials, approximately 90% of upadacitinib in the systemic circulation was eliminated within 24 hours of dosing.[L10896]
+DB15102	Following administration of a single oral dose of 13.5 mg pemigatinib, the geometric mean elimination half-life (t½) of pemigatinib was 15.4 (51.6% CV) hours.[L13050]
+DB15171	The half-life is approximately five days.[A246265,L41815]
+DB15233	The half life of avapritinib is 32-57h.[L40363]
+DB15270	The terminal elimination half-life of efgartigimod alfa ranges from 80 to 120 hours.[L39496]
+DB15283	The median terminal half-life is 7.5 hours, with a range of 6.8 to 7.5 hours.[L39985]
+DB15303	Faricimab has an estimated mean apparent systemic half-life of 7.5 days.[L40026]
+DB15305	The terminal elimination half-life of risdiplam is approximately 50 hours in healthy adults.[L15336]
+DB15328	Ubrogepant has an elimination half-life of 5-7 hours.[L10926]
+DB15395	The mean (CV%) half-life of elranatamab is 22 (64%) days at a dose of 76 mg.[L47815]
+DB15401	The mean half-life of danicopan is 7.9 hours.[L50381]
+DB15463	The mean elimination half-life of belzutifan is 14 hours.[L35995]
+DB15528	There is limited pharmacokinetic information on onasemnogene abeparvovec.
+DB15566	Oral prednisolone acetate has a plasma half life of 2-3 hours.[L9449]
+DB15568	Adagrasib has a terminal elimination half-life of 23 hours.[L44361]
+DB15569	Sotorasib has a terminal elimination half life of 5.5 ± 1.8 hours.[A235168,L34288]
+DB15617	The plasma-half live of intravenous iron is about 1-4 days.[L11617]
+DB15626	The terminal half-life is 25.5 (24.4, 26.3) days.[L43090]
+DB15627	The mean terminal elimination half-life of dostarlimab is 25.4 days.[L33320]
+DB15654	There is limited pharmacokinetic information.
+DB15673	The median half-life ranged from 10 to 12 days following following oral administration, and 8 to 12 weeks following subcutaneous administration.[L42990]
+DB15685	Selpercatinib has a half-life of 32 hours in healthy individuals.[L13604]
+DB15719	The terminal half life of belantamab mafodotin was 12 days after the first dose and 14 days at steady state.[L15326]
+DB15762	The terminal half-life of satralizumab is approximately 30 days (range 22-37 days).[L15536]
+DB15766	At steady-state, retifanlimab has an elimination half-life of 19 days.[L45603]
+DB15822	Pralsetinib has a plasma elimination half-life of 14.7 ± 6.5 hours following a single dose and 22.2 ± 13.5 hours following multiple doses.[L15986]
+DB15874	The elimination half life was 108 ± 17 minutes for males and 89 ± 28 minutes for females.[L16398]
+DB15935	The mean terminal half life of lumasiran is 5.2 hours.[L23519]
+DB15982	Following a single oral dose administration of 300 mg radiolabeled berotralstat, the median elimination half-life of berotralstat was approximately 93 hours, ranging from 39 to 152 hours.[L26661]
+DB16098	The elimination half-life of atogepant following oral administration is approximately 11 hours.[L38739]
+DB16165	The half life of a 10 mg dose of finerenone in 4 healthy men was 17.4 hours in plasma and 12.3 hours in whole blood.[A236519] The terminal half life of finerenone is approximately 2-3 hours.[L34739]
+DB16199	The terminal elimination half-life is approximately 3 weeks.[L49479]
+DB16200	The half-life (t<sub>1/2</sub>) of iptacopan at steady state is approximately 25 hours after administration of 200 mg twice daily.[L49066]
+DB16226	The mean half life of maralixibat is 1.6 hours.[L38834]
+DB16258	The terminal half-life of nirsevimab was approximately 69 days.[L44146]
+DB16371	The transition from non-linear to linear clearance phase was estimated to take approximately 1.56 days, after which the effective linear half-life of glofitamab is approximately 6.54 days.[L45698]
+DB16394	Tixagevimab has a half-life of 87.9 ± 13.9 days.[L39411]
+DB16650	The terminal half-life of deucravacitinib was 10 hours.[L43150]
+DB16655	Based on non-compartmental analysis, the mean half-life (SD) was 3.8 (1.7) days (individual values ranging up to 8.8 days) following the first treatment intravenous dose of teclistamab.[L43597]
+DB16672	A full dose of epcoritamab (48 mg) has a half-life of approximately 22 days at the end of the third treatment cycle.[L46516]
+DB16678	The mean (CV%) terminal half-life was 8.4 (41%) days after the first treatment dose and 12.2 (49%) days at 16 weeks after the first treatment dose.[L47765]
+DB16691	The mean half-life of nirmatrelvir, administered alongside ritonavir, is 6.05 hours.[L39544]
+DB16693	The mean half-life of insulin icodec is approximately 196 hours,[A263818] reported as roughly one week in drug prescribing information.[L50758,L50763]
+DB16694	The median half life in patients with PNH is 8.0 days.[L34095]
+DB16695	The terminal half life of amivantamab-vmjw is 11.3 ± 4.53 days.[L34193]
+DB16699	The median half-life of vutrisiran was 5.2 h (2.2 to 6.4 h range) in healthy subjects given a single dose of 25 mg.[L42065]
+DB16703	The mean elimination half-life of belumosudil following oral administration is 19 hours.[L34749]
+DB16778	The terminal elimination half-life (%CV) of lutetium Lu 177 vipivotide tetraxetan is 41.6 hours (68.8%)[L41280]
+DB17097	The mean (CV%) steady state terminal half-life is 10 days (57%).[L51139]
+DB17256	The median terminal half-life of tarlatamab-dlle is 11.2 days.[L50743]
+DB17831	There is no information available.

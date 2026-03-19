@@ -1,0 +1,960 @@
+ID,pb
+DB00002,There is no information available.
+DB00005,No significant protein binding has been identified.
+DB00006,"Other than thrombin and red blood cells, bivalirudin does not bind to plasma proteins."
+DB00007,"Leuprolide displays _in vitro_ binding to human plasma proteins between 43% and 49%.[L10310, L13781, L13784, L13787, L13790, L13814, L34415]"
+DB00009,Not available.
+DB00014,27.3%
+DB00016,No information of serum protein binding available.
+DB00019,The plasma protein binding of pegfilgrastim is unlikely.[L10022]
+DB00026,Not Available
+DB00035,"Following radioiodination (125I) in the N-terminal, the fraction of plasma protein binding of desmopressin was reported to be 17.3 ± 1.5% in a pharmacokinetic study involving healthy subjects [A31736]."
+DB00040,"Glucagon has not been described in the literature as bound to a protein in serum.[A181649,A181667,L7634,L7637,L7640,L7643,L7658]"
+DB00050,86%
+DB00073,Not available.
+DB00080,"Daptomycin reversibly binds plasma proteins between 90-94% and independently of concentration.[A231449, L32534, A231574, A231579] Although daptomycin is mainly bound to serum albumin (HSA; 85-96%), it also binds appreciably to α-1-acid-glycoprotein (AGP; 25-51%).[A231574, A231579, A231584] Surface plasmon resonance (SPR) experiments revealed that daptomycin also binds a number of other plasma proteins including α-1-antitrypsin, low-density lipoprotein (LDL), hemoglobin, sex hormone-binding globulin (SHBG), hemopexin, fibrinogen, α2-macroglobulin, β2-microglobulin, high-density lipoprotein (HDL), fibronectin, haptoglobulin, transferrin, and IgG.[A231579] Of these, it was determined that the main determinants of plasma binding were HSA, AGP, α-1-antitrypsin, LDL, SHBG, and hemopexin.[A231579] Consistent with observations regarding calculated distribution volumes, daptomycin protein binding tends to decrease with decreasing renal function, being approximately 88% in patients with creatinine clearance <30 mL/min, approximately 86% in those on hemodialysis, and approximately 84% in those on continuous ambulatory peritoneal dialysis (CAPD).[L32534]"
+DB00083,A pharmacokinetic study in mice and rats revealed significant binding to albumin after subcutaneous injection or intranasal administration.[A231854]
+DB00085,"Pancrelipase acts locally in the GI tract and it is not absorbed in any significant amount thus, the protein binding is not relevant.[L2521]"
+DB00091,About 50% of the administered dose is taken up by erythrocytes while about 34% is bound to lipoproteins.[A174088] Prescribing information for Sandimmune states that 90% is mainly bound to lipoproteins.[L3002]
+DB00099,There is limited information available.
+DB00103,Data regarding the protein binding of agalsidase beta is not readily available.[L16383]
+DB00104,"Approximately 65% of the dose is bound in the plasma to lipoproteins and albumin.[L14513,L14528]"
+DB00108,No information is available.
+DB00112,>97% of serum VEGF is bound to bevacizumab.[A192939]
+DB00115,Very high (to specific plasma proteins called transcobalamins); binding of hydroxocobalamin is slightly higher than cyanocobalamin [FDA label.
+DB00126,25%
+DB00136,"Calcitriol is approximately 99.9% bound in blood, mostly by an alpha-globulin vitamin D binding protein [FDA Label]."
+DB00140,60%
+DB00152,90-94%
+DB00153,"Ergocalciferol is not found significantly distributed circulating in plasma. It is known to be found in its bound form to the vitamin D plasma protein.[T592] The parent compound of ergocalciferol does not bind directly to plasma proteins, however, 70-90% of its metabolites such as cholecalciferol and calcitriol are found in the bound form.[A177670]"
+DB00158,Very high to plasma protein
+DB00162,"Less than 5% of circulating vitamin A is bound to lipoproteins in blood in normal condition, but may be up to 65% when hepatic stores are saturated because of excessive intake. When released from liver, vitamin A is bound to retinol-binding protein (RBP). Most vitamin A circulates in the form of retinol bound to RBP."
+DB00163,"Vitamin E is bound to lipoproteins in blood[A176104,A176363]."
+DB00165,"Pyridoxine main active metabolite, pyridoxal 5’-phosphate, is released into the circulation (accounting for at least 60% of circulating vitamin B6) and is highly protein bound, primarily to albumin."
+DB00169,"The protein binding documented for cholecalciferol is 50 to 80% [T527]. Specifically, in the plasma, vitamin D3 (from either diet or the skin) is bound to vitamin D-binding protein (DBP) produced in the liver, for transport to the liver. Ultimately, the form of vitamin D3 reaching the liver is 25-hydroxylated, and such 25-hydroxycholecalciferol is bound to DBP (α2-globulin) whilst circulating in the plasma [F4048]."
+DB00175,"Due its polarity, pravastatin binding to plasma proteins is very limited and the bound form represents only about 43-48% of the administered dose. However, the activity of p-glycoprotein in luminal apical cells and OATP1B1 produce significant changes to pravastatin distribution and elimination.[A177682]"
+DB00176,~77-80% (plasma protein) [FDA Label].
+DB00177,"Valsartan is highly bound to serum proteins (95%), mainly serum albumin.[L11305]"
+DB00178,Protein binding of ramipril is about 73% and that of ramiprilat about 56%.[FDA Label] Protein binding is independent of concentration over the range of 0.1&mu;g/mL-10&mu;g/mL
+DB00181,The protein binding is approximately 30%.[L40278]
+DB00182,The reported protein binding of amphetamine is relatively low and register to be of 20%.[A174292]
+DB00184,Less than 5%
+DB00186,Reports indicate that 85% of lorazepam administered dose is protein bound.[T388]
+DB00187,"55% bound to human plasma protein, while the acid metabolite is 10% bound."
+DB00188,"Over the concentration range of 100 to 1000 ng/mL, bortezomib is about 83% bound to human plasma proteins.[L14177]"
+DB00190,"It is widely accepted that the protein binding of carbidopa is 76%. However, more studies are required or the presentation of the source of this information."
+DB00193,About 20% of the administered dose is found to bind to plasma proteins. Protein binding appears to be independent of concentrations up to 10μg/mL. Saturation only occurs at concentrations outside of the clinical range.[F4679]
+DB00195,50%
+DB00196,"The protein binding of fluconazole is low and estimated to be 11 to 12%.[L11043,A178792]"
+DB00198,"The binding of the active oseltamivir carboxylate metabolite to human plasma protein is negligible at approximately 3 % while the binding of oseltamivir to human plasma protein is 42%, which is insufficient to cause significant displacement-based drug interactions.[F3094]"
+DB00199,Erythromycin demonstrates 93% serum protein binding in the erythromycin propionate form.[A174454] Another resource indicates that erythromycin protein binding ranges from 80 to 90%.[A33081]
+DB00200,"Very high (90%). Cobalamins are extensively bound to two specific plasma proteins called transcobalamin 1 and 2; 70% to transcobalamin 1, 5% to transcobalamin 2."
+DB00201,"Plasma protein binding of caffeine has not been determined for neonates or infants. In vitro studies indicate a protein binding of about 10%-36%. Caffeine is reversibly bound to plasma proteins.[T722,L9851]"
+DB00203,"It is generally observed that sildenafil and its main circulating N-desmethyl metabolite are both estimated to be about 96% bound to plasma proteins [F3850, F3853, F3856, F3859, F3883, F3886, L5611, L5614]. Nevertheless, it has been determined that protein binding for sildenafil is independent of total drug concentrations [F3850, F3853, F3856, F3859, F3883, F3886, L5611, L5614]."
+DB00207,"The serum protein binding of azithromycin varies in humans, decreasing from 51% at 0.02 µg/mL to 7% at 2 µg/mL [FDA label]."
+DB00209,Trospium is approximately 80% protein bound in plasma.[L51629]
+DB00213,Approximately 98%[FDA label]
+DB00215,"The binding of citalopram (CT), demethylcitalopram (DCT) and didemethylcitalopram (DDCT) to human plasma proteins is about 80%.[L47941]"
+DB00216,Plasma protein binding is moderate and approximately 85%.
+DB00218,"50% bound to serum proteins, independent of drug concentration."
+DB00220,Nelfinavir in serum is extensively protein-bound (>98%).[L36485]
+DB00222,Plasma protein binding of glimepiride is greater than 99.5%.[L10319]
+DB00223,Bound to plasma proteins in varying degrees.
+DB00225,Gadodiamide does not bind to human serum proteins in vitro.[L49881]
+DB00227,"Both lovastatin and its β-hydroxy acid metabolite are highly bound (>95%) to human plasma proteins, largely due to its lipophilicity. Animal studies demonstrated that lovastatin crosses the blood-brain and placental barriers.[F4661,F4664]"
+DB00230,"Pregabalin is not plasma protein bound.[A31165,L7066]"
+DB00231,"It has been recorded that about 96% of unchanged temazepam is bound to plasma proteins [F3718, L5539]."
+DB00233,50-60%
+DB00235,Milrinone is approximately 70% bound to human plasma proteins.[L31483]
+DB00242,Cladribine is bound approximately 20% to plasma proteins.[L50693] Protein binding is independent of concentration in vitro.[L50688]
+DB00243,"Approximately 62% of the administered dose of ranolazine is bound to plasma proteins.[A174946,L3580] Ranolazine appears to have a higher binding affinity for alpha-1 acid glycoprotein.[A175030,L5473]"
+DB00244,"In an in vitro study, at 2.5 mcg/mL, mesalamine and N-Ac-5-ASA are 43±6% and 78±1% bound, respectively, to plasma proteins. Protein binding of N-Ac-5-ASA does not appear to be concentration dependent at concentrations ranging from 1 to 10 mcg/mL.[L44196]"
+DB00245,About 95% of the administered dose of benztropine is found bound to plasma proteins.[T445]
+DB00246,"Ziprasidone is extensively protein bound with over 99% of the drug bound to plasma proteins, primarily albumin and alpha1-acid glycoprotein.[A190594,L7342]"
+DB00248,Moderately bound (40% to 42%) to human plasma proteins in a concentration-independent manner.
+DB00250,70 to 90%
+DB00252,Phenytoin is roughly 90% protein bound.[A188760]
+DB00254,"While there is limited information available, tetracyclines bound to plasma proteins in varying degree.[L42880]"
+DB00257,98% [L5170]
+DB00264,Metoprolol is not highly bound to plasma proteins and only about 11% of the administered dose is found bound. It is mainly bound to serum albumin.[A175141]
+DB00268,40% bound to plasma proteins with a blood-to-plasma ratio of 1:1 [FDA label].
+DB00273,"Topiramate is not highly bound to plasma proteins, with an estimated plasma protein binding of 9-17% according to some studies.[A175246,A175249] The FDA label indicates that the protein binding of topiramate is 15-41%.[L10544]"
+DB00275,Olmesartan is highly bound to plasma proteins. 99% of the administered dose is found in a bound state with no penetration in red blood cells.[L5566]
+DB00276,96-98%
+DB00277,"40%, primarily to albumin."
+DB00278,54%
+DB00279,"Liothyronine presents a very large binding to plasma proteins and around 99.7% of the administered dose can be found bound.[T460] Liothyronine is found to be bound to thyroxine-binding globulin, thyroxine-binding prealbumin and albumin. It is important to consider that only the little unbound portion of liothyronine is metabolically active.[L5587]"
+DB00281,"The protein binding recorded for lidocaine is about 60 to 80% and is dependent upon the plasma concentration of alpha-1-acid glycoprotein [F4349, L5948]. Such percentage protein binding bestows lidocaine with a medium duration of action when placed in comparison to other local anesthetic agents [L5948]."
+DB00282,Pamidronate is approximately 54% protein bound in serum.[L13892]
+DB00284,"As only 1-2% of an orally administered dose is absorbed into the circulation, acarbose is unlikely to be subject to clinically relevant protein binding.[L31633]"
+DB00285,"Venlafaxine and ODV is 27% and 30% bound to plasma proteins, respectively.[L43030]"
+DB00286,Conjugated estrogens are bound to plasma proteins and this bound state can represent around 50-80% of the administered dose.[T147] It circulates in the blood mainly bound to sex-hormone binding globulin and albumin.[A38238]
+DB00287,No information is available.
+DB00289,"At therapeutic concentrations, 98.7% of plasma atomoxetine is bound to protein, with 97.5% of that being bound to albumin, followed by alpha-1-acid glycoprotein and immunoglobulin G.[A175669]"
+DB00290,1%
+DB00291,99%
+DB00292,"76%, primarily to serum albumin."
+DB00293,>93%
+DB00294,Etonogestrel is highly bound to plasma proteins being mainly albumin followed by sex-hormone binding globulin.[L5695] The protein bound form of the etonogestrel represents around 96-99% of the administered dose.[T55]
+DB00295,"Morphine is 35% protein bound, the metabolite morphine-3-glucuronide is 10% protein bound, and morphine-6-glucuronide is 15% protein bound.[A176059]"
+DB00296,"Ropivacaine is 94% protein-bound in plasma, primarily to α1-acid glycoprotein.[L42140]"
+DB00297,Bupivacaine is ~95% protein bound.[L34100]
+DB00300,"_In vitro_ binding of tenofovir to human plasma or serum proteins is <0.7 and <7.2%, respectively, over the tenofovir concentration range 0.01 to 25 μg/mL [FDA label]."
+DB00302,"Tranexamic acid is approximately 3% protein-bound in plasma at therapeutic concentrations. As it does not bind to serum albumin, it is likely that this protein binding is accounted for by tranexamic acid's binding to serum plasminogen.[L31858]"
+DB00303,"Ertapenem binds to plasma proteins in a concentration-dependent manner. It is highly bound to human plasma proteins, primarily to albumin.[L14339] Protein binding is saturable at higher doses, at which the unbound fraction of the drug increases disproportionately.[A255567] In healthy young adults, the protein binding of ertapenem decreased as drug plasma concentrations increased. At an approximate plasma concentration of <100 micrograms (mcg)/mL, ertapenem was 95% bound, and this percentage dropped to 85% when the plasma concentration increased to 300 mcg/mL.[L14339]"
+DB00310,"Approximately 75 percent of the drug is bound to plasma proteins, 58 percent of the drug being bound to albumin.[FDA Label] This is caused by an increased affinity of the drug to erythrocyte carbonic anhydrase."
+DB00313,Protein binding is linear at low concentrations with a free fraction of approximately 10% at 40 mcg/mL but becomes non-linear at higher concentrations with a free fraction of 18.5% at 135 mcg/mL.[label] This may be due to binding at separate high and low-affinity sites on albumin proteins.[A178066] Binding is expected to decrease in the elderly and patients with hepatic dysfunction.
+DB00315,"Zolmitriptan and its active N-desmethyl metabolite remain approximately 25% bound to plasma proteins over a concentration range of 10-1000 ng/mL.[A198747, L12978]"
+DB00316,"The binding of acetaminophen to plasma proteins is low (ranging from 10% to 25%), when given at therapeutic doses.[L4396]"
+DB00317,90% primarily to serum albumin and alpha 1-acid glycoproteins (independent of drug concentrations).
+DB00318,7-25% bound to plasma proteins [FDA label].
+DB00320,"DHE is 93% bound to plasma proteins [L38469, L38459]"
+DB00321,Very highly protein bound (95%) in plasma and tissues [FDA Label].
+DB00327,The protein-bound form of hydromorphone corresponds to about 8-19% of the administered dose.[A176468]
+DB00328,"Indometacin is a weak organic acid that is 90-99% bound to protein in plasma over the expected range of therapeutic plasma concentrations [A177949,L6778]. Like other NSAIDs, indometacin is bound to plasma albumin [A177949] but it does not bind to red blood cells. [A177874]"
+DB00330,Ethambutol is 20-30% bound to protein in plasma.[L31748] Data regarding which proteins ethambutol binds to are not readily available.
+DB00331,Metformin is negligibly bound to plasma proteins.[L40243]
+DB00332,The protein binding of ipratropium is very low as the level of circulating ipratropium is very minimal. The bound state represents only from 0-9% of the administered dose.[T445]
+DB00333,"Methadone is highly bound to plasma proteins. While it primarily binds to α1-acid glycoprotein (85-90%), it also binds to albumin and other tissue and plasma proteins including lipoproteins. Methadone is unusual in the opioid class, in that there is extensive binding to tissue proteins and fairly slow transfer between some parts of this tissue reservoir and the plasma.[A497,F4691,A185234]"
+DB00334,"Olanzapine is largely bound to plasma proteins and hence, about 93% of the administered dose is bound. The main proteins for binding are albumin and alpha-1 acid glycoprotein.[A177014]"
+DB00335,6-16% bound in plasma.[label] Atenolol binds to two sites on human serum albumin.[A178210]
+DB00337,"74%-87% (in vitro, bound to plasma proteins)"
+DB00338,Approximately 95% bound to human plasma proteins [FDA label].
+DB00341,The mean plasma protein binding of cetirizine is 93% [FDA label].
+DB00343,"Diltiazem is about 70-80% bound to plasma proteins, according to _in vitro_ binding studies.[L10556] About 40% of the drug is thought to bind to alpha-1-glycoprotein at clinically significant concentrations while about 30% of the drug is bound to albumin.[L6292]"
+DB00346,The protein biding of alfuzosin is moderate and ranges from 82% to 90%.[L9251] Alfuzosin is 68.2% bound to human serum albumin and 52.5% bound to human serum alpha-glycoprotein.[L31638]
+DB00348,In vitro binding of nitisinone to human plasma proteins is greater than 95% at 50 micromolar concentration. [L53258]
+DB00349,"The in vitro plasma protein binding of clobazam and N-desmethylclobazam is approximately 80-90% and 70%, respectively.[L44888]"
+DB00350,Minoxidil does not bind to plasma proteins.
+DB00355,"Serum protein binding averaged 56% and is independent of dose. Impaired renal function, 36 to 43%."
+DB00356,13-18%
+DB00361,80-90% [L2000]
+DB00363,Clozapine is approximately 97% bound to serum proteins. The interaction between clozapine and other highly protein-bound drugs has not been fully evaluated but may be important.[L905]
+DB00364,"Sucralfate is bound to plasma proteins, especially albumin and transferrin [F4519]."
+DB00367,"The protein binding of levonorgestrel ranges from 97.5-99%, and it is mainly bound to sex hormone-binding globulin (SHBG). Levonorgestrel is also bound to albumin.[A10375,L7760,L7781,L7823] The prescribing information for the implanted levonorgestrel indicates that the concentration of sex hormone-binding globulin (SHBG) is reduced in the span of a few days after levonorgestrel administration, decreasing the levels of the drug.[L7823]"
+DB00369,6%
+DB00370,"Mirtazapine is about 85% bound to plasma proteins.[A177826,FDA label]"
+DB00373,"The plasma protein binding of timolol is not extensive and is estimated to be about 10%.[L6727,L6]"
+DB00374,"At _in vitro_ concentrations ranging from 330 to 10,000 μg/L, the human plasma protein binding of treprostinil is approximately 91%. This concentration is above what is considered to be clinically relevant.[L41240,L41860]"
+DB00375,"Colestipol is not absorbed into the systemic circulation [FDA Label, L6115, F4555, F4567]."
+DB00381,"About 98% [A175327], [A175336]."
+DB00384,67% bound to proteins. [L6166]
+DB00388,"Data regarding the protein binding of phenylephrine in serum is not readily available.[L9416,L9413,L9410]"
+DB00390,Digoxin protein binding is approximately 25%.[L9143] It is mainly bound to albumin.[A178228]
+DB00393,95% bound to plasma protein
+DB00394,"Based on the findings of _in vitro_ studies, the protein binding of the main active metabolite, beclomethasone-17-monopropionate (17-BMP), was 94-96% over the concentration range of 1000 to 5000 pg/mL.[L6871]"
+DB00396,"96%-99% bound to serum proteins, primarily to serum albumin (50%-54%) and transcortin (43%-48%) [FDA label]."
+DB00398,"_In vitro_, sorafenib is 99.5% bound to human plasma proteins.[L9341]"
+DB00399,"Zoledronic acid is 23-53% protein bound in plasma.[L13712,L13715,L13721]"
+DB00402,This drug is 52-59% bound to plasma proteins.[L6769]
+DB00404,"Alprazolam is ~80% protein-bound in serum.[L34783, L34788] The majority of this protein binding is to serum albumin.[A177922, L34783, L34788] Alprazolam is also bound to alpha1-acid glycoprotein with low frequency.[A177925]"
+DB00410,The protein binding of mupirocin is reported to be over 95%.[L10580]
+DB00412,"99.8% bound to plasma proteins, primarily albumin."
+DB00413,About 15% bound to plasma proteins [FDA label].
+DB00417,"Upon oral administration, about 50-80% of the drug is bound to plasma proteins.[L6412,label]"
+DB00420,94%
+DB00421,Spironolactone and its metabolites are more than 90% bound to plasma proteins.[L44602] Spironolactone and canrenone bind to serum albumin and alpha 1-acid glycoprotein.[A178126]
+DB00422,"Concerta: In humans, 15 ± 5% of methylphenidate in the blood is bound to plasma proteins. [F4474] Biphentin: In blood, methylphenidate and its metabolites are distributed between plasma (57%) and erythrocytes (43%). Methylphenidate and its metabolites exhibit low plasma protein binding (approximately 15%).[F4480] Methylphenidate (immediate release): In blood, methylphenidate and its metabolites are distributed between plasma (57%) and erythrocytes (43%). Methylphenidate and its metabolites exhibit low plasma protein binding (approx. 15%).[F4483]"
+DB00425,92.5 ± 0.1% [FDA label]
+DB00426,20-25%
+DB00432,"_In vitro_ findings suggest that the protein binding of trifluridine in human plasma is greater than 96%, where it is mainly bound to human serum albumin. Protein binding of trifluridine is independent of drug concentration and presence of tipiracil.[L47676]"
+DB00433,There is limited data on protein binding of prochlorperazine.
+DB00437,"Allopurinol and oxypurinol are only negligibly bound to plasma proteins [A175954, A175948]."
+DB00438,"Ceftazidime plasma protein binding ranges from 5-22.8% (typically less than 10%) and is independent of concentration.[A232935, L32935] Ceftazidime has been shown to bind human serum albumin.[A179053, A233165]"
+DB00440,"Trimethoprim is 44% bound to plasma proteins, though the specific proteins to which it binds have not been elucidated.[L11890]"
+DB00441,Gemcitabine plasma protein binding is less than 10%.[L32960]
+DB00442,Binding of entecavir to human serum proteins in vitro is approximately 13%.
+DB00443,"Betamethasone valerate binds to serum albumin and corticosteroid-binding globulin.[A192168,A192363]"
+DB00445,77%
+DB00448,97% of lansoprazole is plasma protein bound. [FDA Label]
+DB00451,"Circulating thyroid hormones are greater than 99% bound to plasma proteins, including thyroxine-binding globulin (TBG), thyroxine-binding prealbumin (TBPA) and albumin (TBA). The higher affinity of both TBG and TBPA for T4 partially explains the higher serum levels, slower metabolic clearance and longer half-life of T4 compared to T3. Protein-bound thyroid hormones exist in reverse equilibrium with small amounts of free hormone where only unbound hormone is metabolically active.[F4636]"
+DB00454,"60-80% bound to plasma proteins, primarily albumin and &alpha;<sub>1</sub>-acid glycoprotein. The presence of cirrhosis or active viral hepatitis does not appear to affect the extent of protein binding."
+DB00455,97 - 99% of the loratadine is bound to plasma proteins.[L8486]
+DB00457,Highly bound to proteins [FDA label] with 97% binding to albumin and alpha 1-acid glycoprotein [A176657]. Prazosin is thought to be mostly (about 80-90%) bound to albumin [A11794].
+DB00458,"Imipramine is 60-96% bound to plasma proteins in circulation [A31907]. It is known to bind albumin, α1-acid glycoprotein, and lipoproteins."
+DB00459,"Over 99.9% bound to plasma proteins, primarily albumin."
+DB00461,"6-MNA is over 99% bound to plasma proteins, likely albumin.[label,A178903] The unbound fraction is 0.1-0.2% and remains proportional in the dose range of 1000-2000mg"
+DB00465,>99% of Ketorolac is plasma protein bound.[A175966]
+DB00468,Approximately 70%
+DB00471,"It has been determined that the protein binding of montelukast to plasma proteins exceeds 99%.[L6301,L6304,L6307,L6325,L6328,L6331]"
+DB00472,Approximately 94% of fluoxetine is plasma protein bound.[A181673]
+DB00476,"Over 90% bound to plasma proteins, primarily albumin and α1 acid-glycoprotein.[label,A14807]"
+DB00477,"> 90% to plasma proteins, primarily albumin"
+DB00479,The protein binding of amikacin in serum is ≤ 10%.[Label]
+DB00480,"_In vitro_, about 30% of lenalidomide was bound to plasma proteins.[L16028]"
+DB00481,"About 95% of raloxifene and its glucuronide metabolites are bound to plasma proteins.[label] Although this is a relatively high protein binding profile, _in vitro_ studies suggest that raloxifene and its metabolites do not significantly interact with binding of highly protein-bound drugs.[A4977] FDA Label still advises patients to use raloxifene with caution co-administering with other highly protein-bound drugs.[label]"
+DB00482,"The protein binding of celecoxib is 97%, and it is primarily bound to albumin.[A4983,L7646]"
+DB00484,The protein binding of brimonidine has not been studied.
+DB00489,"0%.[Label,A178483]"
+DB00490,"Based on the findings of an _in vitro_ protein binding study, approximately 86% of buspirone is bound to plasma proteins.[L4478] It is mainly bound to serum albumin and alpha-1-acid glycoprotein.[A180991]"
+DB00492,Fosinoprilat is &ge;95% protein bound
+DB00494,98% (bind to serum albumin)
+DB00495,30-38%
+DB00497,45%.[Label] Oxycodone is primarily bound to serum albumin and to a lesser degree alpha1-acid glycoprotein.[A18203]
+DB00501,"In humans, approximately 22.5% of cimetidine is plasma protein bound.[L30280]"
+DB00502,"Studies have found that free fraction of haloperidol in human plasma is 7.5-11.6%. This was found to be comparable among healthy adults, young adults, elderly patients with schizophrenia, and even in patients with liver cirrhosis.[A32346]"
+DB00512,Approximately 50% serum protein bound [A31722].
+DB00514,Dextromethorphan is 60-70% protein bound in serum.[L14363]
+DB00515,"Cisplatin does not undergo instantaneous and reversible binding to plasma protein that is characteristic of normal drug-protein binding. However, the platinum itself is capable of binding to plasma proteins, including albumin, transferrin, and gamma globulin. Three hours after a bolus injection and two hours after the end of a three-hour infusion, 90% of the plasma platinum is protein bound."
+DB00519,Serum protein binding of trandolapril is ~ 80% (independent of concentration and not saturable) while that of trandolaprilat is 65 to 94% (concentration-dependent and saturable).
+DB00520,97%
+DB00524,"50-70% bound to erythrocytes, up to 33% bound to plasma proteins, 2-5% of the drug in circulation is unbound"
+DB00526,"In patients, plasma protein binding of platinum is irreversible and is greater than 90%. The main binding proteins are albumin and gamma-globulins.[L47206] Platinum also binds irreversibly and accumulates (approximately 2-fold) in erythrocytes, where it appears to have no relevant activity. No platinum accumulation was observed in plasma ultrafiltrate following 85 mg/m<sup>2</sup> every two weeks.[L47206]"
+DB00529,14-17%
+DB00530,93% protein bound to albumin and alpha-1 acid glycoprotein (AAG)
+DB00531,20% of cyclophosphamide is protein bound with no dose dependent changes. Some metabolites are protein bound to an extent greater than 60%.
+DB00533,87%
+DB00537,"20-40%.[Label,A178876]"
+DB00540,The plasma protein binding of nortriptyline is approximately 93%.[L11911]
+DB00541,~75%
+DB00544,8-12%
+DB00545,"Neither pyridostigmine nor any of its detectable plasma metabolites are appreciably protein-bound.[A231019, L32418]"
+DB00547,Bound to plasma proteins in varying degrees.
+DB00550,82%
+DB00555,"The plasma protein binding of lamotrigine is estimated at 55%.[A191946,L9404] This drug is not expected to undergo clinically significant interactions with other drugs via competition for protein binding sites due its lower protein binding.[L9404,L12183]"
+DB00557,"Hydroxyzine has been shown to bind to human albumin _in vitro_,[A189702] but the extent of protein binding in plasma has not been evaluated."
+DB00559,"Greater than 98% to plasma proteins, mainly albumin."
+DB00560,71% to 89%
+DB00563,Methotrexate is 46.5-54% bound to plasma proteins.[A180322]
+DB00564,"Carbamazepine is 75%-80% bound to plasma proteins.[A180301,L1335] One pharmacokinetic study indicates that it is 72% bound to plasma proteins.[A180424]"
+DB00567,"Cephalexin is 10-15% bound to serum proteins[L6547,L6550] including serum albumin.[A179053]"
+DB00569,94% <i>in vitro</i> protein binding specifically to ATIII
+DB00570,98-99%
+DB00571,"Approximately 90% of propranolol is protein bound in plasma.[L6901,L6904,L6907] Other studies have reported ranges of 85-96%.[A180295]"
+DB00572,"The protein binding of atropine ranges from 14% to 44%,[A251670,L42815,L42825] and is saturable between 2 and 20 μg/mL.[L42815]"
+DB00573,99% to albumin.
+DB00575,"Clonidine is 20-40% bound to plasma proteins, especially albumin.[A180559,L7243]"
+DB00577,The binding of valacyclovir to human plasma proteins is low and ranges from 13.5% to 17.9% [FDA label].
+DB00581,"Negligible amounts of lactulose - metabolized or non-metabolized - are absorbed into the body.[FDA Label,L6199,L6202]. Regardless, data regarding the protein binding of lactulose is not readily available or accessible."
+DB00582,Voriconazole is 58% bound to plasma proteins [L9821].
+DB00584,"It is reported that less than 50% of enalaprilat is bound to human plasma proteins, based on limited data from binding studies of enalaprilat in human plasma both by equilibrium dialysis and by ultrafiltration.[A18459,A179140]"
+DB00585,35%
+DB00586,"Diclofenac is over 99.7% bound to serum proteins, primarily albumin.[A178633] It is undergoes limited binding to lipoproteins as well with 1.1% bound to HDL, 0.3% to LDL, and 0.15% to VLDL."
+DB00588,Fluticasone propionate is 99% protein bound in serum[F4358]. Topical fluticasone propionate is only 91% protein bound in serum however[F4355].
+DB00589,about 15%
+DB00590,"The plasma protein binding of doxazosin is estimated at 98%.[A180646,L7282]. It has also been shown to be bound to the alpha-1 acid glycoprotein.[A15489]"
+DB00591,This pharmacokinetic parameter is not relevant as the systemic absorption of fluocinolone acetonide is very minimal.
+DB00592,60-70%
+DB00596,Ulobetasol is likely bound to corticosteroid binding globulin in serum.[A187439]
+DB00597,It is unknown if protein binding of gadoteridol occurs in vivo.[L49871]
+DB00598,"Labetalol is approximately 50% protein bound in serum.[A181853,L7727,L7730]"
+DB00601,Plasma protein binding of linezolid is approximately 31% - primarily to serum albumin[A233440] - and is concentration-dependent.[L32965]
+DB00602,93%
+DB00603,"Medroxyprogesterone acetate is 86% protein bound in serum, mainly to albumin.[A186068,L8657,L8660,L8663,L8666] No binding occurs with sex hormone binding globulin.[A186068,L8657,L8660,L8663,L8666]"
+DB00604,97.5%
+DB00605,"At 1 mcg/ml concentrations, approximately 93% sulindac and 98% of its sulfide metabolite are bound to human serum albumin."
+DB00608,Chloroquine is 46-74% bound to plasma proteins.[A191673] (-)-chloroquine binds more strongly to alpha-1-acid glycoprotein and (+)-chloroquine binds more strongly to serum albumin.[A191667]
+DB00611,Serum protein binding is approximately 80%.
+DB00612,"Binding to serum proteins is approximately 30%.[A180529,L7222]"
+DB00615,85%
+DB00619,"At clinically relevant concentrations of imatinib, binding to plasma proteins in in vitro experiments is approximately 95%, mostly to albumin and α1-acid glycoprotein.[L42080]"
+DB00620,Triamcinolone is mostly bound to corticosteroid-binding globulin or serum albumin.[A184223] Triamcinolone acetonide is approximately 68% protein bound in plasma.[A184190]
+DB00624,"Testosterone is 40% bound to sex hormone binding globulin, 2% unbound, and the remainder is bound to albumin and other proteins.[L8983,L8935,L8938,L8986,L8989,L8992,L8995]"
+DB00625,99.5-99.75%
+DB00626,Data regarding the protein binding of bacitracin in humans is not readily available.[A181997]
+DB00627,Data regarding the protein binding of niacin is not readily available.
+DB00630,78%[FDA Label]. Studies in rats show that plasma protein binding increases with decreasing alendronic acid plasma concentration[A176768] and increasing pH[A176771].
+DB00633,94%
+DB00635,Corticosteroids are generally bound to corticosteroid binding globulin[A187439] and serum albumin[A187436] in plasma. Prednisone is <50% bound to protein in plasma.[A188222]
+DB00636,Highly protein-bound (95% to 97%).
+DB00641,"Both simvastatin and its β-hydroxyacid metabolite are highly bound (approximately 95%) to human plasma proteins.[F4655,F4658]"
+DB00642,In vitro studies indicated that pemetrexed is 81% bound to plasma proteins.[L43807]
+DB00643,90-95%
+DB00646,Nystatin is not absorbed into the systemic circulation[L10686] and is therefore not subject to plasma protein binding.
+DB00648,6%
+DB00650,~15%
+DB00653,25-30%
+DB00654,Latanoprost is about 90% plasma protein-bound.[L8402]
+DB00655,> 95%
+DB00656,The plasma protein binding of trazodone is 89-95% according to in vitro studies.[L7483]
+DB00661,"Verapamil is extensively protein-bound in plasma. R-verapamil is 94% bound to serum albumin while S-verapamil is 88% bound. Additionally, R-verapamil is 92% bound to alpha-1 acid glycoprotein and S-verapamil is 86% bound.[L8791]"
+DB00666,Approximately 80%.
+DB00669,"Sumatriptan is 14%-21% bound to protein in circulation.[L6793,L6796,L6799,L6805,L6808,L6811]"
+DB00671,"Approximately 65% of cefixime is bound to serum protein, the serum protein binding is also concentration-independent.[L49293]"
+DB00673,Protein binding is reported to be >95%.
+DB00674,The plasma protein binding of galantamine is 18% at therapeutically relevant concentrations.[L13571]
+DB00675,The protein binding of tamoxifen in plasma is over 98% and mostly to serum albumin.[A182207]
+DB00678,Losartan is 98.6-98.8% protein bound and the active metabolite (E-3174) is 99.7% protein bound in serum.[A1033]
+DB00679,95%
+DB00681,Highly bound (&gt;90%) to plasma proteins.
+DB00682,"99% bound primarily to albumin.[label,L6616,A2460]"
+DB00683,"In adults and pediatric patients, midazolam is approximately 97% bound to plasma protein, principally albumin. In healthy volunteers, 1-hydroxy midazolam is bound to the extent of 89%.[L44773]"
+DB00684,Tobramycin binding to serum proteins is negligible.[L32739]
+DB00687,"Fludrocortisone is 70-80% protein bound in plasma, mostly to albumin and corticosteroid-binding globulin.[L8977,A187181]"
+DB00688,"The protein binding of mycophenolic acid, the metabolite of mycophenolate mofetil, is 97%[L7363] and it is mainly bound to albumin.[A180826] MPAG, the inactive metabolite, is 82% bound to plasma albumin at normal therapeutic concentrations. At elevated MPAG concentrations due to various reasons, including renal impairment, the binding of MPA may be decreased due to competition for binding.[L7363]"
+DB00690,83%
+DB00695,Plasma concentrations ranging from 1 to 400 mcg/mL are about 91-99% bound in healthy individuals. The unbound fraction is about 2.3-4.1% at therapeutic concentrations.[L9659] Furosemide mainly binds to serum albumin.[L7958]
+DB00697,About 30% bound to plasma proteins [FDA label].
+DB00698,Nitrofurantoin could be up to 90% protein bound in plasma.[A179806]
+DB00700,50%
+DB00703,55%
+DB00704,21% bound to plasma proteins over the therapeutic dose range.
+DB00706,"Tamsulosin is 94%-99% protein bound, mostly to alpha-1-acid glycoprotein.[Label]"
+DB00709,<36% bound to plasma protein.
+DB00712,"> 99% bound, primarily to albumin. Binds to a different primary binding site on albumin than anticoagulants, sulfonamides and phenytoin."
+DB00714,"Apomorphine is expected to be 99.9% bound to human serum albumin, as no unbound apomorphine is detected.[A177817,A203405]"
+DB00715,"Paroxetine is 95% bound to plasma proteins.[A181760,A181799,L3358]"
+DB00717,"Norethisterone is 38% bound to sex hormone-binding globulin and 61% bound to albumin.[A188072,L10307]"
+DB00720,Clodronic acid is 36% protein bound in plasma.[A203375]
+DB00722,"Lisinopril has not been demonstrated to bind to serum proteins.[L8384,L8387,L8390]"
+DB00727,"After a sublingual dose of nitroglycerin, at concentrations in the plasma ranging from 50 to 500 ng/mL, plasma protein binding of nitroglycerin is about 60%. The plasma protein binding of the metabolites 1,2-dinitroglycerin is 60% and that of 1,3-dinitroglycerin is 30%.[L38369]"
+DB00728,Approximately 30% bound to human plasma proteins.
+DB00734,"Risperidone and its active metabolite, 9-hydroxyrisperidone, are ~88% and ~77% protein-bound in human plasma, respectively.[A31772,L12885] They each bind to both serum albumin and alpha-1-acid glycoprotein.[L12885]"
+DB00736,Esomeprazole is 97% bound to plasma proteins. Plasma protein binding is constant over the concentration range of 2 to 20 µmol/L.[FDA Label]
+DB00738,69%
+DB00740,"96% bound to plasma proteins, mainly to albumin and lipoprotein over the clinical concentration range."
+DB00741,"Corticosteroids are generally bound to corticosteroid binding globulin[A187439] and serum albumin[A187436] in plasma. Hydrocortisone is 90.1% bound to proteins in plasma, with 56.2% bound to albumin.[A184223]"
+DB00743,"Although in vitro studies showed no appreciable binding of gadobenate ion to human serum proteins, in vivo studies have demonstrated a weak affinity binding of gadobenate to albumin.[A12073,A12075,L49936]"
+DB00745,60%
+DB00746,Less than 10% bound to serum proteins <i>in vitro</i>.
+DB00747,"Scopolamine may reversibly bind plasma proteins in humans.[L31578] In rats, scopolamine exhibits relatively low plasma protein binding of 30 ± 10%.[A228758]"
+DB00750,Prilocaine is 55% protein bound in plasma at a concentraion of 0.5-1.0 mg/mL.[L39529]
+DB00755,"Protein binding of tretinoin is greater than 95%, predominately to albumin.[A257689,L45349] Plasma protein binding remains constant over the 10 to 500 ng/mL concentration range.[L45349]"
+DB00758,Both the active and inactive metabolites of clopidogrel are 98% protein bound in plasma.[A180511] Studies in cows show clopidogrel 71-85.5% bound to serum albumin.[A180514]
+DB00759,20 - 67% protein bound
+DB00760,Approximately 2%.
+DB00762,Irinotecan is about 30% to 68% bound to plasma proteins. SN-38 is approximately 95% bound to plasma proteins. Irinotecan and SN-38 are mainly bound to albumin.[L50181]
+DB00763,"Methimazole exhibits little-to-no protein binding, existing primarily as free drug in the serum.[A184526,A184541,A184643]"
+DB00764,98% to 99% (in a concentration range of 5 to 500 ng/mL).
+DB00766,The plasma protein binding of amoxicillin is about 25%.[L7886]
+DB00768,"About 55% of total olopatadine is bound to human serum proteins, with serum albumin being the primary protein of binding.[L6784]"
+DB00773,97% protein bound.
+DB00776,"The pharmacologically active metabolite of oxcarbazepine, MHD, is approximately 40% bound to plasma proteins, predominantly albumin.[L8627,L8630,L8633]"
+DB00780,Unchanged phenelzine presents a high protein binding which reduced its bioavailability.[T114]
+DB00783,"More than 95% of estrogens are found to circulate in the blood bound to sex hormone binding globulin (SHBG) and albumin.[A12102,L11485]"
+DB00784,90%
+DB00787,"Acyclovir is 9-33% protein bound in plasma.[A180775,L7315]"
+DB00788,Naproxen is highly protein bound with >99% of the drug bound to albumin at therapeutic levels.[L6582][L6583]
+DB00790,"Perindoprilat, 10-20% bound to plasma proteins"
+DB00794,Primidone is 10.78-13.70% protein bound in serum.[A189447]
+DB00795,"Sulfasalazine is highly bound to albumin (>99.3%) while sulfapyridine is only about 70% bound to albumin. Acetylsulfapyridine, the principal metabolite of sulfapyridine, is approximately 90% bound to plasma proteins.[L39065]"
+DB00796,Candesartan is highly bound to plasma proteins (>99%) and does not penetrate red blood cells.
+DB00798,Studies have determined that plasma protein binding of gentamicin is between 0-30% depending on the method of testing.[L9689]
+DB00799,"The active form of the drug, tazarotenic acid, is highly bound to plasma proteins (>99%)."
+DB00804,Data regarding plasma protein binding of dicyclomine is not readily available.[L7967]
+DB00806,Pentoxifylline is approximately 45% bound to erythrocyte membranes.[A226560]
+DB00808,"Approximately 76-79% of indapamide is protein bound.[A203627,A203663] Indapamide binds primarily to alpha 1-acid glycoprotein and less significantly to serum albumin and lipoproteins.[A204041] In the blood, indapamide is extensively and preferentially bound to erythrocytes.[A203663,A204041,L13982]"
+DB00811,No protein binding reported [L11019].
+DB00813,"Fentanyl is 80-85% bound to plasma proteins.[L6598,L6601,L6604,L6607,L6610] In one study, a 0.1µg/L solution of fentanyl was 77.9±1.1% bound to human serum albumin and 12.0±5.4% bound to α-1 acid glycoprotein.[A179536] A 0.1µg/L solution of norfentanyl, the primary metabolite of fentanyl, was 7.62±1.2% bound to human serum albumin and 7.24±1.9% bound to α-1 acid glycoprotein.[A179536]"
+DB00814,"Meloxicam is about 99.4% protein bound, primarily to albumin.[A190189,A190195,L11398]"
+DB00818,"95 to 99%, primarily to serum albumin and hemoglobin"
+DB00819,98%
+DB00820,"Tadalafil is 94% bound to plasma proteins.[A242270, L39095, L39100]"
+DB00828,"Fosfomycin does not bind to plasma proteins to any significant extent.[A229343,A229348]"
+DB00829,"Despite high binding to plasma proteins (98-99%) - mainly albumin and to a lesser extent α1-acid glycoprotein - diazepam is widely distributed into tissues and crosses the blood-brain barrier and is highly lipid soluble, which causes the initial effects to decrease rapidly as it is redistributed into fat deposits and tissues [F3157, F3160, L5188]."
+DB00833,23.5%
+DB00834,"98% (bound to plasma proteins, albumin and a 1-acid glycoprotein)"
+DB00836,"Based on literature information, the plasma protein binding of loperamide is about 95%.[L42790]"
+DB00842,"Plasma protein binding is approximately 89%,[L13898] likely to albumin.[A203354]"
+DB00843,"Donepezil is 96% protein-bound, with approximately 75% binding to albumin and approximately 21% binding to alpha-1-glycoprotein.[A182333,L7952]"
+DB00845,"Clofazimine is bound primarily to beta-lipoproteins (and, to a lesser extent, alpha-lipoproteins) in the serum. This binding was saturable at concentrations of ~10 µg/mL. Binding to gamma-globulin and albumin is negligible.[L13802]"
+DB00847,"Cysteamine is 52% plasma protein bound, and is mostly bound to albumin.[L15616]"
+DB00851,Less than 5%
+DB00852,-pseudoephedrine is 6.6±0.4% bound to human serum albumin and 22.5±3.2% protein bound in serum.[A189354] +pseudoephedrine is 6.7±1.2% protein bound to human serum albumin and 25.4±3.9% protein bound in human serum.[A189354]
+DB00853,"Temozolomide plasma protein binding varies from 8-36%, with an average of around 15%.[A229888, L32033] _In vitro_ binding experiments revealed approximate dissociation constants of 0.2-0.25 and 0.12 mM for temozolomide with human serum albumin (HSA) and alpha-1-acid glycoprotein (AGP), respectively; despite the slightly higher affinity for AGP, it is likely that temozolomide is predominantly bound to HSA due to its higher serum concentration. In addition, temozolomide binding to HSA results in delayed hydrolysis and a longer half-life than in buffer (1 versus 1.8 hours).[A229878]"
+DB00857,"Terbinafine is >99% bound to proteins in plasma,[L9065] mostly to serum albumin,[A188165,A5538] high and low density lipoproteins,[A1279] and alpha-1-acid glycoprotein to a lesser extent.[A5538]"
+DB00859,>80% (bound to plasma proteins)
+DB00860,"Prednisolone's protein binding is highly variable, ranging from 65-91% in healthy patients.[A187394]"
+DB00863,"The plasma protein binding of ranitidine is approximately 15%.[A188817,L10818]"
+DB00864,"~99% bound to human plasma protein, primarily to albumin and alpha-1-acid glycoprotein. This is independent of concentration over a range of 5-50 ng/mL."
+DB00868,There is limited information on the protein binding profile of benzonatate.
+DB00871,Terbutaline is not highly bound to protein in plasma.[A229983]
+DB14596,Strong protein binding of approximately 98% for loteprednol etabonate facilitates little pharmacodynamic action and/or adverse effects on the part of the agent in the systemic circulation [A38681].
+DB00874,Information regarding the protein binding of guaifenesin is not readily available or accessible.
+DB00875,Flupentixol is 99% bound to plasma proteins.[L31808]
+DB00877,"Sirolimus is 92% bound to human plasma proteins, mainly serum albumin (97%), α1-acid glycoprotein, and lipoproteins.[L19809]"
+DB00878,"Chlorhexidine is known to bind albumin in both serum and saliva,[A190435] though the extent of this binding is unclear."
+DB00879,"Emtricitabine is <4% bound to plasma proteins,[L9019] mainly serum albumin.[A19948]"
+DB00881,"Quinapril and the active metabolite quinaprilat are 97% protein bound in plasma.[L8420,L8423]"
+DB00883,Very low
+DB00884,~24%[FDA Label].
+DB00889,65%
+DB00893,100% (after release from dextran)
+DB00899,70% (bound to plasma proteins)
+DB00904,"The plasma protein binding associated with ondansetron was documented as approximately 73% [F3181, F3184]."
+DB00905,"Bimatoprost is about 88%-90% bound to plasma proteins.[L6877,L6892]"
+DB00911,Plasma protein binding of tinidazole is 12%.
+DB00912,>98% (e.g. to to albumin and &alpha;1-acid glycoprotein)
+DB00915,Approximately 67% bound to plasma proteins over a concentration range of 0.1 to 2.0 &micro;g/mL.
+DB00916,"Metronidazole is less than 20% bound to plasma proteins.[A181045,L7432]"
+DB00917,"73%, to albumin"
+DB00918,35%
+DB00920,"Ketotifen is 75% protein-bound in plasma, though the specific proteins to which it binds are unclear.[L32283]"
+DB00921,"Buprenorphine is approximately 96% protein-bound, primarily to alpha- and beta-globulin.[L46571]"
+DB00924,Cyclobenzaprine is approximately 93% protein bound in plasma.[A185039] It has been identified as specifically having a high affinity for human serum albumin.[A184919]
+DB00927,The protein binding of famotidine is about 15 to 22%.[A189474]
+DB00928,Not available.
+DB00929,"Misoprostol is <90% protein bound in serum.[L7616,L7619] Its active metabolite, misoprostol acid, is 81-89% protein bound in serum.[A181691]"
+DB00930,Not applicable (not hydrolyzed by digestive enzymes and not absorbed).
+DB00935,"_In vitro_, oxymetazoline is 56.7% to 57.5% bound to human plasma proteins.[L15062]"
+DB00936,Salicylic acid is about 90% plasma protein bound.[L32363]
+DB00938,Salmeterol is 96%[L11545] protein bound in plasma to albumin and alpha-1-acid glycoprotein.[A183737]
+DB00945,"50% to 90% of a normal therapeutic concentration salicylate (a main metabolite of acetylsalicylic acid [FDA label]) binds plasma proteins, particularly albumin, while acetylsalicylic acid itself binds negligibly [FDA label]. Acetylsalicylic acid has the ability to bind to and acetylate many proteins, hormones, DNA, platelets, and hemoglobin [FDA label]."
+DB00947,"99% (mainly VLDL, LDL, and HDL)"
+DB00950,"Fexofenadine is 60-70% bound to plasma proteins,[L4269] primarily to albumin and α<sub>1</sub>-acid glycoprotein. The extent of protein binding is decreased to 56-68% and 56-75% in patients with renal and hepatic impairment, respectively.[L10779]"
+DB00951,Very low (0-10%)
+DB00952,28%-31% (over the concentration range of 50 to 1000 ng/mL)
+DB00953,Rizatriptan is minimally bound (14%) to plasma proteins.[L46018]
+DB00956,Hydrocodone is 36% bound to plasma proteins.[label]
+DB00957,"17-desacetylnorgestimate is 97.2% bound to albumin and Norgestrel is >97% protein bound, including 92.5% bound to sex hormone binding globulin.[A19867,L11845,L11848]"
+DB00958,"Carboplatin is not bound to plasma protein.[A230463] However, the free platinum is 40% irreversibly bound to plasma proteins.[A230458]"
+DB00959,Methylprednisolone is 76.8% protein bound in plasma and does not significantly bind to corticosteroid binding protein.[A188757] Methylprednisolone is bound to human serum albumin in plasma.[A187147]
+DB00960,Pindolol is 40% bound to proteins in plasma.[L32353] Pindolol mainly binds more strongly to alpha-1-acid glycoprotein than it does to serum albumin.[A231049]
+DB00961,"Mepivacaine is approximately 75% bound to plasma proteins. Generally, the lower the plasma concentration of drug, the higher the percentage of drug bound to plasma."
+DB00966,"Telmisartan is highly bound to plasma proteins (>99.5%), mainly albumin and alpha 1-acid glycoprotein. Binding is not dose-dependent.[L44652]"
+DB00967,"Desloratadine is bound approximately 82 to 87% to plasma proteins, while its active metabolite, 3-hydroxydesloratadine, is bound approximately 85 to 89%."
+DB00970,5%
+DB00972,"In-vitro studies in human plasma indicate that the plasma protein binding of azelastine and desmethylazelastine are approximately 88% and 97%, respectively.[A1518,L8240,L8270]"
+DB00973,Ezetimibe and ezetimibe-glucuronide are >90% bound to human plasma proteins.[L11347] The mean _in vitro_ protein binding ranged from 99.5% to 99.8% for ezetimibe and 87.8% to 92.0% for ezetimibe-glucuronide.[A15202]
+DB00975,99%
+DB00977,Enthinylestradiol is 98.3-98.5% bound to albumin in serum[A191182] but also exhibits binding to sex hormone binding globulin.[A20240]
+DB00982,"Isotretinoin is >99.9% protein bound, mainly to serum albumin.[Label]"
+DB00983,"Plasma protein binding to serum albumin _in vitro_ is approximately 31%-38% over a plasma concentration range of 5-500 ng/mL - it should be noted, however, that these concentrations are higher than that seen following inhalation.[L10986]"
+DB00985,Dimenhydrinate is 70-85% protein bound in plasma.[L33000]
+DB00986,"Glycopyrronium is 38-44% protein bound in plasma.[L33110] It is bound to serum albumin, alpha-1-acid glycoprotein, as well as other plasma proteins that have not been identified in literature.[L33115]"
+DB00987,13%
+DB00988,No information currently available on protein binding.
+DB00989,40%
+DB00990,90% (mainly α1-acid glycoprotein and albumin)
+DB00993,Azathioprine is 30%[L11214] bound to proteins such as human serum albumin in circulation.[A189603]
+DB00996,"Less than 3% of an orally administered dose of gabapentin is bound to plasma proteins.[L8717,L8720]"
+DB00997,"The binding of doxorubicin and its major metabolite, doxorubicinol, to plasma proteins is 75% and is independent of plasma concentration of doxorubicin up to 1.1 µg/mL. Doxorubicin does not cross the blood-brain barrier.[L45231] Plasma protein binding of doxorubicin hydrochloride liposome injection has not been determined.[L45226]"
+DB00998,Binding to serum proteins is low (approximately 15%). Reversible binding to blood cells at equilibrium is approximately 60%.
+DB00999,"Hydrochlorothiazide is 40-68% protein bound in plasma.[L8447,L8450] Hydrochlorothiazide has been shown to bind to human serum albumin.[A185201]"
+DB01001,Salbutamol is only weakly bound to plasma proteins.[F3268]
+DB01004,1 to 2%
+DB01005,The extent of protein binding of hydroxyurea is unknown.[L47137]
+DB01006,"Letrozole is 60% bound to proteins.[A190546,A190555] 55% is bound to albumin.[A190546]"
+DB01008,32% bound to plasma proteins and 47% bound to red blood cells.
+DB01009,"99% bound, primarily to albumin"
+DB01012,Approximately 93 to 97% bound to plasma proteins.
+DB01013,"Data regarding the protein binding of clobetasol propionate are not readily available.[L11815,L11818,L11821,L11824,L11827,L11833] Corticosteroids are generally bound to corticosteroid binding globulin[A187439] and serum albumin[A187436] in plasma."
+DB01015,"Sulfamethoxazole is approximately 70% bound to plasma proteins,[L11830] primarily to albumin.[L11851]"
+DB01016,"Glyburide is 99.9% bound to protein in plasma with >98% accounted for by binding to serum albumin.[A176140,A183587]"
+DB01017,Minocycline is 76% protein bound in serum.[A190714]
+DB01018,"Guanfacine is approximately 70% protein bound in serum.[A189796,L11277]"
+DB01024,"Mycophenolic acid is highly protein-bound, and more than 98% of it is bound to albumin.[L42165]"
+DB01026,Ketoconazole is approximately 84% bound to plasma albumin with another 15% associated with blood cells for a total of 99% binding within the plasma.[A181802]
+DB01029,"Irbesartan is 90% protein bound in plasma, mainly to albumin and α<sub>1</sub>-acid glycoprotein.[L7456,L7459]"
+DB01030,35%
+DB01032,75-95%
+DB01033,Plasma protein binding averages 19% over the concentration range 10 to 50 &micro;g/mL (a concentration only achieved by intravenous administration of mercaptopurine at doses exceeding 5 to 10 mg/kg).
+DB01035,15 to 20%
+DB01036,Approximately 96.3%.
+DB01039,"Fenofibrate is 99% protein bound in serum,[L8588,L8591] primarily to albumin.[A185936]"
+DB01041,"The mean plasma protein binding is 55% and 66% for the (+)R and (&minus;)S enantiomers, respectively. [L41235]"
+DB01042,"Protein binding of melphalan ranges from 50% to 90%. Serum albumin is the major binding protein, accounting for approximately 40% to 60% of the plasma protein binding, while α1-acid glycoprotein accounts for about 20% of the plasma protein binding. Approximately 30% of melphalan is covalently and irreversibly bound to plasma proteins.[L40928, L47890]"
+DB01043,The protein binding for memantine is about 45% [FDA label].
+DB01044,20%
+DB01045,"Rifampin is about 80% protein bound.[L50718] It may bind to serum albumin.[A263758] Most of the unbound fraction is not ionized and, therefore, diffuses freely into tissues.[A263748, L50718]"
+DB01046,94%
+DB01048,Moderate (approximately 50%). Binding of abacavir to plasma protein was independent of concentration.
+DB01050,"Ibuprofen dosage is more than 99% bound to plasma proteins and site II of purified albumin, binding appears to be saturable and becomes non-linear at concentrations exceeding 20 mcg/ml.[A39092]"
+DB01053,"Bind to serum proteins (45-68%), mainly albumin."
+DB01058,Approximately 80% of praziquantel is bound exclusively to albumin.[A263176]
+DB01060,Amoxicillin is 17% protein bound in serum.[A190627]
+DB01062,"Oxybutynin enantiomers are more than 97% bound to plasma proteins, primarily to alpha-1 acid glycoprotein.[A186038,L8648]"
+DB01068,"The recorded plasma protein binding of clonazepam ranges between 82–86% [F3763, F3796]."
+DB01069,"Promethazine is 93% protein bound in serum,[A190033] mostly to albumin.[A190132]"
+DB01072,"Atazanavir is 86% bound to human serum proteins and protein binding is independent of concentration. Atazanavir binds to both alpha-1-acid glycoprotein (AAG) and albumin to a similar extent (89% and 86%, respectively).[L48636]"
+DB01073,19-29%
+DB01075,Some prescribing information records the protein binding of diphenhydramine as approximately 78% [F3394] while others have suggested the medication is about 80 to 85% [L5287] bound to plasma proteins.
+DB01076,"Atorvastatin is highly bound to plasma proteins and over 98% of the administered dose is found in a bound form.[F4670,F4673]"
+DB01080,Vigabatrin does not bind to plasma proteins.[L13616]
+DB01083,Orlistat is >99% bound to plasma proteins (mainly lipoproteins and albumin).[L11130]
+DB01085,"Pilocarpine does not bind to human or rat plasma proteins over a concentration range of 5 to 25,000 ng/mL. The effect of pilocarpine on plasma protein binding of other drugs has not been evaluated.[L48566]"
+DB01086,Benzocaine binds to both serum albumin and alpha-1-acid glycoprotein.[A231124]
+DB01095,"98% bound to plasma proteins. At therapeutic concentrations, the protein binding of fluvastatin is not affected by warfarin, salicylic acid and glyburide."
+DB01097,>99.3%
+DB01098,"Rosuvastatin is 88% bound to plasma proteins, mostly albumin. This binding is reversible and independent of plasma concentrations.[F4649, F4652]"
+DB01099,28-31%
+DB01101,Plasma protein binding of capecitabine and its metabolites is less than 60% and is not concentration dependent. Capecitabine was primarily bound to human albumin (approximately 35%).[L44657]
+DB01104,"Sertraline is highly bound to serum proteins, at about 98%-99%.[A187156,L9016]"
+DB01107,60%
+DB01109,"Heparin is highly bound to antithrombin, fibrinogens, globulins, serum proteases, and lipoproteins.[L47396]"
+DB01110,"_In vitro_ data suggests that miconazole binds human serum albumin, however, the clinical significance of this observation is unclear.[A188165, A214463]"
+DB01112,50% to serum protein
+DB01114,72%
+DB01115,"Nifedipine is 92-98% protein bound in serum.[L11383] Nifedipine is 97±12% bound in a 40g/L solution of pure albumin.[A190207] Nifedipine is 51.4±5.9% protein bound in a 50mg/100mL solution of alpha-1-acid glycoprotein, and 75.5±3.5% protein bound in a 150mg/mL solution.[A190207]"
+DB01117,Atovaquone is extensively bound to plasma proteins (99.9%) over the concentration range of 1 to 90 &micro;g/mL.
+DB01118,"The protein binding of amiodarone is about 96%.[A36817,L3561]"
+DB01119,"Diazoxide is highly (91-93%) protein-bound in plasma, primarily to albumin.[L52720]"
+DB01120,"94%, highly bound to plasma proteins"
+DB01126,Dutasteride is about 99% bound to albumin and 96.6% bound to α-1 acid glycoprotein in the serum.[L10568]
+DB01128,96%
+DB01129,96.3% (bound to human plasma proteins)
+DB01136,"Carvedilol is 98% protein bound in plasma.[L7889,L7892] 95% of carvedilol is bound to serum albumin.[A182306]"
+DB01137,"Levofloxacin is 24-38% protein-bound in plasma, primarily to albumin. The extent of protein-binding is independent of its plasma concentration.[L11638]"
+DB01140,Binding rates of cefadroxil were 28.1% by U.F. method
+DB01142,Equilibrium dialysis indicates a mean protein binding of 75.5% for doxepin and 76% for desmethyldoxepin.[A1945]
+DB01147,"Cloxacillin is approximately 94% protein-bound in plasma,[L33165] primarily to albumin.[A15505]"
+DB01150,36%
+DB01151,73-92% bound to plasma proteins
+DB01156,"In vitro tests show that bupropion is 84% bound to human plasma proteins at concentrations up to 200 mcg per mL. The extent of protein binding of the hydroxybupropion metabolite is similar to that for bupropion, whereas the extent of protein binding of the threohydrobupropion metabolite is about half that seen with bupropion.[FDA Label]"
+DB01162,90-94%[FDA Label][A176831].
+DB01167,"Most of the itraconazole in plasma is bound to protein (99.8%), with albumin being the main binding component (99.6% for the hydroxy-metabolite). It also has a marked affinity for lipids. Only 0.2% of the itraconazole in plasma is present as the free drug.[L50051]"
+DB01169,75% bound
+DB01171,Approximately 50% (primarily to albumin) [L1350]
+DB01173,95%
+DB01174,20 to 45%
+DB01175,"Escitalopram exhibits relatively low protein binding at approximately 55-56%.[L8513,L8516,L8522,A39738]"
+DB01177,97%
+DB01181,Ifosfamide shows little plasma protein binding.
+DB01182,97%
+DB01183,"Naloxone is approximately 45% bound to albumin, but there is significant binding to other proteins.[L33694,L33719]"
+DB01184,91%-93%
+DB01188,Protein binding is 94-97% following topical administration.
+DB01190,Clindamycin protein binding is concentration-dependent and ranges from 60-94%. It is bound primarily to alpha-1-acid glycoprotein in the serum.[L11629]
+DB01193,26%
+DB01194,Binding to plasma proteins is approximately 60%.[L46377]
+DB01195,"Flecainide is 40% bound to protein in serum, mainly to alpha-1-acid glycoprotein and minorly to serum albumin.[A186853,L5056]"
+DB01197,"25-30% bound to plasma proteins, primarily albumin"
+DB01198,Approximately 45%
+DB01200,90-96% bound to serum albumin
+DB01202,"Levetiracetam and its metabolites are largely unbound to plasma proteins (<10%).[L8615,L8606,L8600]"
+DB01203,"Nadolol is approximately 30% bound to plasma protein.[L7922,L7925] Nadolol binds to alpha-1-acid glycoprotein in plasma.[A182366,A182372]"
+DB01204,78%
+DB01205,"Protein binding is approximately 50%, mostly (66%) to albumin. Protein binding is reduced in patients with hepatic cirrhosis."
+DB01206,50%
+DB01211,~ 70% protein bound
+DB01212,Ceftriaxone is 95% protein bound.[L15082]
+DB01216,Approximately 90% of circulating finasteride is bound to plasma proteins.[L10565]
+DB01217,Anastrozole is 40% protein bound in plasma[L8863] and appears to be independent of plasma concentration.[L8869]
+DB01221,The plasma protein binding of ketamine accounts for 53.5% of the administered dose.[A31887]
+DB01222,"Corticosteroids are generally bound to corticosteroid binding globulin[A187439] and serum albumin[A187436] in plasma. Budesonide is 85-90% protein bound in plasma.[L10601,L10604,L10607,L10613,L10622,L10625]"
+DB01224,"The protein binding of quetiapine is 83%.[A14994,L8546]"
+DB01225,"Enoxaparin binds to antithrombin III.[A6538,L31538] The percentage of plasma protein binding for enoxaparin is not readily available in the literature."
+DB01229,"89%-98% bound to plasma protein. The presence of cimetidine, ranitidine, dexamethasone, or diphenhydramine did not affect protein binding of paclitaxel."
+DB01233,"Metoclopramide is 30% bound to plasma proteins, mainly to alpha-1-acid glycoprotein.[A185000,L8417]"
+DB01234,Dexamethasone is approximately 77% protein bound in plasma.[L10710] The majority of protein binding is with serum albumin.[A188559] Dexamethasone does not significantly bind to corticosteroid binding protein.[A188559]
+DB01235,Levodopa binding to plasma proteins is negligible[A177817].
+DB01236,"Sevoflurane protein binding has not been evaluated. _In vitro_ analyses have shown that other fluorinated volatile anesthetics can displace drugs from serum and tissue proteins; however, it is unclear if this is clinically significant. Clinical studies have shown that the administration of sevoflurane does not have a significant effect in patients taking drugs that are highly bound and have a small volume of distribution.[L42340]"
+DB01238,"At therapeutic concentrations, aripiprazole and its major metabolite are greater than 99% bound to serum proteins, primarily to albumin.[L45859]"
+DB01242,"Clomipramine is approximately 97-98% bound to plasma proteins, principally to albumin and possibly to &alpha;<sub>1</sub>-acid glycoprotein. Desmethylclomipramine is 97-99% bound to plasma proteins."
+DB01248,"_In vitro_ studies show that 94% of docetaxel is bound to proteins, mainly alpha-1-acid glycoprotein, albumin, and lipoproteins. When measured in cancer patients, docetaxel is 97% bound to plasma protein. Dexamethasone does not affect the protein binding of docetaxel.[L46466,L46476]"
+DB01249,Negligible
+DB01250,"Olsalazine and its metabolite olsalazine-S, are more than 99% bound to plasma proteins. Less than 1% of both olsalazine and olsalazine-S appears undissociated in plasma. It does not interfere with the protein binding of warfarin.[L45023] Mesalamine (5-aminosalicylic acid, 5-ASA) and its metabolite, N-acetyl-5-ASA, are 74 and 81%, respectively, bound to plasma proteins.[L45023]"
+DB01254,"_In vitro_, the binding of dasatinib to human plasma proteins is approximately 96%.[L45171]"
+DB01257,"Though protein binding data is scarce, eculizumab is unlikely to be protein bound as it is a monoclonal antibody."
+DB01259,Highly bound (&gt;99%) to albumin and alpha-1 acid glycoprotein
+DB01261,"38%[FDA label,A2260]."
+DB01262,"Decitabine exhibits negligible (< 1%) plasma protein binding.[A2265, L14962]"
+DB01263,"Posaconazole is highly protein bound (>98%), predominantly to albumin."
+DB01264,"Darunavir is approximately 95% bound to plasma proteins. Darunavir binds primarily to plasma alpha 1-acid glycoprotein (AAG).[A191502,T762,L9227]"
+DB01267,The plasma protein binding of racemic paliperidone is 74%.
+DB01268,"Binding of sunitinib and its primary metabolite to human plasma protein in vitro was 95% and 90%, respectively."
+DB01270,There is no information available.
+DB01273,Less than 20%.
+DB01275,Hydralazine is 87% protein bound in serum[L8782] likely to human serum albumin.[A186304]
+DB01276,Protein binding of exenatide has not been determined[L6112].
+DB01280,"Nelarabine and ara-G are not substantially bound to human plasma proteins (< 25%) in vitro, and binding is independent of nelarabine or ara-G concentrations up to 600 µM.[L40878]"
+DB01294,Salicylic acid is about 90% plasma protein bound. Bismuth is about >90% bound to plasma proteins.[L32363]
+DB01306,"Insulin aspart has a low binding affinity to plasma proteins (<10%), similar to that seen with regular human insulin."
+DB01307,More than 98% of insulin detemir in the bloodstream is bound to albumin. The results of in vitro and in vivo protein binding studies demonstrate that there is no clinically relevant interaction between insulin detemir and fatty acids or other protein-bound drugs.[L42375]
+DB01327,74-86%
+DB01340,Maximum ACE inhibition is greater than 90% after 1 to 5 mg cilazapril. Maximum ACE inhibition is 70 to 80% after 0.5 mg cilazapril. Dose proportionality is observed following the administration of 1 to 5 mg cilazapril. Apparent non-proportionality is observed at 0.5 mg reflective of the binding to ACE. The higher doses of cilazapril are associated with longer duration of maximum ACE inhibition.
+DB01380,Corticosteroids are generally bound to corticosteroid binding globulin[A187439] and serum albumin[A187436] in plasma.
+DB01393,94-96% of bezafibrate is bound to protein in human serum.
+DB01394,"The plasma protein binding for colchicine is low to moderate, at 39 ± 5%, and it is mainly bound to albumin regardless of concentration.[L8192,L47591]"
+DB01395,"Drospirenone is about 95% to 97% bound to serum plasma protein, likely to albumin.[A2439] During in vitro studies, drospirenone was found to bind with low affinity to sex hormone-binding globulin (SHBG).[L7976] Another reference indicates that drospirenone binds to serum albumin but does not bind to sex hormone-binding globulin (SHBG), nor corticoid binding globulin (CBG). Only 3-5% of the total drospirenone concentration is measured as a free steroid. [L7997]"
+DB01409,"Tiotropium is 72% protein bound in plasma.[A180163,L7084,L7087,L7090,L7093]"
+DB01410,"The percentage of ciclesonide and des-ciclesonide bound to human plasma proteins averaged &ge; 99% each, with &le; 1% of unbound drug detected in the systemic circulation."
+DB01413,"The serum protein binding of cefepime is approximately 20%, independent of its concentration in serum.[L42095,L42100]"
+DB01416,22 to 33% in serum and from 21 to 29% in plasma.
+DB01418,"98.7% protein bound, mainly to albumin"
+DB01436,"The active metabolite of alfacalcidol, 1,25-dihydroxyvitamin D, is transported to tissues via globulin, a specific transport protein.[L33369]"
+DB01452,"Diamorphine does not bind to plasma protein [L4999]. However, considering diamorphine is considered a prodrug for morphine, morphine itself is about 20 to 35% reversibly bound to human plasma proteins [L4999, F2857]."
+DB01558,70%
+DB01586,Unconjugated ursodeoxycholic acid is at least 70% bound to plasma proteins in health individuals. There is no information regarding the protein binding of conjugated ursodeoxycholic acid.[L44627]
+DB01590,~ 74% in both healthy patients and those with moderate hepatic impairment.
+DB01591,"Solifenacin is 93-96% protein bound in plasma, mainly to alpha-1-acid glycoprotein.[A181247]"
+DB01593,"Approximately 60-70% of the zinc in circulation is bound to albumin. Any condition that alters serum albumin concentration may have a secondary effect on serum zinc levels [L2092, L2211]."
+DB01597,"Cilastatin is plasma protein binding is reported to be 35-40%.[L7568,L7526,A181271]"
+DB01609,Deferasirox is highly (~99%) protein bound almost exclusively to serum albumin.
+DB01610,Plasma protein binding of ganciclovir is 1% to 2% over concentrations of 0.5 and 51 mg/mL.
+DB01611,"The S enantiomer of hydroxychloroquine is 64% protein bound in plasma.[A183047] It is 50% bound to serum albumin and 29% bound to alpha-1-acid glycoprotein.[A183047] The R enantiomer is 37% protein bound in plasma.[A183047] It is 29% bound to serum albumin and 41% bound to alpha-1-acid glycoprotein.[A183047] In total, hydroxychloroquine is 50% protein bound in plasma.[A183047]"
+DB01624,98-99%
+DB01628,92%
+DB01656,"Plasma protein binding of roflumilast and its N-oxide metabolite is approximately 99% and 97%, respectively.[L37564]"
+DB02546,71%
+DB02703,97 to 99%
+DB04339,Plasma protein binding information for carbocisteine is not readily available in the literature.
+DB04835,"Approximately 76% bound to human plasma proteins, with moderate affinity for albumin and alpha-1 acid glycoprotein."
+DB04841,99% bound to plasma proteins
+DB04854,"Febuxostat is approximately 99.2% bound to plasma proteins, primarily to albumin. Plasma protein binding is constant over the concentration range achieved with 40 mg and 80 mg doses.[L32238]"
+DB04861,"Nebivolol is 98% bound to plasma proteins, mostly to serum albumin.[L7985]"
+DB04908,"~98%, highly bound to proteins (mostly albumin) in serum."
+DB04911,Oritavancin is about 85% bound to plasma proteins.[L8492]
+DB04918,"Active [ceftobiprole] is minimally (16%) bound to plasma proteins.[L50442,L50472]"
+DB04951,"At a drug concentration of 1 to 10 μg/mL, pirfenidone was approximately 58% bound to human plasma proteins, mainly to serum albumin.[L26801]"
+DB05018,"There was no detectable plasma protein binding following administration of [14C]-migalastat hydrochloride in the concentration range between 1 and 100 µM.[L47036,L47057]"
+DB05039,"The in vitro human serum and plasma protein binding was 94.1-95.3% and 95.1-96.2%, respectively."
+DB05109,94 to 98%
+DB05219,"Based on an in vitro study, crisaborole is 97% bound to human plasma proteins"
+DB05239,"Cobimetinib is 95% bound to human plasma proteins in vitro, independent of drug concentration.[L43717]"
+DB05259,Glatiramer acetate is highly bound to plasma proteins.[A248875]
+DB05271,92% in vitro and 89.5% in vivo.
+DB05351,Plasma protein binding of dexlansoprazole ranged from 96 to 99% in healthy subjects and was independent of concentration from 0.01 to 20 mcg/mL.[L48827]
+DB05521,Telapravir is 59-76% bound to human plasma proteins following a single dose [FDA Label]. It binds to both human serum albumin and α1-acid glycoprotein.
+DB05541,<20% bound to plasma proteins [FDA Label].
+DB05676,The plasma protein binding of apremilast is about 68%.[L7498]
+DB05679,There is no information on plasma protein binding of ustekinumab.
+DB05812,"Abiraterone is highly bound (>99%) to the human plasma proteins, albumin and alpha-1 acid glycoprotein.[L40968, L40193]"
+DB05889,"N-acetyl-gamma-calicheamicin dimethylhydrazide is approximately 97% bound to human plasma proteins in vitro.[L938, L50542]"
+DB05990,"Obeticholic acid and its metabolic conjugates are >99% plasma protein-bound.[L12633,L12720]"
+DB06016,Cariprazine and its major active metabolites are highly bound (91 to 97%) to plasma proteins.[L40198]
+DB06081,"This antibody acts directly on plasma proteins and thus, this parameter is not significant for drug description."
+DB06119,"Cenobamate is 60% protein bound in plasma, mainly serum albumin.[L10653]"
+DB06151,"Acetylcysteine is 66-97% protein bound in serum,[L31383] usually to albumin.[A228103]"
+DB06153,Plasma protein binding of pizotifen is > 90% [L2292].
+DB06168,"Canakinumab binds to plasma IL-1β, but plasma protein binding has not been quantified."
+DB06186,Data regarding the protein binding of ipilimumab is not readily available.[L12126]
+DB06196,No information is available on the protein binding of icatibant
+DB06204,The plasma protein binding is approximately 20%.[L47286]
+DB06206,Sugammadex does not bind plasma proteins.
+DB06207,Silodosin is approximately 97% protein bound.[L32368]
+DB06209,Approximately 98% of the active metabolite was bound to human serum albumin in a 4% buffered solution. The major inactive metabolites are also highly bound to human plasma proteins.
+DB06210,Eltrombopag is highly protein bound (>99%).
+DB06212,99% bound
+DB06216,95% protein bound
+DB06218,Lacosamide is less than 15% bound to plasma proteins.[L49191]
+DB06228,Plasma protein binding is about 92% to 95%
+DB06234,"Across all concentration ranges tested, maribavir was extensively (~98%) protein-bound in plasma,[L39322] likely primarily to serum albumin and alpha-1-acid glycoprotein.[A242512]"
+DB06243,Eflornithine does not specifically bind to human plasma proteins.[L49288]
+DB06273,Data regarding the serum protein binding of tocilizumab is not readily available.[L12789]
+DB06282,Plasma protein binding of levocetirizine was on average 96.1% 1 hour post dose and 91.9% 6 hours post dose.[A181727]
+DB06285,There is no information available.
+DB06287,87% bound to plasma proteins <i>in vitro</i> at a concentration of 100 ng/ml
+DB06288,Plasma protein binding ranges from 25% to 30% in the concentration range from 37 to 1850 ng/mL. Amisulpride distributes into erythrocytes.[L32759]
+DB06290,"Simeprevir is extensively (99.9%) bound to plasma proteins, mainly to albumin and to a lesser extent, alpha 1-acid glycoprotein. Increased plasma concentration due to drug-drug interactions is expected when co-administering moderate or strong inhibitors of CYP3A, while the opposite effect is predicted from co-administration of moderate or strong inducers of CYP3A."
+DB06292,Dapagliflozin is approximately 91% protein bound. Protein binding is not altered in patients with renal or hepatic impairment.[L48246]
+DB06335,The in vitro protein binding of saxagliptin and its active metabolite in human serum is negligible (<10%).
+DB06401,98-99%.
+DB06403,"Ambrisentan is 99% plasma protein bound, primarily to albumin (96.5%) and to a lesser degree alpha1-acid glycoprotein."
+DB06404,Data regarding the protein binding of the C1 esterase inhibitor is not readily available.[L16586]
+DB06480,The plasma protein binding of prucalopride is of 30%.[F2384]
+DB06589,">99% protein bound, independent of concentrations over a range of 10-100 μg/mL."
+DB06590,approximately 20%.
+DB06595,Midostaurin predominantly binds to α1-acid glycoprotein in vitro. The parent drug and its metabolites are >99.8% bound to plasma proteins in vitro.
+DB06605,92-94%[Label].
+DB06616,Bosutinib protein binding is 94% in vitro and 96% ex vivo and is independent of concentration.[L48355]
+DB06626,Plasma protein binding for axitinib is high at over 99% with most protein binding to albumin followed by α1-acid glycoprotein.
+DB06636,"Isavuconazole is highly protein bound (greater than 99%), predominantly to albumin.[L49211]"
+DB06637,10 mg extended release = 1-3% protein bound
+DB06643,No information is available on the protein binding of denosumab.
+DB06650,There is limited information on the serum protein binding profile of ofatumumab.
+DB06655,>98%[Label].
+DB06663,Plasma protein binding is 88%.
+DB06674,Plasma protein binding was not quantified.
+DB06684,"96-99%[Label,A38477,A177628]."
+DB06694,No information is available on xylometazoline pharmacokinetics.
+DB06695,"Dabigatran is ~35% bound to plasma proteins, including human serum albumin.[A236190, L34675, L34680]"
+DB06698,"The plasma protein binding of betahistine is reported to be less than 5%.[A220563,L16388]"
+DB06699,90% of the drug is bound to plasma proteins.
+DB06700,The plasma protein binding of desvenlafaxine is 30% and is independent of drug concentration.[L47936]
+DB06702,5-HMT: 50% to albumin and alpha1-acid glycoprotein
+DB06703,No information is available on the protein binding of gadobutrol.
+DB06711,Protein binding data for naphazoline is unavailable[F4214].
+DB06724,Calcium acts as a co-factor to numerous enzymes.
+DB06742,Approximately 90%
+DB06764,No information is available.
+DB06769,"In vitro, the binding of bendamustine to human serum plasma proteins ranged from 94-96% and data suggest that bendamustine is not likely to displace or to be displaced by highly protein-bound drugs."
+DB06772,"_In vitro_, the binding of cabazitaxel to human serum proteins was 89% to 92% and was not saturable up to 50,000 ng/mL. Cabazitaxel is mainly bound to human serum albumin (82%) and lipoproteins (88% for HDL, 70% for LDL, and 56% for VLDL). The _in vitro_ blood-to-plasma concentration ratio in human blood ranged from 0.90 to 0.99, indicating that cabazitaxel was equally distributed between blood and plasma.[L47366]"
+DB06779,"Less than unfractionated heparin, which is more than 90%."
+DB06785,_In vitro_ protein binding to human plasma is 81.9%.[L43045]
+DB06802,"Amfenac has high affinity toward serum albumin proteins. In vitro, the percent bound to human albumin and human serum was 95.4% and 99.1% respectively."
+DB06812,To be used topical. No plasma protein binding reported.
+DB06817,83%
+DB06822,Low protein binding compared to unfractionated heparin.
+DB06825,Triptorelin does not bind to plasma proteins at clinically relevant concentrations.
+DB08815,~99% bound to serum proteins.
+DB08816,"Ticagrelor and its active metabolite ate >99% protein bound in plasma, particularly albumin.[A204152,L14201]"
+DB08818,There is limited information in the literature regarding the human pharmacokinetics of hyaluronic acid.[A230128] In vitro studies determined that serum albumin and hyaluronic acid bind to form a soluble complex.[A230648]
+DB08820,"About 99% of ivacaftor is bound to plasma proteins, primarily to alpha 1-acid glycoprotein and albumin.[A179674,L6814]"
+DB08822,"Azilsartan is >99% bound to human plasma proteins, mainly serum albumin. Protein binding is constant at azilsartan plasma concentrations well above the range achieved with recommended doses.[L32918]"
+DB08826,Plasma protein binding is less than 10%.
+DB08827,Plasma protein binding is about 99.8%
+DB08828,Vismodegib has high plasma protein binding (>99%). Vismodegib binds to plasma albumin and alpha-1-acid glycoprotein (saturable binding).[L45803]
+DB08864,"Rilpivirine is >99% bound to plasma protein, most commonly albumin.[A31331,L7069]"
+DB08865,Crizotinib is 91% bound to plasma protein. _In vitro_ studies suggest that this is not affected by drug concentration.[L42460]
+DB08867,">94% bound to plasma proteins such as albumin, alpha1-acid glycoprotein, lipoproteins (VLDL, LDL, and HDL- due to its lipophillic nature)"
+DB08868,"The protein binding of fingolimod and its active metabolite exceeds 99.7%.[A38022,L12651]"
+DB08870,"In vitro, the binding of MMAE to human plasma proteins is in the range of 68–82%.[L39789]"
+DB08871,49 to 65%.
+DB08873,Bocepravir is approximately 75% bound to human plasma proteins following a single dose [FDA Label].
+DB08874,"Since fidaxomicin has minimal systemic absorption following oral administration, there is limited information on the plasma protein binding profile of fidoxamicin."
+DB08875,Cabozantinib has extensive plasma protein binding (≥ 99.7%).
+DB08876,Plasma protein binding was not quantified.
+DB08877,"Ruxolitinib is approximately 97% bound to plasma proteins, mostly to albumin.[L31938]"
+DB08879,There is no information available.
+DB08880,Teriflunomide is extensively plasma protein bound(>99%).
+DB08881,Vemurafenib highly binds to plasma proteins where >99% of the administered dose will be found protein bound to serum albumin and alpha-1 acid glycoprotein.[A31274]
+DB08882,Linagliptin is 99% protein bound at a concentration of 1nmol/L and 75-89% protein bound at a concentration of >30nmol/L[A37050].
+DB08883,Perampanel is 95-96% plasma protein bound with most binding to the plasma proteins α1-acid glycoprotein and albumin.
+DB08884,"Gadoxetate disodium shows a weak (<10%), transient protein binding and the relaxivity in plasma is about 8.7 L/mmol/sec at pH 7, 39°C and 0.47 T.[L49926] Because it is more protein-bound than other gadolinium-based contrast agents, gadoxetate disodium has increased T1 relaxivity and thus enhanced signal generation.[A263146]"
+DB08885,No information is available on the protein binding of aflibercept.
+DB08886,There is limited information on protein binding.
+DB08889,"Over the concentration range of 0.4 - 4 micromolar, carfilzomib was 97% protein bound."
+DB08893,"Mirabegron is approximately 71% protein-bound in plasma, primarily to albumin and alpha-1-acid glycoprotein.[L32853]"
+DB08895,"40%, mostly bound to albumin."
+DB08896,Regorafenib is highly bound (99.5%) to human plasma proteins.
+DB08898,There is limited information.
+DB08899,"Enzalutamide is 97% to 98% bound to plasma proteins, primarily albumin. N-desmethyl enzalutamide is 95% bound to plasma proteins.[L43227]"
+DB08901,> 99% bound to plasma proteins.[L52425]
+DB08904,Monoclonal antibodies are usually not required to have protein binding studies.
+DB08906,"Fluticasone furoate is >99% protein bound in serum and may be as high as 99.6%, predominantly to albumin (96%) and α1-acid glycoprotein (90%).[L40838,L44456,L46481,L46501]"
+DB08907,Canagliflozin is mainly bound to albumin. The plasma protein binding of this drug is 99% [FDA label].
+DB08908,"Monomethyl fumarate (MMF), the active metabolite of dimethyl fumarate, has a plasma protein binding range of 27 to 45%, and the binding process is concentration-independent.[L43757]"
+DB08909,PBA = 80.6% to 98.0%; PAA = 37.1% to 65.6%; PAGN = 7% to 12%.
+DB08910,12-44% protein bound. It is not concentration dependent.
+DB08911,Trametinib is 97.4% bound to human plasma proteins.[L45558]
+DB08912,Dabrafenib is 99.7% bound to human plasma proteins.[L41955]
+DB08913,There is negligible plasma protein binding.
+DB08916,In vitro binding of afatinib to human plasma proteins is approximately 95% [L2937]. Afatinib binds to proteins both non-covalently (traditional protein binding) and covalently [L2937].
+DB08918,Levomilnacipran is 22% bound to plasma proteins over the concentration range of 10 to 1000 ng/mL.[L47946]
+DB08930,Dolutegravir is highly protein bound to human plasma proteins reaching a percentage 98.9% of the administered dose.[A7514]
+DB08931,95% with serum albumin and alpha-1–acidic glycoprotein being the main binding components.
+DB08932,"Macitentan is >99% bound to plasma proteins, primarily to albumin and to a lesser extent α1-acid glycoprotein.[L39105, A174082]"
+DB08934,Sofosbuvir is approximately 61-65% bound to human plasma proteins [FDA Label].
+DB08936,about 85 to 90%.
+DB09033,Vedolizumab is a therapeutic monoclonal antibody and is not expected to bind to plasma proteins.[L48221]
+DB09035,There is no information regarding the plasma protein binding of nivolumab.[L12618]
+DB09037,Pembrolizumab is not expected to bind to plasma proteins.[A18829]
+DB09038,Empagliflozin is approximately 86.2% protein-bound in plasma.[L13688]
+DB09045,"Protein binding information for dulaglutide is not readily available in the literature.[L30380,L34670]"
+DB09048,> 99.5% at drug concentrations ranging from 10-1300 ng/mL.
+DB09049,~4.2%
+DB09053,"Irreversible plasma protein binding increases gradually over time and reaches 25% of the administered dose 8 hours after initial administration. From the plasma proteins, ibrutinib has been shown to be mainly bound to albumin and to bind to α1 AGP.[A7663] The irreversible protein binding of ibrutinib to plasma proteins can account for 97.3% of the administered dose.[T148]"
+DB09063,"Ceritinib is 97% bound to human plasma proteins, independent of drug concentration."
+DB09065,97-98% bound to human plasma proteins.
+DB09068,"The plasma protein binding of vortioxetine in humans is 98%, independent of plasma concentrations. No apparent difference in the plasma protein binding between healthy subjects and subjects with hepatic (mild, moderate) or renal (mild, moderate, severe, ESRD) impairment is observed."
+DB09070,"Tibolone is 96% bound to plasma proteins, most likely albumin.[L1728]"
+DB09073,Binding of palbociclib to human plasma proteins in vitro accounts for approximately 85% of the administered dose.[F4265]
+DB09074,"The protein binding of olaparib is approximately 82% _in vitro_.[L41100] In solutions of purified proteins, the olaparib fraction bound to albumin was approximately 56% and the fraction bound to alpha-1 acid glycoprotein was 29%.[L5089]"
+DB09075,In vitro plasma protein binding is ~55%.
+DB09076,In vitro plasma protein binding in human plasma was on average 89%.[L44466]
+DB09078,In vitro binding of lenvatinib to human plasma proteins ranged from 98% to 99%.
+DB09079,"Plasma protein binding of nintedanib is high, with a bound fraction of 97.8%. Albumin is thought to be the major binding protein.[L8453,L8459,A185123]"
+DB09082,In vitro plasma protein binding in human plasma was on average 94%.[L44461]
+DB09083,70% bound to plasma proteins.
+DB09084,"Benzydamine exhibits < 20% plasma protein binding after oral administration [L1121, A31528]."
+DB09085,"Tetracaine is rapidly hydrolyzed in the plasma; therefore, protein binding could not be determined."
+DB09089,Protein binding is minimal with 5% in vivo and in vitro to serum albumin [L872].
+DB09090,Pinaverium is highly bound to human plasma proteins with the ratio of 97% [L873].
+DB09099,This pharmacokinetic data is irrelevant.
+DB09100,"Thyroid hormones are more than 99% protein bound, typically to albumin, transthyretin, and thyroxine-binding globulin.[A190768,L11755]"
+DB09102,Daclatasvir is highly protein bound (99%).
+DB09104,Magnesium hydroxide does not have any protein binding properties.
+DB09107,No protein binding
+DB09108,Circulating simoctocog alfa binds to endogenous von Willebrand factor endogenously present in the circulation [L1115].
+DB09119,"Eslicarbazepine is bound to plasma proteins at a relatively low rate of <40%, independent of concentration. In vitro studies have shown that plasma protein binding is not relevantly affected by the presence of other medications such as warfarin, diazepam, digoxin, phenytoin or tolbutamide. Similarly, the binding of these medications was not significantly affected by the presence of eslicarbazepine."
+DB09122,Protein binding information for peginterferon beta-1a is not readily available in the literature.
+DB09123,Dienogest is 90% nonospecifically bound to albumin. It displays no binding to sex hormone binding globulin (SHBG) or corticoid binding globulin (CBG) [L931].
+DB09128,"_In vitro_, brexpiprazole was 99% bound to plasma proteins, mainly serum albumin and α1-acid glycoprotein.[L46417]"
+DB09130,"Copper is nearly entirely bound by ceruloplasmin (65-90%), plasma albumin (18%), and alpha 2-macroglobulin (12%) [A19528]."
+DB09134,Ioversol does not bind to serum or plasma proteins.[L41780]
+DB09140,Oxygen binds to oxygen-carrying protein in red blood cells called hemoglobin with high affinity. The amount of oxygen molecules bound to the fixed amount of circulating hemoglobin in the blood determines the overall oxygen saturation level and this oxygen-delivering capacity is regulated by Bohr effect.
+DB09143,"Sonidegib is over 97% bound to plasma proteins, and binding is independent of concentration. (2)"
+DB09146,It binds with transferrin.
+DB09153,Sodium is not bound by plasma proteins.
+DB09156,The plasma protein binding of iopromide is 1%.[L46906]
+DB09161,There is less than 1% protein binding of Technetium Tc 99m Sestamibi in plasma.
+DB09220,Nicorandil is about 25% bound to human albumin and other plasma proteins [A20328].
+DB09268,Not available.
+DB09270,"In the blood, ubidecarenone is split into the various lipoprotein particles including LDL and VLDL.[L1065] The plasma concentration of ubidecarenone is highly dependent on the presence of plasma lipoproteins and about 95% of the administered form is found in the reduced form.[A31416]"
+DB09272,81%
+DB09285,Strongly bound to plasma proteins with approximately 100% bioavailability [L1498].
+DB09287,There is limited information on the protein binding profile of polyethylene glycols.
+DB09292,"Sacubitril and it's metabolite, LBQ657 are highly bound to plasma protein (94-97%)."
+DB09299,Tenofovir alafenamide is reported to bind to plasma proteins and _ex vivo_ studies have registered that approximately 80% of the administered dose of this drug is presented in a bound state.[A178231]
+DB09320,Approximately 60% of penicillin G is bound to serum protein.
+DB09325,Fluoride ions are bound to plasma proteins.[A181652] The percentage of protein binding is not readily available in the evaluated literature.
+DB09330,Plasma protein binding of osimertinib is 95%.[L43453]
+DB09331,"Data regarding protein binding of daratumumab in serum is not readily available.[L13290,L13296]"
+DB09353,"Intended for local use only, no systemic absorption."
+DB09407,"30%, to albumin"
+DB09422,"Free fatty acids circulate in the plasma, bound to albumin."
+DB09481,30% of magnesium is bound to proteins [L593].
+DB09488,Acrivastine binding to human plasma proteins was 50 ± 2.0%.
+DB09493,"Of the total technetium Tc 99m retained in the whole blood pool 24 hours after administration, 95% remains bound to the red blood cells [FDA Label]."
+DB09512,Simethicone is not systemically absorbed and so these data are not readily available.[A228308]
+DB09517,"It is bound to transferrin, ferritin and hemoglobin.[L666]"
+DB09543,Degree of albumin binding depends on the plasma concentration of the compound
+DB09564,The affinity of insulin degludec to serum albumin corresponds to a plasma protein binding of >99% in human plasma.[L42400] The results of the in vitro protein binding studies demonstrate that there is no clinically relevant interaction between insulin degludec and other protein-bound drugs.[L42400]
+DB09570,Ixazomib is 99% bound to plasma proteins and distributes into red blood cells with a blood-to-plasma ratio of 10.[L51234]
+DB11059,No pharmacokinetic data available.
+DB11061,This pharmacokinetic data does not apply to povidone.
+DB11073,No readily available data regarding the protein binding of cetylpyridinium chloride is available [L2757] and various products that actually contain cetylpyridinium chloride as an active ingredient suggest that no pharmacokinetic data are available for the agent [L2760].
+DB11077,"Despite that fact that PEG is believed to be an excellent material to resist protein adsorption, there is a lack of quantitative evidence regarding interactions between proteins and PEG. A study has been performed that suggests that a large number of PEG molecules could associate with protein molecules [A32196]."
+DB11082,"Intended for local use only, no systemic absorption."
+DB11094,Some studies suggest vitamin D3 demonstrates protein binding of 50-80% [A243] while others discuss vitamin D2 having >99.8% protein binding [A223].
+DB11097,"The protein binding of psyllium husk is not formally documented at this time. Regardless, because psyllium husk is largely not adsorbed when administered, it is believed that the drug may not exhibit any kind of protein binding [T145]."
+DB11110,"Magnesium, once ionized, is highly bound to plasma proteins and it can represent even 90% of the magnesium found in blood plasma.[A33130]"
+DB11117,No information regarding protein binding.
+DB11124,"To refer to the pharmacokinetic data of L-epinephrine, refer to the drug entry for [DB00668]."
+DB11126,"Moderate, approximately 45% in plasma."
+DB11130,"The protein binding of the alkaloids that form opium, such as morphine and codeine, can range from 20-60% depending on the specific alkaloid. The highest binding proteins for opium alkaloids are albumin and beta-globulin II.[A32195]"
+DB11158,Pharmacokinetic studies have not been performed as pectin is not absorbed.
+DB11181,No pharmacokinetic data available.
+DB11321,"As cod liver oil consists of the component compounds of eicosapentaenoic acid (EPA), docosahexaenoic acid (DHA), vitamin A, and vitamin D [A33159, L2872, L2871] further information about the protein binding of these cod liver oil components can be found by searching for fish oil, vitamin A, and vitamin D on DrugBank."
+DB11326,No protein binding reported.
+DB11358,No pharmacokinetic data available.
+DB11362,"Both selexipag and its active metabolite are highly protein bound, approximately 99%."
+DB11363,Alectinib and its major metabolite M4 are >99% bound to human plasma proteins.
+DB11365,"Because sennosides are ingested and their action occurs in the gut, it is generally not thought to be protein bound[A19235]."
+DB11431,This pharmacokinetic property in humans is unknown.[FDA label]
+DB11580,There is no information on the protein binding of ravulizumab.
+DB11581,Venetoclax is highly bound to human plasma protein with unbound fraction in plasma <0.01 across a concentration range of 1-30 µM (0.87-26 µg/mL). The mean blood-to-plasma ratio was 0.57 [FDA label].
+DB11588,Binds with very high affinity to hemoglobin in humans [L2549].
+DB11591,Bilastine is 84-90% bound to human plasma proteins [FDA Label].
+DB11595,Monoclonal antibodies are not expected to bind to proteins in plasma they are not designed to target.
+DB11607,"Like endogenous factor VIII, efmoroctocog alfa binds to von Willebrand factor in the circulation."
+DB11611,"Human plasma protein binding of lifitegrast was approximately 99%, independent of concentration (50 to 1000ng/mL). Binding to isolated human serum albumin was 95% to 98%, and 31.6% to 51.1% to human α1-acid glycoprotein [L769]."
+DB11614,Rupatidine is 98.5-99.0% bound to human plasma proteins [FDA Label].
+DB11627,Evaluation of pharmacokinetic properties is not required for vaccines.
+DB11640,"In vitro human plasma protein binding of amifampridine and 3-N-acetyl amifampridine was 25.3% and 43.3%, respectively.[L36425]"
+DB11642,The serum protein binding of pitolisant is approximately 91% to 96%.[L8063] Pitolisant is mainly bound to serum albumin and alpha-1 glycoprotein.[L12405]
+DB11644,"Tafamidis 99.9% protein bound in plasma, mostly to transthyretin.[L11280]"
+DB11652,Tucatinib is about 97% bound to plasma proteins.[L12945]
+DB11677,"Triheptanoin is approximately 80% protein bound in plasma,[L14612] likely serum albumin.[A214822]"
+DB11689,"Separate studies investigating selumetinib protein binding found that 96% of selumetinib was bound to serum albumin, while <35% was bound to ɑ-1 acid glycoprotein.[L12852] Overall, approximately 98.4% of selumetinib is plasma protein bound.[L12852]"
+DB11700,Setmelanotide is 79.1% protein bound.[L24569]
+DB11703,Reversible binding of acalabrutinib to human plasma protein is approximately 97.5%. The in vitro mean blood-to-plasma ratio is about 0.7.[L10241] _In vitro_ experiments at physiologic concentrations show that acalabrutinib can be 93.7% bound to human serum albumin and 41.1% bound to alpha-1-acid glycoprotein.[A188027]
+DB11712,"Tezacaftor is approximately 99% bound to plasma proteins, mainly albumin.[L6814]"
+DB11714,There is limited information on the serum protein binding profile of durvalumab.
+DB11718,Encorafenib is 86% bound to human plasma proteins in vitro.[L12216]
+DB11730,"_In vitro_, ribociclib is 70% protein-bound independent of concentration.[L51529]"
+DB11751,"Cabotegravir is >99.8% bound to proteins in plasma, usually alubmin.[A227643,L31188]"
+DB11753,The protein binding of rifamycin is of about 80-95%.[A33279]
+DB11761,"Both tenapanor and its principle metabolite, M1, are highly plasma protein bound at approximately 99% and 97%, respectively. The specific proteins to which tenapanor and its metabolite binds have yet to be elucidated.[L8558]"
+DB11763,Momelotinib is 91% bound to plasma proteins in healthy volunteers.[L48186]
+DB11767,"Sarilumab is a covalent heterotetramer composed of two disulfide-linked heavy chains covalently linked to a kappa light chain. The heavy chain has an IgG1 constant region with a single N-linked glycosylation site in the Fc portion of the molecule. The complementarity-determining regions (CDRs) within variable domains of both light and heavy chains combine to form the binding site for IL-6R. As an IgG1 molecule, sarilumab may mediate Fc-effector function upon binding to IL-6Ra, and it is prompt to bind to FcγRI, FcγRIIa, FCγRIIb, FcγRIIIa and FcγRIIIB.[L1000]"
+DB11793,Niraparib is 83% bound to human plasma proteins.[L43277]
+DB11817,Baricitinib is approximately 50% bound to plasma proteins and 45% bound to serum proteins.[L41760]
+DB11823,The protein binding of esketamine is about 43% to 45%.[L12999]
+DB11828,Neratinib is over 99% bound to human plasma proteins [FDA Label]. It binds both human serum albumin and α1 acid glycoprotein.
+DB11866,"Monoclonal antibodies are generally not protein bound[A31470,A177074]. In about 10%[A177062] to 18.1%[L9554] of cases patients develop antibodies against romosozumab. 4.7% of the patients developed neutralizing antibodies[L9554]. The presence of antibodies against romosozumab can reduce the availability of romosozumab by 22%, and 63% in the case of neutralizing antibodies[L9554]."
+DB11901,Apalutamide was 96% and N-desmethyl apalutamide was 95% bound to plasma proteins with no concentration dependency.[L45538]
+DB11914,Little information is available on the protein binding of lebrikizumab.[L49369]
+DB11921,The protein binding of the active metabolite of deflazacort is approximately 40%.[A18759]
+DB11942,Selinexor is 95% bound to plasma proteins.[label]
+DB11951,"Lemborexant is approximately 94% protein-bound _in vitro_, though the specific proteins to which it binds in plasma have not been elucidated.[L10863]"
+DB11967,Binimetinib is 97% bound to human plasma proteins and the blood-to-plasma ratio is 0.72.[L48606]
+DB11978,Glasdegib is reported to be 91% protein bounded which is explained due to its high lipophilic profile.[T367]
+DB11979,The percentage bound to human plasma proteins for elagolix has been documented as 80% [FDA Label].
+DB11986,"Entrectinib is over 99% bound to plasma proteins.[A183797,L8081]"
+DB11994,99% of rhein is bound to plasma proteins [A19300].
+DB11995,Avatrombopag is greater than 96% bound to human plasma proteins.[L49941]
+DB12001,"According to in vitro models using animal brain tissues, the protein binding of abemaciclib is approximately 95-98% [A27284]. While abemaciclib demonstrated *in vitro* binding to serum albumin, alpha-1-acid glycoprotein and other human plasma proteins in a concentration-depedent manner, its major metabolites are also shown to bind to plasms proteins as well. The approximate bound fractions of M2, M18 and M20 are 93.4%, 96.8% and 97.8%, respectively [FDA Label]."
+DB12010,R406 is 98.3% bound to plasma proteins [L52150].
+DB12015,Alpelisib is 89% protein bound.[L6652]
+DB12023,There is no reports indicating that Benralizumab binds to plasma proteins.
+DB12095,Both telotristat ethyl and telotristat are greater than 99% bound to human plasma proteins.[L43342]
+DB12130,"In vitro, lorlatinib was 66% bound to plasma proteins at a concentration of 2.4 µM [FDA Label]. The blood-to-plasma ratio was 0.99 [FDA Label]."
+DB12141,"Gilteritinib is reported to be highly bound to plasma proteins, representing 94% of the dose. From this ratio, the main protein-bound is serum albumin.[L4834]"
+DB12159,There is limited data on the serum protein binding profile of dupilumab.
+DB12169,Little information is available for the protein binding of tralokinumab.
+DB12218,Capivasertib plasma protein binding is 22% and the plasma-to-blood ratio is 0.71.[L48691]
+DB12240,"MMAE is 71% to 77% bound to plasma proteins. Its blood-to-plasma ratio is 0.79 to 0.98, _in vitro_.[L6658]"
+DB12243,"Edaravone is 92% bound to human serum proteins, mainly to albumin, with no concentration dependence in the range of 0.1 to 50 micromol/L.[L41810]"
+DB12267,"66% of brigatinib dose is bound to plasma proteins, which gives a blood-to-plasma concentration ratio of 0.69.[A31320]"
+DB12278,90-95% for the parent compound and about 60% for the main metabolite [L2324].
+DB12301,Doravirine is approximately 76% protein-bound in plasma.[L12729]
+DB12371,"Protein binding of siponimod is higher than 99.9% in healthy patients as well as hepatic and renal impaired patients [FDA label]. Because of the high plasma protein binding of siponimod, hemodialysis is not likely to change the total and unbound siponimod concentration and no dose adjustments are expected based on this [FDA label]."
+DB12499,"Clascoterone is 84% to 89% bound to plasma proteins _in vitro_, regardless of drug concentrations.[L15626]"
+DB12500,Fedratinib is ≥92% protein bound in plasma.[L8090]
+DB12513,The protein binding of omaveloxolone is 97%.[L45424]
+DB12597,"_In vitro_, asciminib is 97% bound to plasma proteins, although the specific protein(s) to which it binds are unclear.[L38995]"
+DB12612,The plasma protein binding of ozanimod and its metabolites exceeds 98%.[L12582]
+DB12893,"SN-38, the active moiety, remains mostly bound to the IgG component in serum. In patients administered with 10 mg/kg of sacituzumab govitecan, free SN-38 serum levels were measured as 2.3% and 4.5% at 30 minutes and one day, respectively.[A193731]"
+DB12941,"The plasma protein binding for darolutamide is 92% and 99.8% for keto-darolutamide, the active metabolite. They are mainly bound to albumin.[L10872]"
+DB13007,MMAE was found to be 68-82% protein-bound _in vitro_.[L10836] The specific proteins to which MMAE is bound have not been elucidated.
+DB13133,The vWF normally forms a complex with coagulation factor VIII in circulation.[L40049]
+DB13139,plasma protein binding is relatively low.
+DB13147,Please refer to [DB00085].
+DB13161,CSF: < 25% Plasma: >94%
+DB13170,Plecanatide exhibits little to no binding to human serum albumin or human α-1-acid glycoprotein.
+DB13192,The human antihemophilic factor is retained mainly in the blood as its major function is to start the coagulation cascade.
+DB13231,No pharmacokinetic data available.
+DB13761,Tilactase is not absorbed and thus the plasma protein binding is not possible.
+DB13853,"Despite the medication being studied and discussed as early as the 1980s, detailed pharmacokinetic information about it is not readily accessible and limited new pharmacokinetic data has only been determined for the drug for the first time only very recently (as recently as 2007) [A32615]."
+DB13867,[DB08906] is >99%[F4361] protein bound in serum and may be as high as 99.6%[F4364]. [DB00588] is 99% protein bound in serum[F4358]. Topical [DB00588] is only 91% protein bound in serum however[F4355].
+DB13874,Human plasma protein binding of enasidenib and its metabolite AGI-16903 are 98.5% and 96.6% respectively in vitro.[L49981]
+DB13879,Pibrentasvir is 97.5% bound to human plasma proteins. The Blood-to-plasma ratio is approximately 0.57 [FDA Label].
+DB13923,"As emicizumab is a monoclonal antibody acting on the bloodstream, the determination of protein binding studies is not required."
+DB13928,"Semaglutide binds with high affinity to plasma albumin, promoting high levels of drug stability.[A31423] It is more than 99% bound to albumin.[A186092,L1069,L8681]"
+DB13944,Circulating testosterone is primarily bound in serum to sex hormone-binding globulin (SHBG) and albumin. Approximately 98% of testosterone in plasma is bound to SHBG while 2% remains unbound (i.e. free).[L8941]
+DB13961,It has been observed that the majority of EPA present in plasma is bound to plasma protein [F4250].
+DB13968,This pharmacokinetic property is not relevant.
+DB13985,The non-radioactive form of lutetium dotatate is 43% bound to human plasma proteins [L42160].
+DB14007,The fast clearance and very short half-life of pentetic acid suggest that this compound is very unlikely to become bound to serum proteins to any significant extent.[A32508] It is reported that DPTA is negligibly bound to alpha1-antitrypsin.[T168]
+DB14039,"Readily accessible data regarding the protein binding of erenumab is not available, although it is reported that erenumab is capable of 50% to 99% total inhibition of calcitonin gene-related peptide receptors with dosages of 255 ng/mL and 1134 ng/mL, respectively [A33091]."
+DB14040,Readily accessible data regarding the protein binding of eptinezumab is not available.
+DB14041,Data regarding protein binding of fremanezumab are not readily available.
+DB14042,Readily accessible data regarding the protein binding of galcanezumab is not available.
+DB14112,Readily accessible information regarding the protein binding of intravenous human vaccinia virus immune globulin (VIGIV) is not available.
+DB14126,Tenofovir is minimally bound to plasma proteins and only about 7.2% of the administered dose is found in the bound state.[A16539]
+DB14509,Lithium carbonate is not significantly protein bound[FDA Label][A176639].
+DB14512,98% to 99% (in vitro concentration of 5 to 500ng/mL)[FDA Label][F4292].
+DB14513,20% of the magnesium found in human serum is protein bound.[A32821] Approximately 60-70% of this fraction is bound to albumin while the remainder is bound to globulin proteins.[A32821] Magnesium has the ability to bind to 3751 human proteins.[A188108]
+DB14539,95%
+DB14540,95%
+DB14544,95%
+DB14568,"_In vitro_, ivosidenib is 92-96% bound to plasma proteins.[L41870]"
+DB14582,Less than 2.1% of patisiran is bound to serum albumin and α1-acid glycoprotein [FDA Label].
+DB14669,Corticosteroids are generally bound to corticosteroid binding globulin[A187439] and serum albumin[A187436] in plasma.
+DB14707,No information is available.
+DB14713,Inotersen is highly bound to human plasma proteins (>94%) and the fraction bound is independent of drug concentration.[L49711]
+DB14723,Larotrectinib is 70% bound to human plasma proteins _in vitro_ and binding is independent of drug concentration.[L49816] The blood-to-plasma concentration ratio is 0.9.[L49816]
+DB14740,Data regarding the protein binding of hyaluronidase are not readily available.[L13338]
+DB14754,13.3% to 19.4% protein bound over a plasma concentration range of 0.059 to 10.1mcg/mL[FDA Label].
+DB14761,"Remdesivir is 88-93.6% bound to human plasma proteins while its metabolites [GS-441524] and GS-704277 are 2% and 1% bound, respectively.[L18438]"
+DB14762,No information is available.
+DB14766,Etrasimod plasma protein binding is 97.9%.[L48496]
+DB14840,Ripretinib is over 99% bound to albumin and alpha-1 acid glycoprotein. [L13769]
+DB14864,Monoclonal antibodies are generally not protein bound in serum.[A31470]
+DB14901,"_In vitro_, inclisiran is 87% protein bound at clinically relevant plasma concentrations.[L30468]"
+DB14921,Plasma protein binding of mavacamten is between 97 and 98%.[L41680]
+DB14960,There is no information available.
+DB14962,The Dxd portion of the drug has a plasma protein binding estimated at 97%.[L10842]
+DB14973,"Approximately 64%, 37% and 29% of circulating abrocitinib and its active metabolites M1 and M2, respectively, are bound to plasma proteins. Abrocitinib and its active metabolites M1 and M2 bind predominantly to albumin and distribute equally between red blood cells and plasma.[L39769]"
+DB15011,Avacopan and its M1 metabolite are more than 99.9% bound to plasma proteins.[L38919]
+DB15035,The plasma protein binding of zanubrutinib is approximately 94%.[L10163]
+DB15091,Upadacitinib is 52% bound to human plasma proteins.[L10896]
+DB15102,The _in vitro_ serum protein binding of pemigatinib was 90.6% at drug concentrations ranging from 1 to 10 µM.[L13050]
+DB15171,"Tirzepatide is 99% bound to plasma albumin.[A246260,A246265,L41815]"
+DB15233,Avapritinib is 98.8% protein bound in serum.[L40363]
+DB15283,There is no information available.
+DB15305,"Risdiplam is approximately 89% protein-bound in plasma, primarily to serum albumin.[L15336]"
+DB15328,"Ubrogepant is 87% protein-bound _in vitro_, although the specific proteins to which ubrogepant binds have not been elucidated.[L10926]"
+DB15401,Danicopan is extensively (91.5% - 94.3%) bound to plasma proteins.[L50381]
+DB15463,"Plasma protein-binding is approximately 45%, although data regarding the specific proteins to which belzutifan binds are unavailable.[L35995]"
+DB15528,There is limited pharmacokinetic information on onasemnogene abeparvovec.
+DB15566,"The active metabolite, prednisolone, is 70-90% protein bound in plasma.[L9449]"
+DB15568,"_In vitro_, adagrasib has a human plasma protein binding of 98%.[L44361]"
+DB15569,Sotorasib is 89% protein bound in plasma.[L34288]
+DB15617,"Iron binds to transferrin, the transport molecule responsible for transporting iron to erythroid precursor cells for the production of hemoglobin.[A32524,L11581]"
+DB15626,There is no information available.
+DB15654,There is limited pharmacokinetic information.
+DB15673,"_In vitro_, lenacapavir is approximately 99.8% bound to plasma proteins.[L42990]"
+DB15685,Selpercatinib displays 97% _in vitro_ protein binding independent of concentration and a blood-plasma concentration ratio of 0.7.[L13604]
+DB15719,"Monoclonal antibodies are generally not protein bound[A31470,A177074]."
+DB15822,Pralsetinib is 97.1% bound to plasma proteins regardless of concentration.[L15986]
+DB15874,Agalsidase alfa is not expected to be protein bound in circulation.[L16398]
+DB15935,Lumasiran is 77% to 85% bound to protein in plasma.[L23519]
+DB15982,Plasma protein binding is approximately 99%.[L26661]
+DB16098,Atogepant is extensively (~95.3%) protein-bound in plasma.[L38739]
+DB16165,Finerenone is 92% protein bound in plasma; predominantly to serum albumin.[L34739]
+DB16199,Eplontersen is bound to human plasma proteins (>98%) in vitro.[L49479]
+DB16200,Iptacopan showed concentration-dependent plasma protein binding due to binding to the target Factor B in the systemic circulation. Iptacopan was 75% to 93% protein-bound in vitro at the relevant clinical plasma concentrations.[L49066]
+DB16226,Maralixibat is 91% bound to plasma proteins _in vitro_.[L38834]
+DB16650,Protein binding of deucravacitinib was 82 to 90% and the blood-to-plasma concentration ratio was 1.26.[L43150]
+DB16672,Not available.
+DB16678,No information is available.
+DB16691,"Nirmatrelvir, when given with ritonavir, is 69% protein-bound in plasma.[L39544]"
+DB16693,"Insulin icodec is, by design, extensively protein bound, with >99% bound to serum albumin in plasma.[L50758]"
+DB16699,"Vutrisiran is 80% bound to plasma proteins. Plasma protein binding was concentration-dependent and decreased as vutrisiran concentrations increased, going from 78% at 0.5 mcg/mL to 19% at 50 mcg/mL.[L42065]"
+DB16703,"Belumosudil appears to be extensively protein-bound in plasma - _in vitro_ protein binding to serum albumin and alpha-1-acid glycoprotein was found to be 99.9% and 98.6%, respectively.[L34749]"
+DB16778,Vipivotide tetraxetan and non-radioactive lutetium vipivotide tetraxetan are 60% to 70% bound to human plasma proteins.[L41280]
+DB17097,The protein binding is 97% in human plasma independent of vorasidenib concentrations in vitro.[L51139]
+DB17831,There is no information available.

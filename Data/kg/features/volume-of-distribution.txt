@@ -1,0 +1,946 @@
+DB00002	The volume of the distribution is about 2-3 L/m<sup>2</sup> and is independent of dose.[L30448]
+DB00003	In studies in rats and monkeys, the initial volume of distribution is similar to the serum volume. Concentrations in sputum decline rapidly after inhalation.
+DB00005	Population pharmacokinetic modeling predicts a total Vd of 5.49 L with a peripheral compartment of 1.24 L in adults with RA and an apparent Vd with subcutaneous administration in pediatric JIA patients of 7.88 L.[A215352,A215357]
+DB00006	0.2L/kg
+DB00007	Leuprolide has an apparent steady-state volume of distribution of 27 L following intravenous bolus administration to healthy males. The volume of distribution for indicated routes of subcutaneous or intramuscular injection has not been reported.[L10310, L13781, L13784, L13787, L13790, L13814, L34415]
+DB00009	The initial volume of distribution approximates plasma volume.[L43125] The average volume of distribution of the central compartment goes from 3.9 to 4.3 L, and the volume of distribution at steady state goes from 7.2 to 12 L.[A252270]
+DB00014	44.1 ± 13.6 L [subcutaneous administration of 250 mcg]
+DB00016	In healthy volunteers, the volume of distribution of intravenous epoetin alfa was generally similar to the plasma volume (range of 40–63.80 mL/kg), indicating limited extravascular distribution [A33080, A33076].
+DB00019	Pegfilgrastim appears to have a volume of distribution of approximately 170 L.[A33290]
+DB00026	In adult subjects with rheumatoid arthritis (RA) treated with anakinra (n=35), the volume of distribution averaged 18.5 L.[L41628]
+DB00035	The distribution volume of orally administered desmopressin is 0.2 – 0.32 l/kg [L1184]. It is not reported to cross the blood-brain barrier.
+DB00036	121 ± 30 mL/kg [adults]
+DB00036	153 ± 29 mL/kg [children]
+DB00036	280 to 290 mL/kg [congenital Factor VII deficiency]
+DB00040	The volume of distribution of glucagon is 0.25L/kg.[L7637] The apparent volume of distribution is 885L.[L7643]
+DB00043	In patients with asthma, the apparent volume of distribution was 78 ± 32 mL/kg following subcutaneous administration.[L50477]
+DB00044	The steady state volume of distribution is around 10-14 L.
+DB00046	When administered intravenously as bolus injections of 0.1 and 0.2 U/kg dose in two separate groups of healthy subjects, the mean volume of distribution of HUMALOG appeared to decrease with increase in dose (1.55 and 0.72 L/kg, respectively) in contrast to that of regular human insulin for which, the volume of distribution was comparable across the two dose groups (1.37 and 1.12 L/kg for 0.1 and 0.2 U/kg dose, respectively).[L47616]
+DB00050	1.16 L/kg
+DB00051	The distribution volume (Vss) ranged from 4.7 to 6.0 L following intravenous administration of doses ranging from 0.25 to 10 mg/kg in RA patients.[L35370]
+DB00053	0.09 to 0.15 L/kg
+DB00059	Based on a non-compartmental analysis, pegaspargase has a steady-state volume of distribution of approximately 1.86 L/m2 after a single intramuscular injection and 2 L after a single intravenous infusion.[L44667]
+DB00062	Albumin is distributed throughout the extracellular space and more than 60% of the body albumin pool is located in the extravascular fluid space [F230]. In healthy adults, less than 10% of infused albumin leaves the intravascular compartment during the first 2 hours following infusion of albumin. There is considerable individual variation in the effect of albumin on plasma volume, however [F229], [F230]. In some patients, the plasma volume can remain elevated for several hours. In critically ill patients, however, albumin can leak out of the vascular space in substantial amounts at an unpredictable rate that is difficult to predict [F230].
+DB00065	Based on a pharmacokinetic study of adult patients, the distribution at steady state was independent of dose and indicated that infliximab was distributed primarily within the vascular compartment [FDA Label]. In patients with Crohn's disease, the apparent volume of distribution at steady state (Vss) of infliximab following single doses of 5 mg/kg and 10 mg/kg was 80 mL/kg and 65 mL/kg, respectively. In a maintenance therapy study, multiple infusions of infliximab (at week 0, 2 and 6) at the same dose of 5 mg/kg and 10 mg/kg resulted in Vss of 70 mL/kg and 81 mL/kg , respectively [A31469]. In patients with rheumatoid arthritis, the Vss of infliximab following a single dose infusion of 5 mg/kg, 10 mg/kg and 20 mg/kg were 4.3±2.5 L, 3.2±0.7 L, and 3.1±0.6 L, respectively [A31469].
+DB00066	8 L [female subjects following intravenous administration of a 300 IU dose]
+DB00068	0.25 to 2,88 L/kg
+DB00073	Based on a pharmacokinetic analysis that included 2005 patients with rheumatoid arthritis (RA), the volume of distribution of rituximab is 3.1 L.[L26641] In pediatric patients (6-17 years old) with granulomatosis with polyangiitis (GPA) or microscopic polyangiitis (MPA) given four doses of 375 mg/m<sup>2</sup> of rituximab intravenously once a week, the volume of distribution was 2.28 L (range from 1.43 to 3.17 L). In adult patients given the same dose, the volume of distribution was 3.12 L (range from 2.42 to 3.91 L).[L26641] In patients with pemphigus vulgaris given an intravenous infusion of 1000 mg of rituximab on days 1, 15, 168, and 182, the volume of distribution was 3.49 L (range from 2.48 to 5.22 L).[L26641]
+DB00074	7.8 ± 5.1 L [Pediatric]
+DB00074	4.8 ± 2.1 L [Adult]
+DB00080	Daptomycin has a very small volume of distribution, averaging ~0.1 L/kg in healthy adult subjects independent of dose.[A231449, L32534] The volume of distribution tends to increase with decreasing renal function, being estimated at ~0.2 L/kg in patients with severe renal impairment.[L32534]
+DB00082	7 L
+DB00083	There are extremely limited data about the pharmacokinetics of botulinum toxin in humans.[L32494] An animal study demonstrated that botulinum toxin accumulates in the liver and spleen in rats and mice when injected subcutaneously or administered intranasally.[A231854]
+DB00085	Pancrelipase acts locally in the GI tract and it is not absorbed in any significant amount thus, the volume of distribution is not relevant.[L2521]
+DB00087	Alemtuzumab is largely confined to the blood and interstitial space with a central volume of distribution of 14.1 L.[L43397]
+DB00091	The distribution of cyclosporine in the blood consists of 33%-47% in plasma, 4%-9% in the lymphocytes, 5%-12% in the granulocytes, and 41%-58% in the erythrocytes.[L3002] The reported volume of distribution of cyclosporine ranges from 4-8 L/kg. It concentrates mainly in leucocyte-rich tissues as well as tissues that contain high amounts of fat because it is highly lipophilic.[A189402] Cyclosporine, in the eye drop formulation, crosses the blood-retinal barrier.[A174088,A189450]
+DB00099	After intravenous administration, the volume of distribution averaged 150 mL/kg.[L40714] There is no evidence of drug accumulation.[L40719]
+DB00103	A 1 mg/kg dose of agalsidase beta with a mean infusion length of 115 minutes has a V<sub>SS</sub> of 112 ± 13 mL/kg.[L16383]
+DB00104	In a pharmacokinetic study, the volume of distribution was 13.6 L in healthy volunteers.[L14528] One pharmacokinetic study revealed a volume of distribution ranging from 18.1-30.4L after intravenous administration in healthy volunteers.[A214721]
+DB00108	Following the repeat intravenous administration of a 300 mg dose of natalizumab in patients with multiple sclerosis, the mean ± SD volume of distribution was 5.7 ± 1.9 L. In patients with Crohn's Disease, it was 5.2 ± 2.8 L.[L48031]
+DB00112	The volume of distribution of bevacizumab is approximately 3.29 L and 2.39 L for the average male and female, respectively.[A192939]
+DB00115	Cobalamin is distributed to tissues and stored mainly in the liver and bone marrow [FDA label].
+DB00136	Upon intravenous administration, the volume of distribution of calcitriol was 0.49±0.14 L/kg in healthy male volunteers and 0.27±0.06 l/kg in uraemic male patients participating in a pharmacokinetic study [A175726]. There is some evidence that calcitriol is transferred into human milk at low levels (ie, 2.2±0.1 pg/mL) in mothers [FDA Label]. Calcitriol from maternal circulation may also enter the fetal circulation [FDA Label].
+DB00153	The amount of circulating ergocalciferol is very limited as this compound is rapidly stored in fat tissue such as adipose tissue, liver and muscle. This is very obvious in reports that indicate that circulating ergocalciferol is significantly reduced in obese patients.[T577]
+DB00158	Tetrahydrofolic acid derivatives are distributed to all body tissues but are stored primarily in the liver.
+DB00163	0.41L/kg in premature neonates given a 20mg/kg intramuscular injection[A176113].
+DB00165	Pyridoxine main active metabolite, pyridoxal 5’-phosphate, is released into the circulation (accounting for at least 60% of circulating vitamin B6) and is highly protein bound, primarily to albumin.
+DB00169	Studies have determined that the mean central volume of distribution of administered cholecalciferol supplementation in a group of 49 kidney transplant patients was approximately 237 L [A176417].
+DB00175	The reported steady-state volume of distribution of pravastatin is reported to be of 0.5 L/kg.[A177913] This pharmacokinetic parameter in children was found to range from 31-37 ml/kg.[A177907]
+DB00176	25 L/kg [FDA Label].
+DB00177	The steady-state volume of distribution of valsartan after intravenous administration is small (17 L), indicating that valsartan does not distribute into tissues extensively.[L40064]
+DB00181	The volume of distribution of baclofen is 0.7 L/kg.[L40278] As baclofen is mainly water-soluble, it does not readily cross the blood-brain barrier.[A245333] Drug concentrations of baclofen in the cerebrospinal fluid are approximately 8.5 times lower than in the plasma.[L40278]
+DB00182	Amphetamine is reported to have a high volume of distribution of 4 L/kg.[A174292]
+DB00184	2 to 3 L/kg
+DB00186	The reported volume of distribution of lorazepam is 1.3 L/kg.[T388] It is important to mention that due to the lipophilicity of lorazepam, it does not redistribute as fast in the brain.[T391]
+DB00188	The mean distribution volume of bortezomib ranged from approximately 498 to 1884 L/m<sup>2</sup> in patients with multiple myeloma receiving a single- or repeat-dose of 1 mg/m<sup>2</sup> or 1.3 mg/m<sup>2</sup>.[L14177] Bortezomib distributes into nearly all tissues, except for the adipose and brain tissue.[A204083]
+DB00190	The volume of distribution reported for the combination therapy of carbidopa/[levodopa] is of 3.6 L/kg.[A173947] However, carbidopa is widely distributed in the tissues, except in the brain.[L5116] After one hour, carbidopa is found mainly in the kidney, lungs, small intestine and liver.[A274]
+DB00193	The volume of distribution of tramadol is reported to be in the range of 2.6-2.9 L/kg.[L9257,F4679] Tramadol has high tissue affinity; the total volume of distribution after oral administration was 306L and 203L after parenteral administration.[A182300] Tramadol crosses the blood-brain barrier with peak brain concentrations occurring 10 minutes following oral administration. It also crosses the placental barrier with umbilical concentrations being found to be ~80% of maternal concentrations.[A4269]
+DB00196	The apparent volume of distribution is said to be similar to the volume of distribution of total body water.[L11043] One clinical study of healthy volunteers administered 50 mg/kg of fluconazole was 39L, based on a body weight of 60kg.[A178792] Fluconazole shows substantial penetration in many body fluids, which is a property that renders it an ideal treatment for systemic fungal infections, especially when administered over a longer time.[A178792,L11043] Fluconazole is found in high concentrations in the stratum corneum and dermis-epidermis of skin, in addition to eccrine sweat. Fluconazole is found to accumulate especially well in the stratum corneum, which is beneficial in superficial fungal infections.[L11034] Saliva and sputum concentrations of fluconazole are found to be similar to the plasma concentrations.[L6505] In patients diagnosed with fungal meningitis, fluconazole CSF (cerebrospinal fluid) levels are measured to be about 80% of the corresponding plasma levels. Therefore, fluconazole crosses the blood-brain barrier.[L11034] The meninges are increasingly permeable to fluconazole in states of inflammation, facilitating treatment in meningitis.[A178801]
+DB00198	The mean volume of distribution at steady state of the oseltamivir carboxylate ranges approximately between 23 and 26 liters in humans, a volume that is roughly equivalent to extracellular body fluid. Since neuraminidase activity is extracellular, oseltamivir carboxylate distributes to all sites of influenza virus spread.[F3094, F3097, L5161, F3115]
+DB00199	Erythromycin is found in most body fluids and accumulates in leucocytes and inflammatory liquid.[L7261,A174448,A180607] Spinal fluid concentrations of erythromycin are low, however, the diffusion of erythromycin through the blood-brain barrier increases in meningitis, likely due to the presence of inflamed tissues which are easily penetrated.[L7270] Erythromycin crosses the placenta.[L7261]
+DB00201	Caffeine has the ability to rapidly cross the blood-brain barrier. It is water and fat soluble and distributes throughout the body.[T716,T722,L9851] Caffeine concentrations in the cerebrospinal fluid of preterm newborns are similar to the concentrations found in the plasma. The mean volume of distribution of caffeine in infants is 0.8-0.9 L/kg and 0.6 L/kg in the adult population.[L9851]
+DB00202	At intravenous doses of 1 mg/kg and 2 mg/kg in 14 patients, the mean apparent volumes of distribution were 16.4 ± 14.7 and 5.6 ± 6.8 mL/kg, respectively.[A233235]
+DB00203	The mean steady-state volume of distribution documented for sildenafil is approximately 105 L - a value which suggests the medication undergoes distribution into the tissues [F3850, F3853, F3856, F3859, F3883, F3886, L5611, L5614].
+DB00207	After oral administration, azithromycin is widely distributed in tissues with an apparent steady-state volume of distribution of 31.1 L/kg [FDA label]. Significantly greater azithromycin concentrations have been measured in the tissues rather than in plasma or serum [FDA label], [A174172]. The lung, tonsils and prostate are organs have shown a particularly high rate of azithromycin uptake [A174172]. This drug is concentrated within macrophages and polymorphonucleocytes, allowing for effective activity against Chlamydia trachomatis [A174175]. In addition, azithromycin is found to be concentrated in phagocytes and fibroblasts, shown by in vitro incubation techniques. In vivo studies demonstrate that concentration in phagocytes may contribute to azithromycin distribution to inflamed tissues [FDA label].
+DB00209	The volume of distribution of orally administered trospium is approximately 531 liters.[L51629]
+DB00213	The apparent volume of distribution of pantoprazole is approximately 11.0-23.6 L, distributing mainly in the extracellular fluid.[FDA label]
+DB00215	The volume of distribution of citalopram is about 12 L/kg.[L47941]
+DB00216	138 L
+DB00218	1.7 to 2.7 L/kg
+DB00220	The apparent volume of distribution following oral administration of nelfinavir was 2-7 L/kg.[L36485]
+DB00222	Following intravenous dosing in healthy subjects, the volume of distribution was 8.8 L (113 mL/kg).[L10319]
+DB00225	The volume of distribution of gadodiamide (200 ± 61 mL/kg) is equivalent to that of extracellular water. Following GBCA administration, gadolinium is present for months or years in the brain, bone, skin, and other organs.[L49881]
+DB00227	Lovastatin is able to cross the blood-brain barrier and placenta.[F4664]
+DB00230	After oral administration of pregabalin, the reported apparent volume of distribution is roughly 0.5 L/kg.[L7066] Although pregabalin is not very lipophilic, it is able to cross the blood brain barrier(BBB).[A175894] System L transporters facilitate the transport of large amino acids across the BBB and it has been confirmed that pregabalin is a substrate.[L7066,A175894] This information suggests that system L transporters are responsible for pregabalin uptake into the BBB.[A175894] In rat models, pregabalin has been shown to cross the placenta.[L7066]
+DB00231	The volume of distribution documented for temazepam is 1.3-1.5 L/kg body weight - and in particular, 43-68 L/kg for the unbound fraction [L5539].
+DB00235	Milrinone administered intravenously to congestive heart failure patients had a volume of distribution of 0.38 L/kg (injections between 12.5-125 μg/kg) and 0.45 L/kg (infusions between 0.2-0.7 μg/kg/min.[L31483]
+DB00242	In general, the apparent volume of distribution of cladribine is approximately 9 L/kg, indicating an extensive distribution in body tissues.[L50693] In patients with hematologic malignancies who received a two-hour infusion of cladribine injection at a dose of 0.12 mg/kg, the mean steady-state volume of distribution was 4.5 ± 2.8 L/kg.[L50693] Following oral administration, the mean apparent volume of distribution ranges from 480 to 490 L.[L50688] Cladribine penetrates into cerebrospinal fluid. One report indicates that concentrations are approximately 25% of those in plasma.[L50693] A cerebrospinal fluid:plasma concentration ratio of approximately 0.25 was observed in cancer patients.[L50688]
+DB00243	The mean apparent volume of distribution of ranolazine is reported to be 53.2 L[L5473] and the average steady-state volume of distribution is estimated to range from 85 to 180 L.[A38645]
+DB00244	For the extended-release formulation, mesalazine has a Vd of 18 L, confirming minimal extravascular penetration of systemically available drug.[L44201] For the delayed-release formulation, the apparent volume of distribution was estimated to be 4.8 L.[L44206]
+DB00245	Benztropine is expected to present a large volume of distribution between 12-30 L/kg.[A175126]
+DB00246	The mean apparent volume of distribution of Ziprasidone is 1.5 L/kg.[L7342]
+DB00252	The volume of distribution of phenytoin is reported to be approximately 0.75 L/kg.[A189282]
+DB00254	There is limited information available.
+DB00257	The topical form is minimally absorbed in the serum and tissues [F3088]. Clotrimazole is a lipophilic drug [A174118], and has been shown to be secreted in breastmilk in animal studies [F3088]. There are limited data available regarding the volume of distribution following oral troche administration.
+DB00264	The reported volume of distribution of metoprolol is 4.2 L/kg.[T274] Due to the characteristics of metoprolol, this molecule is able to cross the blood-brain barrier and even 78% of the administered drug can be found in cerebrospinal fluid.[L5536]
+DB00268	Ropinirole is found to be widely distributed throughout the body, with an apparent volume of distribution of
+DB00268	7.5 L/kg
+DB00268	[FDA label].
+DB00273	The mean apparent volume of distribution of topiramate ranges from 0.6-0.8 L/kg when doses of 100mg to 1200mg are given.[A175246] Topiramate readily crosses the blood-brain barrier.[A175249]
+DB00275	17 L[L5566]
+DB00277	0.3 to 0.7 L/kg
+DB00278	174 mL/kg
+DB00278	12.18 L [70-kg adult]
+DB00279	The reported volume of distribution of liothyronine is reported to be of 0.1-0.2 L/kg.[T122]
+DB00281	The volume of distribution determined for lidocaine is 0.7 to 1.5 L/kg [L5948]. In particular, lidocaine is distributed throughout the total body water [L5930]. Its rate of disappearance from the blood can be described by a two or possibly even three-compartment model [L5930]. There is a rapid disappearance (alpha phase) which is believed to be related to uptake by rapidly equilibrating tissues (tissues with high vascular perfusion, for example) [L5930]. The slower phase is related to distribution to slowly equilibrating tissues (beta phase) and to its metabolism and excretion (gamma phase) [L5930]. Lidocaine's distribution is ultimately throughout all body tissues [L5930]. In general, the more highly perfused organs will show higher concentrations of the agent [L5930]. The highest percentage of this drug will be found in skeletal muscle, mainly due to the mass of muscle rather than an affinity [L5930].
+DB00285	The apparent volume of distribution at steady-state is 7.5 ± 3.7 L/kg for venlafaxine and 5.7 ± 1.8 L/kg for ODV.[L43030]
+DB00286	The physiological distribution of estrogens in the body is very similar to what is seen in endogenous estrogens and hence, it is widely distributed.[A38238] The conjugated estrogens are mainly found in the sex hormone target organs.[L5632]
+DB00287	No information is available.
+DB00289	The reported volume of distribution of oral atomoxetine was 1.6-2.6 L/kg. The steady-state volume of distribution of intravenous atomoxetine was approximately 0.85 L/kg.[A175669]
+DB00294	The apparent volume of distribution of etonogestrel is of around 201 L.[A175993]
+DB00295	The volume of distribution of morphine is 5.31L/kg.[A176119] Morphine-6-glucuronide has a volume of distribution of 3.61L/kg.[A176119]
+DB00296	Following intravascular infusion, ropivacaine has a steady-state volume of distribution of 41 ± 7 liters.[L42140] Ropivacaine is able to readily cross the placenta.[L42140]
+DB00300	The volume of distribution at steady-state is 1.3 ± 0.6 L/kg and 1.2 ± 0.4 L/kg, following intravenous administration of tenofovir 1.0 mg/kg and 3.0 mg/kg [FDA label]. After oral administration of tenofovir disoproxil, tenofovir is distributed to the majority tissues with the highest concentrations measured in the kidney, liver and the intestinal contents (based on data from preclinical studies) [F3442].
+DB00302	The initial volume of distribution of tranexamic acid is 0.18 L/kg and its steady-state volume of distribution is 0.39 L/kg.[L31858] Tranexamic acid distributes into cerebrospinal fluid and the aqueous humor of the eye at concentrations approximately 1/10th of typical plasma concentrations. Tranexamic acid is also able to cross the placenta, found in cord blood at concentrations equivalent to maternal plasma concentrations.[L31858]
+DB00303	The apparent volume of distribution at steady state (V<sub>ss</sub>) of ertapenem is approximately 0.12 L/kg in adults, 0.2 L/kg in children three months to 12 years of age, and 0.16 L/kg in adolescents 13 to 17 years of age. Ertapenem does not accumulate.[L14339]
+DB00310	Chlorthalidone has been shown to rapidly concentrate within erythrocytes and subsequently equilibrate via a slow diffusion back into the serum compartment, resulting in a large volume of distribution.[A176327]
+DB00313	11 L/1.73m<sup>2</sup>.[label]
+DB00315	Zolmitriptan has a volume of distribution between 7 and 8.4 L/kg.[L12978]
+DB00316	Volume of distribution is about 0.9L/kg. 10 to 20% of the drug is bound to red blood cells.[A176357] Acetaminophen appears to be widely distributed throughout most body tissues except in fat.[L4396]
+DB00317	1400 L [IV administration]
+DB00318	Apparent volume of distribution: about 3-6 L/kg, showing an extensive distribution of the drug into tissues [FDA label].
+DB00319	101 mL/kg [intravenous administration of 50 mg/kg (5-minute infusion) in neonates]
+DB00320	DHE has a steady-state volume of distribution of 800 L.[L38469, L38459]
+DB00321	The apparent volume of distribution (Vd)β estimated after intravenous administration is 1221 L±280 L; range 769-1702 L (16±3 L/kg) [FDA Label]. It is found widely distributed throughout the body [A174661]. Amitriptyline and the main metabolite _nortriptyline_ pass across the placental barrier and small amounts are present in breast milk [FDA Label].
+DB00327	The volume of distribution of hydromorphone is reported to be of 4 L/kg.[A176468]
+DB00328	The volume of distribution ranged from 0.34 to 1.57 L/kg following oral, intravenous, or rectal administration of single and multiple doses of indometacin in healthy individuals.[A177964] Indometacin is distributed into the synovial fluid [A177874] and is extensively bound to tissues [A177949]. It has been detected in human breast milk [A177874] and placenta.[L6778] Although indometacin has been shown to cross the blood-brain barrier (BBB)[L6778], its extensive plasma protein binding allows only the small fraction of free or unbound indometacin to diffuse across the BBB.[A177949]
+DB00330	Patients coinfected with tuberculosis and HIV have an estimated ethambutol volume of distribution of 76.2 L.[A228953]
+DB00331	The apparent volume of distribution (V/F) of metformin after one oral dose of metformin 850 mg averaged at 654 ± 358 L.[L40243]
+DB00332	Ipratropium has a volume of distributions of 4.6 L/kg and hence, it is known to be highly distributed in the tissues.[L5909]
+DB00333	Due to interindividual differences in pharmacokinetics, estimates of methadone's volume of distribution have ranged from 189-470 L[A183995] with monographs listing it between 1.0-8.0L/kg.[F4685,F4688,F4691] As this is higher than physiological volumes of total body water, methadone is highly distributed in the body including brain, gut, kidney, liver, muscle, and lung. A population pharmacokinetic study found that subject gender and weight explained ~33% of the variance in the apparent volume of distribution of methadone.[A497,F4691] Methadone is found to be secreted in saliva, sweat, breast milk, amniotic fluid and umbilical cord plasma. The concentration in cord blood is about half the maternal levels.[F4691]
+DB00334	The volume of distribution of olanzapine is reported to be of 1000 liters which indicate a large distribution throughout the body.[A177014]
+DB00335	Total Vd of 63.8-112.5 L. Atenolol distributes into a central volume of 12.8-17.5 L along with two peripheral compartments with a combined volume of 51-95 L.[A178180] Distribution takes about 3 hrs for the central compartment, 4 hrs for the shallower peripheral compartment, and 5-6 hrs for the deeper peripheral compartment.
+DB00338	Approximately 0.3 L/kg, corresponding to the volume of extracellular water [A175156].
+DB00341	Apparent volume of distribution: 0.44 +/- 0.19 L/kg [A175063].
+DB00343	The apparent volume of distribution of diltiazem was approximately 305 L following a single intravenous injection in healthy male volunteers.[L6292]
+DB00346	The volume of distribution of alfuzosin after intravenous administration in healthy volunteers is about 3.2 L/kg.[L9251] Alfuzosin distributes heavily to the tissues of the prostate.[A228693]
+DB00348	The arithmetic mean (SD) apparent volume of distribution of nitisinone is 8.2 (1.6) L in healthy subjects. [L53258]
+DB00349	Clobazam is lipophilic and distributes rapidly throughout the body. The apparent volume of distribution at steady state was approximately 100 L.[L44888]
+DB00355	12.6 L
+DB00361	The volume of distribution is large, indicating extensive extravascular distribution [A32354]. The steady-state volume of distribution values range from 25.4 to 40.1 L/kg, according to one study [L2002]. Widely distributed, with highest amounts found in elimination organs such as liver and kidneys, minimal in heart and brain [L2002].
+DB00363	The median volume of distribution of clozapine was calculated to be 508 L (272–1290 L).[A256513,A256518,A256523,A256528,A39145]
+DB00364	This drug is absorbed in a very small quantity, and normally localizes to inflamed gastrointestinal lesions [FDA label].
+DB00367	One pharmacokinetic study determined a mean steady-state volume of distribution of 1.5 mg of levonorgestrel to be 162.2 L in those with normal BMI and in the range of 404.7 L to 466.4 L in obese patients with a body mass index of at least 30.[A181985] Mean volume of distribution in 16 patients receiving 0.75 mg of levonorgestrel in another pharmacokinetic study was 260 L.[A181979] The Plan B one-step FDA label reports an apparent volume of distribution of 1.8 L/kg.[L7760]
+DB00369	537 ± 126 mL/kg [VISTIDE ADMINISTERED WITHOUT PROBENECID]
+DB00369	410 ± 102 mL/kg [VISTIDE ADMINISTERED WITH PROBENECID]
+DB00370	The volume of distribution after an oral steady-state dose was measured to be 107 ± 42L in a pharmacokinetic study.[L6139]
+DB00373	1.3 - 1.7 L/kg [L6] Timolol is distributed to the following tissues: the conjunctiva, cornea, iris, sclera, aqueous humor, kidney, liver, and lung.[L6]
+DB00374	The volume of distribution of treprostinil is 14 L/70 kg.[L41855,L41860]
+DB00375	Colestipol is not absorbed into the systemic circulation [FDA Label, L6115, F4555, F4567].
+DB00381	21 L/kg [A175327], [A175336].
+DB00384	In a pharmacolinetic study involving healthy volunteers receiving triamterene intravenously, the volumes of distribution of the central compartment of triamterene and its hydroxylated ester metabolite were 1.49 L/kg and 0.11 L/kg, respectively.[A577] Triamterene was found to cross the placental barrier and appear in the cord blood of animals.[L6166]
+DB00388	The volume of distribution of phenylephrine is 340L.[L9416,L9410]
+DB00390	This drug is widely distributed in the body, and is known to cross the blood-brain barrier and the placenta.[L9143,A178228] The apparent volume of distribution of digoxin is 475-500 L.[L9143] A large portion of digoxin is distributed in the skeletal muscle followed by the heart and kidneys.[A178228] It is important to note that the elderly population, generally having a decreased muscle mass, may show a lower volume of digoxin distribution.[L9143]
+DB00394	Following intravenous administration, the steady-state volume of distribution was 20 L for beclomethasone dipropionate and 424 L for the active metabolite, beclomethasone-17-monopropionate.[A179839]
+DB00396	When administered vaginally, progesterone is well absorbed by uterine endometrial tissue, and a small percentage is distributed into the systemic circulation. The amount of progesterone in the systemic circulation appears to be of minimal importance, especially when implantation, pregnancy, and live birth outcomes appear similar for intramuscular and vaginal administration of progesterone [A175657].
+DB00398	Sorafenib is widely distributed to tissues, indicating that it is lipophilic.[A255852]
+DB00402	The volume of distribution of eszopiclone is estimated at 89.9L[L6802]
+DB00404	Alprazolam has a volume of distribution following oral administration of 0.8-1.3L/kg.[A177925] Alprazolam crosses the blood-brain barrier.[A18125]
+DB00410	No information available.
+DB00412	17.6 L [oral volume of distribution Vss/F]
+DB00412	13.5 L [population mean, pediatric patients]
+DB00413	This drug is extensively distributed in the body with a volume of distribution of approximately 500 L [FDA label].
+DB00417	Following intravenous administration, the volume of distribution at steady state was 35.4 L.[A178615] Small amounts of the drug can be found in various tissues, with the highest amount found in the kidneys, with lesser amounts in the liver, skin, and intes­ tines. Phenoxymethylpenicillin was found in the cerebrospinal fluid.[label] Phenoxymethylpenicillin was detectable in the placenta and human breast milk.[L6412]
+DB00422	Concerta: Plasma methylphenidate concentrations in adults decline bi-exponentially following oral administration.[F4474] Biphentin: The apparent distribution volume of methylphenidate in children is approximately 20 L/kg, with substantial variability (11 to 33 L/kg).[F4480] Methylphenidate (immediate release): The apparent distribution volume of methylphenidate in children was approximately 20 L/kg, with substantial variability (11-33 L/kg). The volume of distribution after an intravenous dose (Vss) is 2.23 L/kg for the racemate in healthy adult volunteers.[F4483]
+DB00425	0.54 to 0.68 L/kg (in humans) [A175429]. In patients with long term renal insufficiency who were not yet on hemodialysis, the volume of distribution was found to increase significantly, AUC increased by 60%, and half-life nearly doubled [A175429].
+DB00426	1.08±0.17 L/kg [healthy male subjects following a single intravenous dose of penciclovir at 400 mg administered as a 1-hour intravenous infusion]
+DB00432	Following a single dose of LONSURF (35 mg/m<sup>2</sup>) in patients with advanced solid tumours, the apparent volume of distribution (Vd/F) for trifluridine was 21 L.[L47681]
+DB00433	In a preliminary pharmacokinetic study involving healthy volunteers, the mean apparent volume of distribution following intravenous administration of 6.25 mg and 12.5 mg prochlorperazine were approximately 1401 L and 1548 L, respectively.[A179185] Prochlorperazine is reported to be distributed to most body tissues with high concentrations being distributed into liver and spleen.[L6646] There is evidence that phenothiazines are excreted in the breast milk of nursing mothers.[label]
+DB00437	Allopurinol and oxypurinol are both substrates for the enzyme xanthine oxidase, which is present in the cytoplasm of endothelial cells of capillaries, including sinusoids, with the highest activity demonstrated in the liver and intestinal lining. Tissue concentrations of allopurinol have not yet been reported in humans, however, it is probable that allopurinol and the metabolite oxypurinol would be measured in the highest concentrations in the abovementioned tissues. In animals, allopurinol concentrations are found to reach the highest levels in the blood, liver, intestine and heart, and lowest in the brain and lung tissues [A175948].
+DB00438	Ceftazidime has a volume of distribution of 15-20 L.[A232935]
+DB00440	Trimethoprim is extensively distributed into various tissues following oral administration. It distributes well into sputum, middle ear fluid, and bronchial secretions.[L11830] Trimethoprim distributes efficiently into vaginal fluids, with observed concentrations approximately 1.6-fold higher than those seen in the serum.[L11893] It may pass the placental barrier and into breast milk.[L11830] Trimethoprim is also sufficiently excreted in the feces to markedly reduce and/or eliminate trimethoprim-susceptible fecal flora.[L11893]
+DB00441	In patients with various solid tumours, the volume of distribution increased with infusion length. The volume of distribution of gemcitabine was 50 L/m<sup>2</sup> following infusions lasting less than 70 minutes. For long infusions, the volume of distribution rose to 370 L/m<sup>2</sup>.[L32950] Gemcitabine triphosphate, the active metabolite of gemcitabine, accumulates and retains in solid tumour cells _in vitro_ and _in vivo_. It is not extensively distributed to tissues after short infusions that last less than 70 minutes.[A233140] It is not known whether gemcitabine crosses the blood-brain barrier, but gemcitabine is widely distributed into tissues, including ascitic fluid.[L32960] In rats, placental and lacteal transfer occurred rapidly at five to 15 minutes following drug administration.[A233135]
+DB00443	In a study that included Indian women of reproductive age, the volume of distribution following a single intramuscular dose of betamethasone phosphate was 94,584±23,539 mL(s).[A192420]
+DB00445	21 ± 2 L/kg [60 mg/m2 Dose]
+DB00445	27 ± 11 L/kg [75 mg/m2 Dose]
+DB00445	23 ± 7 L/kg [120 mg/m2 Dose]
+DB00445	21 ± 7 L/kg [150 mg/m2 Dose]
+DB00448	The apparent volume of distribution of lansoprazole is 0.4 L/kg. [A174244]
+DB00454	Meperidine crosses the placenta and is distributed into breast milk.
+DB00455	The volume of distribution of loratadine is 120 L/Kg.[L8618]
+DB00457	About 0.6 L/kg [A176657].
+DB00458	Imipramine has a high apparent volume of distribution of 10-20 L/kg [A31907]. The drug is known to accumulate in the brain at concentrations 30-40 times that in systemic circulation.
+DB00461	The Vd of 6-MNA reported after administration of a single dose is 0.1-0.2 L/kg or approximately 5-10 L.[A178903] Vdss reported in official product labeling is approximately 53 L.[label,L6466]
+DB00465	The apparent volume of distribution of ketorolac in healthy human subjects is 0.25 L/kg or less.[A176143]
+DB00468	1.43 ± 0.18 L/kg [Healthy Pediatric Controls]
+DB00468	0.87 ± 0.12 L/kg [P. falciparum Malaria Pediatric Patients]
+DB00468	2.5 to 7.1 L/kg [healthy subjects who received a single oral 600 mg dose]
+DB00471	The steady-state volume of distribution recorded for montelukast is an average between 8 to 11 litres.[L6301,L6304,L6307,L6325,L6328,L6331]
+DB00472	The volume of distribution of fluoxetine and it's metabolite varies between 20 to 42 L/kg.[A182216]
+DB00476	Apparent Vd of 1620-1800 L.[label,A14807] Duloxetine crosses the blood-brain barrier and collects in the cerebral cortex at a higher concentration than the plasma.[A14807]
+DB00477	20 L/kg
+DB00479	24 L (28% of body weight healthy adult subjects).[F1954] Following administration of usual dosages of amikacin, amikacin has been found in bone, heart, gallbladder, and lung tissue. Amikacin is also distributed into bile, sputum, bronchial secretions, and interstitial, pleural, and synovial fluids.[F1949]
+DB00480	In healthy male subjects, the apparent volume of distribution was 75.8 ± 7.3 L.[A228628]
+DB00481	Following oral administration of single doses randing from 30 to 150 mg in postmenopausal women, the volume of distribution was about 2348 L/kg. Following oral administration of multiple doses, the value increased to 2853 L/kg. Raloxifene is widely distributed in the tissues. It is not known whether raloxifene is excreted in human milk.[label]
+DB00482	The apparent volume of distribution of celecoxib at steady state (Vss/F) is about 429 L[L3296], which suggests wide distribution into various tissues. Celecoxib is not preferentially bound to red blood cells.[L7646] Another resource reports a volume of distribution of 455 ± 166L.[A4983]
+DB00484	The volume of distribution of brimonidine has not been established. In animal studies, brimonidine was shown to cross the placenta and enter into the fetal circulation to a limited extent.[label] As its lipophilicity is relatively low, brimonidine is not reported to easily cross the blood-brain barrier.[A178951]
+DB00486	The apparent volume of distribution of nabilone is about 12.5 L/kg.
+DB00489	The apparent volume of distribution is 1.2-2.4L/kg.[Label,A178483]
+DB00490	In a pharmacokinetic study assessing buspirone over the dose range of 10 to 40 mg, the volume of distribution was 5.3 L/kg.[A181027]
+DB00494	20 L
+DB00495	Apparent volume of distribution, HIV-infected patients, IV administration = 1.6 ± 0.6 L/kg
+DB00497	2.6L/kg.[Label]
+DB00501	The volume of distribution of cimetidine is reported to be 1 L/kg.[A226958]
+DB00502	The apparent volume of distribution was found to range from 9.5-21.7 L/kg.[A32346] This high volume of distribution is in accordance with its lipophilicity, which also suggests free movement through various tissues including the blood-brain barrier.
+DB00512	The volume of distribution, as discussed in the literature, varies between 0.4-1 L/kg [A31720].
+DB00514	The volume of distribution of dextromethorphan is 5-6.7L/kg.[A215382]
+DB00515	Volume of distribution at steady state = 11-12 L/m^2
+DB00519	18 L
+DB00526	After a single 2-hour intravenous infusion of oxaliplatin at a dose of 85 mg/m<sup>2</sup>, the volume of distribution is 440 L.At the end of a 2-hour infusion, approximately 15% of the administered platinum is present in the systemic circulation. The remaining 85% is rapidly distributed into tissues or eliminated in the urine.[L47206]
+DB00530	Apparent volume of distribution = 232 L
+DB00531	30-50 L
+DB00537	Cirpofloxacin follws a 3 compartment distribution model with a central compartment volume of 0.161L/kg[A178858] and a total volume of distribution of 2.00-3.04L/kg.[A178876]
+DB00540	The apparent volume of distribution (Vd)β, estimated after intravenous administration is 1633 ± 268 L within the range of 1460 to 2030 (21 ± 4 L/kg).[L11911] Nortriptyline crosses the placenta and is found in the breast milk. It distributes to the heart, lungs, brain, and the liver.[L11899]
+DB00541	Within 15 to 30 minutes after injection, over 90% of the drug is distributed from the blood into tissue, where it remains tightly, but not irreversibly, bound.
+DB00545	Pyridostigmine administered intravenously in healthy, myasthenic, and surgical patients has a range of distribution volumes, between 0.53 and 1.76 L/kg.[A231019]
+DB00554	0.14 L/kg
+DB00555	The mean apparent volume of distribution (Vd/F) of lamotrigine following oral administration ranges from 0.9 to 1.3 L/kg and is independent of dose administered. Lamotrigine accumulated in the kidney of the male rat, and likely behaves in a similar fashion in humans. Lamotrigine also binds to tissues containing melanin, such as the eyes and pigmented skin.[L9404,L12183]
+DB00557	The mean volume of distribution is 16.0 ± 3.0 L/kg. Higher concentrations are found in the skin than in the plasma.[A1257]
+DB00559	18 L
+DB00563	The volume of distribution of methotrexate at steady state is approximately 1L/kg.[A180322]
+DB00564	The volume of distribution of carbamazepine was found to be 1.0 L/kg in one pharmacokinetic study.[A180304] Another study indicates that the volume of distribution of carbamazepine ranges between 0.7 to 1.4 L/kg.[A180424]. Carbamazepine crosses the placenta, and higher concentrations of this drug are found in the liver and kidney as opposed to lung and brain tissue.[L1335] Carbamazepine crosses variably through the blood-brain barrier.[A180436]
+DB00567	5.2-5.8L.[A179068]
+DB00569	7 - 11 L (healthy adults), distributed primarily in blood
+DB00571	The volume of distribution of propranolol is approximately 4L/kg[L6901,L6904] or 320L.[A180289]
+DB00572	Atropine is distributed throughout the body. Following intravenous administration, the total apparent volume of distribution of atropine ranged between 1.0 and 1.7 L/kg.[A251670]
+DB00575	The volume of distribution of clonidine has been reported as 1.7-2.5L/kg[A180559], 2.9L/kg[L7240], or 2.1±0.4L/kg[L7243] depending on the source.
+DB00577	Cerebrospinal fluid (CSF) penetration, determined by CSF/plasma AUC ratio, is approximately 25% for aciclovir and the metabolite _8-hydroxy-aciclovir_ (8-OH-ACV), and approximately 2.5% for the metabolite _9-(carboxymethoxy)methylguanine_ [F3949]. In a study of immunocompromised pediatric patients, the volume of distribution of a 15 ml/kg dose of valacyclovir was 1.34 ± 0.65 L/kg [A175927].
+DB00581	Negligible amounts of lactulose - metabolized or non-metabolized - are absorbed into the body.[FDA Label,L6199,L6202]. Most lactulose that is administered subsequently remains predominantly around the gastrointestinal tract area.
+DB00582	The estimated volume of distribution of voriconazole is 4.6 L/kg [L9821]. Population pharmacokinetic studies estimate the median volume of distribution to be 77.6 L with the central compartment estimated at 1.07 L/kg [A227613] Voriconazole is known to achieve therapeutic concentrations in many tissues including the brain, lungs, liver, spleen, kidneys, and heart.
+DB00584	The volume of distribution of enalapril has not been established. Enalaprilat is shown to penetrate into most tissuesm, in particular the kidneys and vascular tissuem, although penetration of the blood-brain barrier has not been demonstrated after administration at therapeutic doses.[A179140] In dog studies, enalapril and enalaprilat cross the blood-brain barrier poorly.[L6586] Minimal penetration occurs into breast milk but significant fetal transfer occurs.[A179140] The drug crosses the placental barrier in rats and hamsters.[L6586]
+DB00585	0.8 to 1.5 L/kg
+DB00586	Diclofenac has a total volume of distribution of 5-10 L or 0.1-0.2 L/kg.[A178633] The volume of the central compartment is 0.04 L/kg.[A180694] Diclofenac distributes to the synovial fluid reaching peak concentration 2-4h after administration.[A178633] There is limited crossing of the blood brain barrier and cerebrospinal fluid concentrations only reach 8.22% of plasma concentrations. Doses of 50 mg delivered via intramuscular injection produced no detectable diclofenac concentrations in breast milk, however metabolite concentrations were not investigated. Diclofenac has been shown to cross the placenta in mice and rats but human data is unavailable.[A180694]
+DB00588	The volume of distribution of intravenous fluticasone propionate is 4.2L/kg[F4358][FDA Label]. A study of 24 healthy Caucasian males showed a volume of distribution at steady state of 577L following intravenous administration[A7490].
+DB00590	The volume of distribution of doxazosin is 1.0-1.9 L/kg.[A180658,A180682] In a study of radiolabeled doxazosin administered to pregnant rats, doxazosin was found to cross the placenta.[L7282]
+DB00591	This pharmacokinetic parameter is not relevant as the systemic absorption of fluocinolone acetonide is very minimal.
+DB00597	The plasma distribution volume (mean ± SD) for the non-renally impaired adults was 0.205 ± 0.025 L/kg.Following GBCA administration, gadolinium is present for months or years in the brain, bone, skin, and other organs. [L49871]
+DB00598	In normotensive patients, the volume of distribution is 805L.[A181853] In hypertensive patients, the volume of distribution is between 188-747L with an average of 392L.[A181853]
+DB00601	At steady-state, the volume of distribution of linezolid in healthy adults is approximately 40-50 liters.[L32965]
+DB00602	The volume of distribution is 3 to 3.5 L/kg and it does not cross the blood-brain barrier.
+DB00603	The volume of distribution of medroxyprogesterone acetate is 20±3L.[L8696]
+DB00608	The volume of distribution of chloroquine is 200-800L/kg.[A191676]
+DB00611	305 to 901 L
+DB00612	The volume of distribution of bisoprolol is 3.5 L/kg.[L7222] The mean volume of distribution was found to be 230 L/kg in heart failure patients, which was similar to the volume of distribution in healthy patients.[A180532] Bisoprolol is known to cross the placenta.[T643]
+DB00619	Population pharmacokinetics in adult CML patients estimated the steady-state volume of distribution of imatinib to be 295.0 ± 62.5 L.[A34763]At a dose of 340 mg/m<sup>2</sup>, the volume of distribution of imatinib in pediatric patients was calculated to be 167 ± 84 L.[A34763]
+DB00620	The apparent volume of distribution of triamcinolone is 115.2±10L.[A184247] The mean apparent volume of distribution of triamcinolone acetonide is 1.96L/kg.[A184229] The apparent volume of distribution of triamcinolone diacetate is 119.7±33.14L.[A184247]
+DB00624	The volume of distribution of testosterone in elderly men is 80.36±24.51L.[A187033]
+DB00626	Data regarding the volume of distribution of bacitracin in humans is not readily available.[A181997]
+DB00627	Data regarding the volume of distribution of niacin is not readily available.
+DB00630	28L[FDA Label].
+DB00633	118 L
+DB00635	Data regarding the volume of distribution for prednisone is not readily available.[L10502] However, a 0.15mg/kg dose of prednisolone has a volume of distribution of 29.3L, while a 0.30mg/kg dose has a volume of distribution of 44.2L.[A187394]
+DB00641	Rat studies indicate that when radiolabeled simvastatin was administered, simvastatin-derived radioactivity crossed the blood-brain barrier.[F4655]
+DB00642	Pemetrexed has a steady-state volume of distribution of 16.1 liters.[L43807]
+DB00646	Nystatin is not absorbed into the systemic circulation[L10686] and thus does not undergo distribution.
+DB00648	Mitotane is extensively distributed and found in most tissues in the body.[L49570] Fat is the primary site of distribution.[L49570]
+DB00654	The volume of distribution of latanoprost is 0.16 ± 0.02 L/kg. The activated acid form of latanoprost can be measured in aqueous humor in the initial 4 hours post-administration, and it is measured in the plasma only for 1 hour following ophthalmic administration.[L8357] This drug is more lipophilic than its parent prostaglandin and easily penetrates the cornea.[A184490] It has been shown to cross the placenta in rats.[L8402]
+DB00656	A single-dose pharmacokinetic study of 8 volunteers taking trazodone determined a volume of distribution of 0.84 +/- 0.16 L/kg.[A181201] The FDA medical review of trazodone reports a volume of distribution of 0.47 to 0.84 L/kg.[L7547]
+DB00661	Verapamil has a steady-state volume of distribution of approximately 300L for its R-enantiomer and 500L for its S-enantiomer.[A13983]
+DB00669	Sumatriptan has a volume of distribution of 50±8L for a 6mg subcutaneous dose[L6799], or 2.7L/kg.[L6811]
+DB00671	Cefixime has a volume of distribution averaging 0.1 L/kg of body weight when administered orally.[A262939]
+DB00673	70 L
+DB00674	The mean volume of distribution is 175 L. About 52.7% of galantamine is distributed to blood cells, the blood to plasma concentration ratio of galantamine is 1.2.[L13571] Galantamine penetrates the blood–brain barrier.[A201968]
+DB00675	The volume of distribution of tamoxifen is approximately 50-60L/kg.[A182207]
+DB00678	The volume of distribution of losartan is 34.4±17.9L and 10.3±1.1L for the active metabolite (E-3174).[A1033]
+DB00682	Vd of 0.14 L/kg.[label,L6616,A2460] Warfarin has a distrubution phase lasting 6-12 hours.[L6616] It is known to cross the placenta and achieves fetal serum concentrations similar to maternal concentrations.
+DB00683	Female gender, old age, and obesity may increase the volume of distribution. Midazolam may also cross the placenta and has been detected in human milk and cerebrospinal fluid.[FDA label,F2434]
+DB00683	Intravenous administration
+DB00683	In pediatric patients (6 months to <16 years) receiving 0.15 mg/kg IV midazolam, the mean steady-state volume of distribution ranged from 1.24 to 2.02 L/kg.[L5092] For healthy adult patients, the volume of distribution determined from six single-dose pharmacokinetic studies ranged from 1.0 to 3.1 L/kg.[L12981]
+DB00683	Intramuscular administration
+DB00683	The mean (±SD) apparent volume of distribution (Vz/F) of midazolam following a single IM dose of 10 mg midazolam was 2117 (±845.1) mL/kg in healthy subjects.[L45048]
+DB00683	Intranasal
+DB00683	The estimated total volume of distribution of midazolam is 226.5 L.[L44773]
+DB00683	Buccal
+DB00683	The steady-state volume of distribution following oromucosal administration is estimated to be 5.3 l/kg.[L45053]
+DB00684	Inhalation tobramycin had an apparent volume of distribution in the central compartment of 85.1 L for a typical cystic fibrosis patient.[L32739]
+DB00687	The apparent volume of distribution of fludrocortisone is 80-85 L.[A187169,A187159] Distribution into CSF appears minimal - the observed ratio of CSF drug concentration versus plasma drug concentration is 1:6.[L8977]
+DB00688	The volume of distribution of mycophenolate mofetil is 3.6 (±1.5) to 4.0 (±1.2) L/kg.[L7363]
+DB00692	While there is limited information on phentolamine distribution, the drug is reported to cross the blood-brain barrier.[A261766]
+DB00694	Daunorubicin has a steady-state volume of distribution of 1.91 L/m<sup>2</sup> reported with the liposomal formulation.[A237395] The average volume of distribution reported for the liposomal formulation is 6.6 L. [L32843]
+DB00695	The volume of distribution following intravenous administration of 40 mg furosemide were 0.181 L/kg in healthy subjects and 0.140 L/kg in patients with heart failure.[A188838]
+DB00697	Extensively distributed throughout the body. The average steady-state volume of distribution is 2.4 L/kg [FDA label].
+DB00698	Data regarding the volume of distribution in humans is scarce but it has been reported as 0.46L/kg in dogs.[A179857]
+DB00700	43 to 90 L
+DB00703	17 to 23 L
+DB00704	1350 L [intravenous administration]
+DB00706	16L after intravenous administration.[Label]
+DB00709	Apparent volume of distribution, IV administration = 1.3 ± 0.4 L/kg. Volume of distribution was independent of dose and did not correlate with body weight.
+DB00712	14 L [Normal Healthy Adults]
+DB00712	12 L [Geriatric Arthritis Patients]
+DB00712	10 L [End Stage Renal Disease Patients]
+DB00712	14 L [Alcoholic Cirrhosis Patients]
+DB00712	0.12 L/kg
+DB00714	The apparent volume of distribution of subcutaneous apomorphine is 123-404L with an average of 218L.[L13919] The apparent volume of distribution of sublingual apomorphine is 3630L.[L13922]
+DB00715	Paroxetine has a large volume of distribution and is found throughout the body, including in the central nervous system. Only 1% of the drug is found in the plasma.[L3358] Paroxetine is found in the breast milk at concentrations similar to the concentrations found in plasma.[A31914]
+DB00717	The volume of distribution of norethisterone is approximately 4 L/kg.[A188072,L10307] Sulfated metabolites of norethisterone, as well as small quantities of parent drug, have been shown to distribute into breast milk.[A188153]
+DB00722	The apparent volume of distribution of lisinopril is 124L.[A184781]
+DB00727	The volume of distribution of nitroglycerin is 3 L/kg.[L7099]
+DB00728	0.3 L/kg [3 to <12 mos]
+DB00728	0.26 L/kg [1 to <3 yrs]
+DB00728	0.21 L/kg [3 to <8 yrs]
+DB00734	The volume of distribution of risperidone is approximately 1 to 2 L/kg.[L12885]
+DB00736	The apparent volume of distribution at steady state in healthy volunteers is approximately 16 L.[FDA Label]
+DB00741	Total hydrocortisone has a volume of distribution of 39.82L, while the free fraction has a volume of distribution of 474.38L.[A188354]
+DB00742	Mannitol administered intravenously has a volume of distribution of 34.3 L.[L20024]
+DB00743	The volume of distribution of the central compartment ranged from 0.074 ± 0.017 to 0.158 ± 0.038 L/kg, and estimates of volume of distribution by area ranged from 0.170 ± 0.016 to 0.282 ± 0.079 L/kg.[L49936]
+DB00745	0.9 L/kg
+DB00747	The volume of distribution of scopolamine is not well characterized.[L31578] IV infusion of 0.5 mg scopolamine over 15 minutes resulted in a volume of distribution of 141.3 ± 1.6 L.[A228758]
+DB00752	1.1-5.7 L/kg
+DB00755	Tretinoin is rapidly and extensively distributed to tissues following oral administration but does not cross the blood-brain barrier. The apparent volume of distribution (V<sub>d</sub>) of intravenous tretinoin is dose-dependent and significantly greater at low doses. The V<sub>d</sub> was 0.52 ± 0.12 L/kg after 0.0125 mg/kg and 0.21 ± 0.05 L/kg after 0.25 mg/kg.[A257689]
+DB00758	The apparent volume of distribution of clopidogrel is 39,240±33,520L.[A180538]
+DB00762	Following intravenous infusion in patients with solid tumours, the mean (± standard deviation) volume of distribution of terminal elimination phase was 110 ± 48.5 L/m<sup>2</sup> at a dose of 125 mg/m<sup>2</sup> and 234 ± 69.6 L/m<sup>2</sup> at a dose of 340 mg/m<sup>2</sup>.[L50181]
+DB00763	The apparent volume of distribution of methimazole has been reported as roughly 20 L.[A184541] Following oral administration, methimazole is highly concentrated in the thyroid gland - intrathyroidal methimazole levels are approximately 2 to 5 times higher than peak plasma levels, and remain high for 20 hours after ingestion.[A184559]
+DB00766	A study in 4 healthy volunteers administered a radiolabeled dose of clavulanic acid determined a volume of distribution of 12L.[A182267]Clavulanic acid is distributed to various tissues and interstitial fluid. Clinically significant concentrations have been measured in the gallbladder, abdomen, skin, fat, and muscle tissues. Bile, pus, synovial and peritoneal fluids are also found to have therapeutic concentrations of clavulanic acid.[L7886] Studies of animals have demonstrated that clavulanic crosses the placenta.[L7886]
+DB00768	In an open-label study consisting of healthy Chinese subjects receiving oral administration of olopatadine, the mean apparent volume of distribution was 133.83 L.[A179740]
+DB00773	The disposition of etoposide is a biphasic process with a distribution half-life of 1.5 hours. It does not cross into cerebrospinal fluid well. Volume of distribution, steady state = 18 - 29 L.
+DB00776	The apparent volume of distribution of oxcarbazepine is 49 L.[L8627,L8630,L8633] The apparent volumes of distribution of (S)- and (R)-MHD were found to be 23.6 L and 31.7 L, respectively.[A186026]
+DB00780	The volume of distribution of phenelzine is hard to determine as drugs from this kind penetrate the CNS very well into the tissue where their activity is desired.[T113]
+DB00783	Estrogens administered exogenously distribute in a similar fashion to endogenous estrogens. They can be found throughout the body, especially in the sex hormone target organs, such as the breast, ovaries and uterus.[A12102,A190645,L11485]
+DB00784	1.06 L/kg [Normal Healthy Adults (18-45 yr)]
+DB00787	The volume of distribution of acyclovir is 0.6L/kg.[A180775]
+DB00788	Naproxen has a volume of distribution of 0.16 L/kg.[L6582][L6583]
+DB00789	266 ± 43 mL/kg
+DB00794	The volume of distribution of primidone is 0.5-0.8L/kg.[A189477,A189486]
+DB00795	Following intravenous injection, the calculated volume of distribution for sulfasalazine was 7.5 ± 1.6 L.[L39065]
+DB00796	0.13 L/kg
+DB00804	The volume of distribution for a 20mg oral dose is 3.65L/kg.[L7967]
+DB00806	Pentoxifylline has a volume of distribution of 4.15 ± 0.85 following a single intravenous 100 mg dose in healthy subjects.[A226550]
+DB00808	Some sources report an apparent volume of distribution of 25 L for indapamide, while others report a value of approximately 60 L.[A203663,A203519,A204113]
+DB00811	Ribavirin displays a large volume of distribution [FDA Label].
+DB00813	The intravenous volume of distribution is 4L/kg (3-8L/kg)[Label,L922]. The oral volume of distribution is 25.4L/kg.[L6604] In hepatically impaired patients, the intravenous volume of distribution ranges from 0.8-8L/kg.[L922] Fentanyl crosses the blood brain barrier[A179632] and the placenta.[A179635]
+DB00814	The volume of distribution of meloxicam is 10-15L. Because of its high binding to albumin, it is likely to be distributed in highly perfused tissues, such as the liver and kidney.[A190189] Meloxicam concentrations in synovial fluid, measured after an oral dose, is estimated at 40% to 50% of the concentrations measured in the plasma.[L11398] This drug is known to cross the placenta in humans.[T757]
+DB00818	60 L/kg [healthy adults]
+DB00820	Tadalafil has a mean apparent volume of distribution of 63L in healthy adults.[A242270, L39095] The mean apparent volume of distribution is reported as 77L in adults with PAH.[L39100]
+DB00828	In healthy subjects, the volume of distribution (Vd) of fosfomycin is approximately 0.3 L/Kg.[A229343] Due to changes in the vascular endothelium, the Vd can be up to 50% higher in critically ill patients.[A229343]
+DB00829	In young healthy males, the volume of distribution at steady-state is 0.8 to 1.0 L/kg [F3157].
+DB00836	Loperamide has a large volume of distribution.[A251610] Although highly lipophilic, loperamide does not cross the blood-brain barrier [A6249] and generally acts peripherally.[A251615]
+DB00843	The volume of distribution of donepezil is 11.8 ± 1.7 L/kg for a 5-mg dose and 11.6 ± 1.91 L/kg for a 10-mg dose. It is largely distributed in the extravascular compartments. Donepezil crosses the blood-brain barrier and cerebrospinal fluid concentrations at the above doses have been measured at 15.7%.[A182333] The volume of distribution at steady-state according to the FDA label for donepezil ranges from 12 - 16 L/kg.[L7916]
+DB00845	Clofazimine is highly lipophilic and therefore deposits primarily in fatty tissues and cells of the reticuloendothelial system, where it is taken up by macrophages and further distributed throughout the body. Crystalized deposits have been found in the mesenteric lymph nodes, adrenals, subcutaneous fat, liver, bile, gall bladder, spleen, small intestine, muscles, bones, and skin.[L13802]
+DB00847	Cysteamine has a volume of distribution of about 129 L, according to one pharmacokinetic study.[A218941] Prescribing information indicates a volume of distribution of 382 L for the delayed-release formulation and 198 L for the immediate-release preparation.[L15616] It is known to cross the blood-brain barrier.[A218946]
+DB00852	The apparent volume of distribution of pseudoephedrin is 2.6-3.3L/kg.[L11031]
+DB00853	Temozolomide has a mean apparent volume of distribution (%CV) of 0.4 (13%) L/kg.[L32033]
+DB00857	A single 250mg oral dose of terbinafine has a volume of distribution at steady state of 947.5L or 16.6L/kg.[A1279]
+DB00860	A 0.15mg/kg dose of prednisolone has a volume of distribution of 29.3L, while a 0.30mg/kg dose has a volume of distribution of 44.2L.[A187394]
+DB00863	The volume of distribution is higher than body volume, and measures at approximately 1.4 L/kg.[A188817,L10818] It concentrates in breast milk, but does not readily distribute into the cerebrospinal fluid.[A188817]
+DB00864	2.6 ± 2.1 L/kg [pediatric liver transplant patients]
+DB00864	1.07 ± 0.20 L/kg [patients with renal impairment, 0.02 mg/kg/4 hr dose, IV]
+DB00864	3.1 ± 1.6 L/kg [Mild Hepatic Impairment, 0.02 mg/kg/4 hr dose, IV]
+DB00864	3.7 ± 4.7 L/kg [Mild Hepatic Impairment, 7.7 mg dose, PO]
+DB00864	3.9 ± 1.0 L/kg [Severe hepatic impairment, 0.02 mg/kg/4 hr dose, IV]
+DB00864	3.1 ± 3.4 L/kg [Severe hepatic impairment, 8 mg dose, PO]
+DB00868	There is limited information on the volume of distribution of benzonatate.
+DB00871	Terbutaline has a mean volume of distribution of 1.6 L/kg.[A229983]
+DB14596	The only data available regarding the volume of distribution of loteprednol etabonate (LE) is the volume of distribution the agent demonstrated when administered to dogs - a value of 3.7 L/kg [A38682]. It has been shown, however, that the topical ocular administration of LE distributes preferentially into the cellular components of blood [F1467].
+DB00874	The geometric mean apparent volume of distribution of guaifenesin determined in healthy adult subjects is 116L (CV=45.7%) [F4525].
+DB00875	The apparent volume of distribution is about 14.1 L/kg. Following administration, the highest levels of flupentixol are found in the lungs, liver, and spleen. Lower concentrations of the drug are found in the blood and brain.[L31808]
+DB00877	The mean (± SD) blood-to-plasma ratio of sirolimus was 36 ± 18 L in stable renal allograft patients, indicating that sirolimus is extensively partitioned into formed blood elements. The mean volume of distribution (V<sub>ss/F</sub>) of sirolimus is 12 ± 8 L/kg.[L19809]
+DB00879	The apparent central volume of distribution is 42.3L and the peripheral volume of distribution is 55.4L.[A187673]
+DB00881	The mean volume of distribution of quinaprilat is 13.9L.[A1329]
+DB00883	2 to 4 L/kg
+DB00884	13.8 L/kg[FDA Label].
+DB00899	350 mL/kg
+DB00899	452 ± 144 mL/kg [neonates]
+DB00899	223 ± 30.6 mL/kg [adolescents]
+DB00904	The volume of distribution of ondansetron has been recorded as being approximately 160L [A174250].
+DB00905	The volume of distribution at steady state is 0.67 L/kg.[L6877,L6898]. It penetrates the human cornea and sclera.[L6898]
+DB00911	50 L
+DB00912	31 L following IV administration in healthy individuals
+DB00915	3 to 8 L/kg [healthy subjects]
+DB00916	Metronidazole is widely distributed throughout the body[A181039] and various body fluids. They include the bile, saliva, breastmilk, cerebrospinal fluid, and the placenta.[L7432] Steady-state volume distribution of metronidazole in adults ranges from 0.51 to 1.1 L/kg. It attains 60 to 100% of plasma concentrations in various tissues, such as the central nervous system, however, is not measured in high concentrations in the placental tissue.[A181045]
+DB00918	180 to 200 L
+DB00921	Buprenorphine is highly lipophilic, and therefore extensively distributed, with rapid penetration through the blood-brain barrier. The estimated volume of distribution is 188 - 335 L when given intravenously. It is able to cross into the placenta and breast milk.
+DB00924	The volume of distribution of cyclobenzaprine is approximately 146 L.[A185039] The combination of high plasma clearance despite a relatively long half-life observed with cyclobenzaprine is suggestive of extensive tissue distribution.[A185054,A184940]
+DB00927	The steady-state volume of distribution ranges from 1.0 to 1.3 L/kg.[A189474] Famotidine is found in breast milk; however, it is found in breast milk at the lowest concentrations compared to other H<sub>2</sub> receptor antagonists.[L11166]
+DB00928	In patients given an intravenous dose of azacitidine, the volume of distribution is 76 L.[L46861]
+DB00929	Data regarding the volume of distribution of misoprostol is scarce. The apparent volume of distribution of the active metabolite of misoprostol was in subjects with normal renal function was 13.6±8.0L/kg, with mild renal impairment was 17.3±23.0L/kg, with moderate renal impairment was 14.3±6.8L/kg, and with end stage renal disease was 11.0±9.6L/kg.[A181610]
+DB00935	There is limited information on the volume of distribution of oxymetazoline.
+DB00936	The volume of distribution is about 170 mL/kg of body weight.[L32363]
+DB00938	In asthmatic patients, the volume of distribution of the central compartment is 177L and the volume of distribution of the peripheral compartment is 3160L.[A190459]
+DB00945	This drug is distributed to body tissues shortly after administration. It is known to cross the placenta. The plasma contains high levels of salicylate, as well as tissues such as spinal, peritoneal and synovial fluids, saliva and milk. The kidney, liver, heart, and lungs are also found to be rich in salicylate concentration after dosing. Low concentrations of salicylate are usually low, and minimal concentrations are found in feces, bile, and sweat [FDA label].
+DB00947	3 to 5 L/kg
+DB00950	The volume of distribution is approximately 5.4-5.8 L/kg.[A1495]
+DB00952	170 L
+DB00953	The mean volume of distribution is approximately 140 L in male subjects and 110 L in female subjects.[L46018]
+DB00956	The apparent volume of distribution ranges widely in published literature. The official FDA labeling reports a value of 402 L.[label] Pharmacokinetic studies report values from 210-714 L with higher values associated with higher doses or single dose studies and lower values associated with lower doses and multiple dose studies.[A182498,A182504,A182507,A182510] Hydrocodone has been observed in human breast milk at levels equivalent to 1.6% of the maternal dosage.[A182612] Only 12 of the 30 women studied had detectable concentrations of hydromorphone at mean levels of 0.3 mcg/kg/day.
+DB00957	Data regarding the volume of distribution of norgestimate are not readily available.[L11845,L11848]
+DB00958	The apparent volume of distribution after a 30 minute intravenous infusion of 300-500 mg/m<sup>2</sup> was 16 L.[L32253]
+DB00959	The average volume of distribution of methylprednisolone is 1.38L/kg.[A188757]
+DB00960	The volume of distribution of pindolol is approximately 2-3 L/kg.[L32353,L32388]
+DB00966	Telmisartan has a volume of distribution of approximately 500 liters.[L44652]
+DB00972	After intravenous and oral administration, the steady-state volume of distribution is 14.5 L/kg.[A1518,L8240,L8270]
+DB00973	The relative volume of distribution of ezetimibe is 107.5L.[F133]
+DB00975	1 to 2.5 L/kg
+DB00977	A 30µg oral dose has an apparent volume of distribution of 625.3±228.7L and a 1.2mg topical dose has an apparent volume of distribution of 11745.3±15934.8L.[A191185]
+DB00982	The volume of distribution in humans is unknown because there is no intravenous preparation.[L6589] In a study of pediatric patients with neuroblastoma the volume of distribution was found to be 85L.[A179107] The volume of distribution was also found to be 2432mL/kg in guinea pigs and 1716mL/kg in obese rats.[A179104]
+DB00985	The volume of distribution of dimenhydrinate is 3-4 L/kg.[L33000]
+DB00986	The mean volume of distribution in patients aged 1-14 years old is 1.3-1.8 L/kg, with a range of 0.7-3.9 L/kg.[L4755] The volume of distribution in adults aged 60-75 years is 0.42 ± 0.22 L/kg.[L4755]
+DB00989	1.8 to 2.7 L/kg
+DB00993	Data regarding the volume of distribution of azathioprine is not readily available.[A189657,A189663]
+DB00996	The apparent volume of distribution of gabapentin after IV administration is 58±6 L.[L8717,L8720] The drug is found in the CSF in concentrations approximately 9-20% of the corresponding plasma concentrations and is secreted into breast milk in concentrations similar to that seen in plasma.[L8717,L8720,A186143]
+DB00997	The steady-state distribution volume of doxorubicin ranges from 809 L/m<sup>2</sup> to 1214 L/m<sup>2</sup>.[L45231]
+DB00998	4.2 L/kg [males]
+DB00998	3 L/kg [females]
+DB00999	The volume of distribution varies widely from one study to another with values of 0.83-4.19L/kg.[A185213]
+DB01001	The volume of distribution recorded for intravenously administered salbutamol has been recorded as 156 +/- 38 L.[A174379]
+DB01004	0.74 ± 0.15 L/kg
+DB01005	Hydroxyurea distributes rapidly throughout the human body, enters the cerebrospinal fluid, appears in peritoneal fluid and ascites, and concentrates in leukocytes and erythrocytes. The estimated volume of distribution of hydroxycarbamide approximates total body water. The volume of distribution following oral dosing of hydroxycarbamide is approximately equal to total body water: adult values of 0.48 – 0.90 L/kg have been reported, whilst in children a population estimate of 0.7 L/kg has been reported.[L47137]
+DB01006	The volume of distribution of letrozole is 1.87L/kg.[A190546]
+DB01012	1000 L
+DB01013	Data regarding the volume of distribution of clobetasole propionate are not readily available.[L11815,L11818,L11821,L11824,L11827,L11833]
+DB01015	The volume of distribution sulfamethoxazole following a single oral dose was found to be 13 L.[A179830] Sulfamethoxazole distributes into sputum, vaginal fluid, middle ear fluid, breast milk, and the placenta.[L11830]
+DB01016	Elderly patients have a volume of distribution of 19.3-52.6L, while younger patients have a volume of distribution of 21.5-49.3L.[A183554]
+DB01017	The volume of distribution of minocycline has been reported as 67.5-115L.[A190708]
+DB01018	Guanfacine has a volume of distribution of 6.3L/kg.[A189796]
+DB01022	The steady state volume of distribution of phylloquinone is 20 ± 6 L in subjects who are also taking phenprocoumon therapy.[A234374]
+DB01024	At steady state, the volume of distribution of mycophenolic acid is 54 L. At the elimination phase, the volume of distribution of mycophenolic acid is 112 L.[L42165]
+DB01026	Ketoconazole has an estimated volume of distribution of 25.41 L or 0.36 L/kg.[A181802] It distributes widely among the tissues, reaching effective concentrations in the skin, tendons, tears, and saliva.[A181805] Distribution to vaginal tissue produces concentrations 2.4 times lower than plasma. Penetration into the CNS, bone, and seminal fluid are minimal. Ketoconazole has been found to enter the breast milk and cross the placenta in animal studies.[A181802]
+DB01029	The volume of distribution of irbesartan is 53-93L.[L7456,L7459]
+DB01033	The volume of distribution exceeded that of the total body water.
+DB01035	2 L/kg
+DB01036	113 ± 26.7 L
+DB01039	The volume of distribution of fenofibrate is 0.89L/kg,[A185954] and can be as high as 60L.[A36366]
+DB01041	The volume of distribution of thalidomide is difficult to determine due to spontaneous hydrolysis and chiral inversion, but it is estimated to be 70-120 L. [A246135,A246140]
+DB01042	The volume of distribution of melphalan ranges from approximately 35.5 to 185.7 L/m<sup>2</sup>.[L47890] Penetration into cerebrospinal fluid is low.[L40928]
+DB01043	The mean volume of distribution of memantine is 9-11 L/kg [FDA label].
+DB01045	Following intravenous administration of a 300 mg and 600 mg dose of rifampin infused over 30 minutes to healthy male volunteers, the volume of distribution at steady state was 0.66 ± 0.14 and 0.64 ± 0.11 L/kg, respectively.[L50718] Rifampin is widely distributed throughout the body. It is present in effective concentrations in many organs and body fluids, including cerebrospinal fluid.[L50718]
+DB01048	0.86 ± 0.15 L/kg [IV administration]
+DB01050	The apparent volume of distribution of ibuprofen is of 0.1 L/kg.[A39195]
+DB01053	0.53–0.67 L/kg in adults with normal renal function
+DB01058	Following a single oral dose of 40 mg/kg of praziquantel in healthy volunteers, the volume of distribution was estimated to be 7695 ± 2716 L.[A263181]
+DB01060	The central volume of distribution of amoxicillin is 27.7L.[A190630]
+DB01062	Oxybutynin has a wide volume of distribution of 193 L.[L8648] In rats, oxybutynin penetrates the central nervous system.[A186050]
+DB01068	Clonazepam distributes very rapidly to various organs and body tissues with preferential uptake by brain structures [F3763, F3796]. The apparent volume of distribution has been documented as approximately 3 L/kg [F3763, F3796].
+DB01069	The volume of distribution of promethazine is approximately 970L or 30L/kg.[A189925]
+DB01072	In patients with HIV infection, the volume of distribution of atazanavir was estimated to be 88.3 L.[A261971]
+DB01075	Diphenhydramine is widely distributed throughout the body, including the CNS [F3394]. Following a 50 mg oral dose of diphenhydramine, the volume of distribution is in the range of 3.3 - 6.8 l/kg [F3394].
+DB01076	The reported volume of distribution of atorvastatin is of 380 L.[F4670,F4673]
+DB01080	Vigabatrin is widely distributed throughout the body with a mean steady-state volume of distribution of 1.1 L/kg.[L13616]
+DB01083	Volume of distribution cannot be obtained because the absorption of orlistat is minimal. Orlistat is minimally distributed to erythrocytes and is primarily bound to proteins.[L11130]
+DB01085	There is no information available.
+DB01095	0.35 L/kg
+DB01097	0.13 L/kg
+DB01098	Rosuvastatin undergoes first-pass extraction in the liver, which is the primary site of cholesterol synthesis and LDL-C clearance. The mean volume of distribution at steady-state of rosuvastatin is approximately 134 litres.[F4649, F4652]
+DB01101	In colorectal cancer patients with a mean age of 58 ± 9.5 years and ECOG Performance Status of 0–1, the volume of distribution is calculated to be 186 ± 28 L.[A255957]
+DB01104	Sertraline is widely distributed, and its volume of distribution is estimated to be more than 20L/kg.[A1846] Post-mortem studies in humans have measured liver tissue concentrations of 3.9–20 mg/kg for sertraline and between 1.4 to 11 mg/kg for its active metabolite, N-desmethyl-sertraline (DMS).[A187066] Studies have also determined sertraline distributes into the brain, plasma, and serum.[A187066]
+DB01109	The volume of distribution is 0.07 L/kg.[L47396] Although heparin does not distribute into adipose tissues, clinicians should use actual body weight in obese patients to account for extra vasculature.[A1874]
+DB01110	A 1200 mg miconazole vaginal suppository resulted in a calculated apparent volume of distribution of 95 546 L while a 100 mg vaginal cream yielded an apparent volume of distribution of 10 911L.[A203657]
+DB01115	The steady state volume of distribution of nifedipine is 0.62-0.77L/kg and the volume of distribution of the central compartment is 0.25-0.29L/kg.[A190210]
+DB01117	0.60 ± 0.17 L/kg
+DB01118	In a pharmacokinetic study of 3 healthy individuals and 3 patients diagnosed with supraventricular tachycardia (SVT), the volume of distribution was found to be 9.26-17.17 L/kg in healthy volunteers and 6.88-21.05 L/kg in the SVT patients.[A183140] Prescribing information mentions that the volume of distribution of amiodarone varies greatly, with a mean distribution of approximately 60 L/kg. It accumulates throughout the body, especially in adipose tissue[A36817] and highly vascular organs including the lung, liver, and spleen. One major metabolite of amiodarone, desethylamiodarone (DEA), is found in even higher proportions in the same tissues as amiodarone.[L3561]
+DB01119	The apparent volume of distribution of diazoxide in adults with normal renal function is 13 L (21% of body weight), while in children with normal renal function, it is 2 L (33% of body weight).[A255627] Other sources show that the volume of distribution of diazoxide is 0.21 L/kg.[A4660]
+DB01126	Dutasteride displays a large volume of distribution ranging from 300 to 500 L. Following daily oral administration of 0.5 mg dutasteride healthy subjects for 12 months, the semen dutasteride concentrations averaged 3.4 ng/mL (range: 0.4 to 14 ng/mL) with 11.5% of serum dutasteride concentrations being partitioned into semen.[L10568]
+DB01136	Carvedilol has a volume of distribution of 1.5-2L/kg[A182306] or 115L.[L7892]
+DB01137	Levofloxacin is widely distributed in the body, with an average volume of distribution following oral administration between 1.09-1.26 L/kg (~89-112 L).[A190663,L11638] Concentrations in many tissues and fluids may exceed those observed in plasma.[A190663] Levofloxacin is known to penetrate well into skin tissue, fluids (e.g. blisters), lung tissue, and prostatic tissue, amongst others.[A190663]
+DB01142	The mean apparent volume of distribution of doxepin is reported to be of 20 L/kg.[T388]
+DB01150	0.23 L/kg
+DB01162	25L to 30L[A176831].
+DB01167	The volume of distribution is more than 700 L in adults.[A263232, L50051] Itraconazole is lipophilic and extensively distributed into tissues. Concentrations in the lung, kidney, liver, bone, stomach, spleen and muscle were found to be two to three times higher than corresponding concentrations in plasma, and the uptake into keratinous tissues, skin in particular, up to four times higher. Concentrations in the cerebrospinal fluid are much lower than in plasma.[L50051]
+DB01171	1-1.5 L/Kg [L1350]
+DB01175	Escitalopram appears to distribute extensively into tissues, with an apparent volume of distribution of approximately 12-26 L/kg.[L8513,L8516,L8522]
+DB01181	Ifosfamide volume of distribution (Vd) approximates the total body water volume, suggesting that distribution takes place with minimal tissue binding. Following intravenous administration of 1.5 g/m2 over 0.5 hour once daily for 5 days to 15 patients with neoplastic disease, the median Vd of ifosfamide was 0.64 L/kg on Day 1 and 0.72 L/kg on Day 5. When given to pediatric patients, the volume of distribution was 21±1.6 L/m^2.
+DB01182	252 L
+DB01183	The volume of distribution of naloxone is 200 L.[A234594] Naloxone distributes into tissues rapidly.[L33694] It can also cross the placenta and blood-brain barrier.[L33694]
+DB01190	Clindamycin is widely distributed in the body, including into bone, but does not distribute into cerebrospinal fluid. The volume of distribution has been variably estimated between 43-74 L.[A190591,A190540]
+DB01195	The average volume of distribution in 8 male subjects is 5.0-13.4L/kg.[A186853]
+DB01202	The volume of distribution of levetiracetam is approximately 0.5 to 0.7 L/kg.[L8600,L8615]
+DB01203	In healthy subjects, the volume of distribution of nadolol is 147-157L.[A182423]
+DB01204	1000 L/m2
+DB01205	0.9 to 1.1 L/kg
+DB01212	The apparent volume of distribution of an intravenous or intramuscular dose in healthy patients is 5.78 to 13.5 L.[L15082] The volume of distribution of an intravenous or intramuscular dose in septic patients is 6.48 to 35.2 L.[A215617] Ceftriaxone has good enough CSF penetration to be used as an effective treatment of bacterial meningitis.[A215622]
+DB01213	0.6 to 1.02 L/kg
+DB01216	The volume of distribution is 76 L at steady state, ranging from 44 to 96 L. Finasteride has been shown to cross the blood brain barrier but does not appear to distribute preferentially to the CSF.[L10565] It is not known whether finasteride is excreted in human milk.[L6235]
+DB01217	The volume of distribution of anastrozole into brain tissue in mice is 3.19 mL/g. Distribution into the CNS is limited due to the activity of P-gp efflux pumps at the blood brain barrier, of which anastrozole is a substrate.[A186859]
+DB01221	The apparent volume of distribution of the central compartment and at steady-state are 371.3 ml/kg and 4060.3 ml/kg, respectively.[A31889]
+DB01222	The volume of distribution of budesonide is 2.2-3.9L/kg.[L10601,L10604,L10607,L10613,L10622,L10625]
+DB01224	Quetiapine distributes throughout body tissues. The apparent volume of distribution of this drug is about 10±4 L/kg.[L8546]
+DB01225	The volume of distribution of enoxaparin is approximately 4-5L, similar to normal blood volume.[L31393,L31538]
+DB01229	227 to 688 L/m^2 [apparent volume of distribution at steady-state, 24 hour infusion]
+DB01233	The volume of distribution of metoclopramide is approximately 3.5 L/kg. This implies a high level of tissue distribution. Metoclopramide crosses the placental barrier and can cause extrapyramidal symptoms in the fetus.[A185153,L8414]
+DB01234	A 1.5mg oral dose of dexamethasone has a volume of distribution of 51.0L, while a 3mg intramuscular dose has a volume of distribution of 96.0L.[A188718]
+DB01235	168L for orally inhaled levodopa[Label].
+DB01236	Patients given low-flow sevoflurane anesthesia during maxillofacial surgery (n=16) had a peripheral volume of distribution of 1634 ml<sub>vapour</sub>/kg<sub>bw</sub> and a total volume of distribution of 1748 ml<sub>vapour</sub>/kg<sub>bw</sub>.[A226540]
+DB01238	The steady-state volume of distribution of aripiprazole following intravenous administration is high (404 L or 4.9 L/kg), indicating extensive extravascular distribution.[L45859,A31184]
+DB01240	357 mL/kg
+DB01242	~ 17 L/kg (range: 9-25 L/kg). Clomipramine is capable of distributing into the cerebrospinal fluid, the brain, and into breast milk.
+DB01248	Docetaxel has a steady-state volume of distribution of 113 L. Its pharmacokinetic profile is consistent with a three-compartment pharmacokinetic model.[L46466,L46476]
+DB01249	0.26 L/kg
+DB01250	The steady-state volume of distribution determined in healthy volunteers is approximately 5L.[A257063]
+DB01254	Dasatinib has an apparent volume of distribution of 2505 L.[L45171]
+DB01255	Dextroamphetamine, the active metabolite of lisdexamfetamine, easily crosses the blood-brain barrier.[A40243]
+DB01257	The volume of distribution of eculizumab is 5-8L.[L6919]
+DB01261	198L[FDA label,A2260].
+DB01262	Decitabine as an apparent volume of distribution of 4.59 ± 1.42 L/kg.[A2264]
+DB01263	1774 L
+DB01264	The volume of distribution of darunavir in one pharmacokinetic study in conjunction with ritonavir was 206.5 L (with a range of 161.0–264.9) in healthy young adult volunteers.[A191544] Another pharmacokinetic study revealed a volume of distribution of 220 L.[A191553]
+DB01267	487 L
+DB01268	2230 L (apparent volume of distribution, Vd/F)
+DB01270	The apparent volume of the central compartment (Vd/F) is 2.77 L.[A246404] Ranibizumab is not shown to accumulate in serum.[L38983] Due to its small size from lacking the Fc region of an antibody, ranibizumab achieves enhanced diffusion into the retina and choroid.[A246399, A11475]
+DB01275	The volume of distribution is 1.34±0.79L/kg in congestive heart failure patients and 1.98±0.22L/kg in hypertensive patients.[A186817]
+DB01276	28.3L[Label].
+DB01280	Nelarabine and ara-G are extensively distributed throughout the body. For nelarabine, V<sub>ss</sub> values were 197 ± 216 L/m<sup>2</sup> in adult patients. For ara-G, V<sub>ss</sub>/F values were 50 ± 24 L/m<sup>2</sup> in adult patients.[L40878]
+DB01281	0.07 L/kg [RA Patients, IV administration]
+DB01281	0.09 L/kg [Healthy Subjects, IV administration]
+DB01281	0.11 L/kg [RA patients, subcutaneous administration]
+DB01294	There is no information available.
+DB01296	Results of a pharmacokinetic study of 12 healthy volunteers receiving three daily consecutive oral administrations of glucosamine sulfate soluble powder demonstrated glucosamine distribution to extravascular compartments.[A232279] Human pharmacokinetic data for glucosamine is limited in the literature, however, a large animal model study of horses revealed a mean apparent volume of distribution of 15.4 L/kg. Concentrations of glucosamine ranged from 9-15 microM after an intravenous dose, and 0.3-0.7 microM after nasogastric dosing. These concentrations remained in the range of 0.1-0.7 microM in the majority of horses 12 hours after dosing,[A2356] suggesting effectiveness of a once-daily dose. In rats and dogs, radioactivity from a C-14 labeled dose of glucosamine is detected in the liver, kidneys, articular cartilage, and other areas.[A232274]
+DB01307	Insulin detemir has an apparent volume of distribution of approximately 0.1 L/kg.[L42375]
+DB01309	13 L
+DB01362	350-849 mL/kg
+DB01394	The mean apparent volume of distribution in young and healthy patients is about 5-8 L/kg. It is known to cross the placenta and distribute into the breast milk.[L8138] Colchicine has been found to distribute to various tissues, mainly into the bile, liver, and kidney tissues. Smaller amounts have been detected in the heart, lungs, intestinal tissue, and stomach.[L8192]
+DB01395	The volume of distribution of drospirenone is estimated to be 4 L/kg, according to the FDA label for Yaz.[L7973] Prescribing information from a combination of estradiol and drospirenone estimates the volume of distribution to range from 3.7- 4.2 L/kg.[L7997]
+DB01409	The volume of distribution of tiotropium is 32L/kg.[A180163,L7084,L7087,L7090,L7093]
+DB01413	The average steady-state volume of distribution of cefepime is 18.0 L. In pediatric patients, the average steady-state volume of distribution is 0.3 L/kg.[L42095,L42100]
+DB01418	The volume of distribution at steady-state appeared to be significantly dose dependent: 78 ml/kg for doses < or = 20 microg/kg and 88 ml/kg for doses > 20 microg/kg respectively
+DB01438	Small, trace quantities of phenazopyridine are thought to cross the placenta and the blood-brain barrier, reaching cerebrospinal fluid.[L7829] A pharmacokinetic study in rats determined that phenazopyridine metabolites were present in high levels in the kidney and liver.[A182174]
+DB01440	190 to 384 mL/kg
+DB01452	Data regarding the volume of distribution specific to diamorphine is not readily accessible or available. However, considering diamorphine is considered a prodrug for morphine, the volume of distribution of morphine has been determined to be approximately 1 to 6 L/kg [F2857].
+DB01558	1.56 L/kg
+DB01576	195L.[A177247]
+DB01586	The volume of distribution of ursodeoxycholic acid (UDCA) has not been determined; however, it is expected to be small since UDCA is mostly distributed in the bile in the gallbladder and small intestines.[A256277,L44627]
+DB01590	The blood-to-plasma ratio of everolimus is 17% to 73%.
+DB01591	The volume of distribution of solifenacin is 600L.[A181247]
+DB01593	A pharmacokinetic study was done in rats to determine the distribution and other metabolic indexes of zinc in two particle sizes. It was found that zinc particles were mainly distributed to organs including the liver, lung, and kidney within 72 hours without any significant difference being found according to particle size or rat gender [A32466].
+DB01597	Cilastatin has a volume of distribution of 14.6-20.1L.[A181271]
+DB01609	14.37 ± 2.69 L
+DB01610	0.703 ± 0.134 L/kg
+DB01611	Hydroxychloroquine is extensively distributed to tissues; it has a volume of distribution of 5522L from blood and 44,257L from plasma.[L47576,A183047]
+DB01624	20 L/kg.
+DB01656	Following a single oral dose of 500 mcg, the volume of distribution of roflumilast is approximately 2.9 L/kg.[L37564]
+DB01914	The mean volume of distribution after intravenous infusion is 10.6L.[A19407]
+DB03255	At I5 min after exposure, the liver contained the highest level of phenol, consisting mainly of free phenol. After 82 minutes post administration, phenol is uniformly distributed in the liver, blood, kidneys, lungs, along with the heart, testes, thymus and the spleen. With the passage of time, the proportion of free to conjugated phenol changed. By 360 minutes most phenol appears in conjugated forms.
+DB04339	Carbocisteine penetrates well into the lung and bronchial secretions.[A230988]
+DB04835	194 L
+DB04854	The apparent steady-state volume of distribution (V<sub>ss</sub>/F) of febuxostat ranges from 29 to 75 L, indicating a low to medium volume of distribution.[A230598]
+DB04861	For a 20mg dose, d-nebivolol has an apparent volume of distribution of 10,290.81±3911.72L, l-nebivolol has an apparent volume of distribution of 8,066.66±4,055.50L, and both enantiomers together have a volume of distribution of 10,423.42±6796.50L.[A183008]
+DB04911	The volume of distribution of oritavancin is estimated at 87.6 L, suggesting extensive tissue distribution.[L8492]
+DB04918	The steady-state volume of distribution of active [ceftobiprole] is 15.5-18.0 L, which approximates extracellular fluid volume in humans.[L50442,L50472]
+DB04951	Mean apparent oral volume of distribution is approximately 59 to 71 L.[L26801] Pirfenidone is not widely distributed to tissues.[A251365]
+DB05018	In healthy volunteers, the volume of distribution (Vz/F) of migalastat following ascending single oral doses (25-675 mg migalastat HCl) ranged from 77 to 133 L, indicating it is well distributed into tissues and greater than total body water (42 liters).[L47057]
+DB05039	After intravenous infusion the volume of distribution (Vz) of indacaterol was 2,361 L to 2,557 L indicating an extensive distribution.
+DB05239	The estimated apparent volume of distribution was 806 L in cancer patients based on a population PK analysis.[L43717]
+DB05259	Not available.
+DB05271	The weight normalized apparent volume of distribution, (Vd/F), in humans is approximately 84 L/kg after repeated dose administration.
+DB05311	The volume of distribution was 26.4 ± 7.8 L in healthy individuals [FDA Label]. Intravenous and subcutaneous administration of ecallantide in patients and in healthy subjects resulted in rapid distribution in the vascular compartment [A32014].
+DB05332	In healthy volunteers, non-linear decrease in Vd with increase IV dose of romiplostim which indicates saturation of c-Mpl receptors. Vd, 0.3 μg/kg = 122 mL/kg Vd, 10 μg/kg = 48.2 mL/kg
+DB05351	The apparent volume of distribution (Vz/F) after multiple doses in symptomatic GERD patients was 40 L.[L48827]
+DB05521	The estimated apparent volume of distribution for Telapravir is 252 litres with an inter-individual variability of 72% [FDA Label].
+DB05541	0.5L/kg [FDA Label].
+DB05578	5.5 L
+DB05676	The average apparent volume of distribution (Vd) is about 87 L, suggesting that apremilast is distributed in the extravascular compartment.[L7498]
+DB05679	The total volume of distribution at steady-state was 4.62 L in patients with Crohn’s disease and 4.4 L in patients with ulcerative colitis.[L9386] The median apparent volume of distribution during the terminal phase (Vz/F) ranged from 76 to 161 mL/kg in patients with psoriasis receiving a single subcutaneous dose.[L9491]
+DB05812	The mean (± SD) apparent steady-state volume of distribution is 19,669 (± 13,358) L.[L40968, L40193]
+DB05829	The volume of distribution at steady-state following intravenous administration is approximately 5.4 liters with an interpatient variability of about 40%.
+DB05889	In humans, the total volume of distribution of inotuzumab ozogamicin was approximately 12 L.[L938, L50542]
+DB05990	The volume of distribution of obeticholic acid is 618 L.[L12633,L12720]
+DB06043	7.7 L at steady state.
+DB06081	The reported volume of distribution of caplacizumab is 6.33 L.[A174634]
+DB06119	The apparent volume of distribution of cenobamate is 40-50L.[L10653]
+DB06151	The volume of distribution of acetylcysteine is 0.47 L/kg.[L31383]
+DB06153	The volume of distribution in an adult male is 833L for pizotifen and 70L for the N-glucuronide conjugate [L2292].
+DB06168	The steady-state volume of distribution of canakinumab is variable based on weight - it was estimated to be 6.01 liters in a typical CAPS patient weighing 70 kg, 3.2 liters in a SJIA patient weighing 33 kg, 6.34 liters for a Periodic Fever Syndrome (TRAPS, HIDS/MKD, FMF) patient weighing 70 kg and 7.9 liters in a typical patient with gout flares weighing 93 kg.[L48006]
+DB06186	The volume of distribution at steady-state of ipilimumab is 7.21L.[A35118]
+DB06196	Following subcutaneous administration, d volume of distribution at steady state (Vss) was 29.0 ± 8.7 L.[L49756]
+DB06204	Tapentadol is widely distributed throughout the body. Following intravenous administration, the volume of distribution (V<sub>z</sub>) for tapentadol is 540 ± 98 L.[L47286]
+DB06206	At steady state, the volume of distribution is 11-14 L in adult patients with normal renal function.
+DB06207	Silodosin has an apparent volume of distribution of 49.5 L.[L32368]
+DB06209	44-68L
+DB06210	Based on a radiolabel study, the concentration of eltrombopag in blood cells is approximately 50% to 79% of plasma concentrations.
+DB06212	Healthy subjects: 3L/kg; slightly higher in heart failure patients.
+DB06216	20-25 L/kg
+DB06218	The volume of distribution is approximately 0.6 L/kg and thus close to the volume of total body water.[L49191]
+DB06228	The steady state Vd is 50 L
+DB06234	The mean apparent steady-state volume of distribution for maribavir was 27.3 L.[L39322]
+DB06243	Eflornithine volume of distribution (Vz/F) is 24.3 L.[L49288]
+DB06273	In rheumatoid arthritis patients, the central volume of distribution is 3.5L, the peripheral volume of distribution is 2.9L, and the volume of distribution at steady state is 6.4L.[L12789] In giant cell arteritis patients, the central volume of distribution is 4.09L, the peripheral volume of distribution if 3.37L, and the volume of distribution at steady state is 7.46L.[L12789] In pediatric patients with polyarticular juvenile arthritis, the central volume of distribution is 1.98L, the peripheral volume of distribution is 2.1L, and the volume of distribution at steady state is 4.08L.[L12789] In pediatric patients with systemic juvenile idiopathic arthritis, the central volume of distribution is 1.87L, the peripheral volume of distribution is 2.14L, and the volume of distribution at steady state is 4.01L.[L12789]
+DB06282	The volume of distribution of levocetirizine is 0.33±0.02L/kg.[A181727]
+DB06285	The volume of distribution following intravenous injection is approximately 0.12 L/kg. Teriparatide is not expected to accumulate in bone or other tissues.[L42590]
+DB06287	172 L in whole blood of cancer patients; both temsirolimus and sirolimus are extensive distributed partitioned into formed blood elements
+DB06288	Following oral administration, the volume of distribution is 5.8 L/kg.[L32764] Following intravenous infusion, the mean volume of distribution of amisulpride is estimated to be 127 to 144 L in surgical patients and 171 L in healthy subjects.[L32759]
+DB06290	The volume of distribution for simeprevir has yet to be determined. In animal studies, simeprevir is extensively distributed to gut and liver (liver:blood ratio of 29:1 in rat) tissues.
+DB06292	The volume of distribution was estimated to be 118L.[A6758]
+DB06335	151 L
+DB06366	The average steady-state volume of distribution following intravenous administration is 3.53 - 7.5 L.[L14747]
+DB06401	Following intravenous administration of a 3 mg dose of bazedoxifene, the volume of distribution is 14.7 ± 3.9 l/kg.
+DB06403	Ambrisentan has a low distribution into red blow cells, with a mean blood:plasma ratio of 0.57 and 0.61 in males and females, respectively.
+DB06480	The mean volume of distribution of prucalopride is registered to be 623 L.[A40255]
+DB06589	Vd steady state, IV administration 5 mg, cancer patient = 11.1 L (range of 9.15 - 13.4)
+DB06590	Median 20.3 L (18.3-21.6 L).
+DB06595	The Vd of midostaurin is 95.2L. The parent drug and its main metabolites (CGP62221, CGP52421) are distributed in plasma in vitro.
+DB06602	The approximate volume of distribution of reslizumab is 5L, suggesting minimal distribution to the extravascular tissues [FDA Label].
+DB06605	Approximately 21L[Label].
+DB06612	Mepolizumab has a population central volume of distribution of 3.6 L (for a 70 kg individual) in adult asthma patients.[L16518]
+DB06616	The mean (SD) apparent bosutinib volume of distribution is 6080 ± 1230 L after an oral dose of 500 mg of bosutinib.[L48355]
+DB06626	The volume of distribution is 160 L.
+DB06636	Isavuconazole is extensively distributed with a mean steady-state volume of distribution (Vss) of approximately 450 L.[L49211]
+DB06637	10 mg extended release = 2.6 L/kg
+DB06643	The central volume of distribution and volume of distribution at steady-state were calculated to be 2.49 L/66 kg and 3.5-7 L respectively.[A263056]
+DB06650	In patients with CLL, the mean volume of distribution at steady-state was 5.8 L.[L12612] Repeated subcutaneous dosing with 20 mg of ofatumumab resulted in a steady-state volume of distribution of 5.42 L.[L15581]
+DB06655	13L[Label].
+DB06663	Pasireotide is widely distributed and has a volume of distribution of >100L.
+DB06674	After IV administration, golimumab has a volume of distribution of about 58 to 126 mL/kg. This means that golimumab stays mostly in the circulatory system.
+DB06684	Vilazodone's volume of distribution is unknown but large[Label,A38477]
+DB06694	No information is available on xylometazoline pharmacokinetics.
+DB06695	Dabigatran has a volume of distribution of 50-70L.[L34675, L34680]
+DB06698	In a pharmacokinetic study of rats, betahistine was found to be distributed throughout the body.[L16443] Human data for betahistine's volume of distribution is not readily available.[A220438,A220563,L16388,L16443]
+DB06699	Central compartment: 8.88 - 11.4 L; Peripheral compartment: 40.9 L
+DB06700	The steady-state volume of distribution of desvenlafaxine is 3.4 L/kg.[L47936]
+DB06702	IV, 5-HMT: 169 L
+DB06703	In children aged 2 to 17, the body weight-normalized median total volumes of distribution (L/kg) were estimated to be 0.20 (0.12, 0.28) for all ages, 0.24 (0.20, 0.28) in the 2 to 6-year age group, 0.19 (0.14, 0.23) in the 7 to 11 year age group and 0.18 (0.092, 0.23) in the 12 to 17 year age group.[A263121]
+DB06711	Distribution data for naphazoline are scarce but imidazoline compounds are distributed throughout the body, and can cross the blood-brain barrier[T530].
+DB06720	The mean volume of distribution at steady state ranges from 82 to 108 mL/kg (8.2% to 10.8% of body weight).
+DB06724	Calcium is rapidly distributed taken up by skeletal tissues following absorption and distribution into extracellular fluids. Bone contains 99% of the body's calcium and the remaining 1% is approximately equally distributed between intracellular and extracellular fluids.
+DB06756	Based on a study done on healthy volunteers (n=12) given 50 mg/kg of betaine, the volume of distribution was 1.3 L/kg.[A252230]
+DB06764	No information is available.
+DB06769	The mean steady-state volume of distribution (Vss) of bendamustine was approximately 20-25 L. Steady-state volume of distribution for total radioactivity was approximately 50 L, indicating that neither bendamustine nor total radioactivity are extensively distributed into the tissues.
+DB06772	Steady-state volume of distribution (V<sub>ss</sub>) was 4,864 L (2,643 L/m<sup>2</sup> for a patient with a median BSA of 1.84 m<sup>2</sup>).[L47366]
+DB06779	3 litres
+DB06785	The mean (SD) volume of distribution of ganirelix in healthy females following subcutaneous administration of a single 250-mcg dose is 43.7 (11.4) L.[L43045]
+DB06791	Estimated Volume of Distribution = 15.1 L
+DB06812	Povidone-Iodine is intended for topical application and has no volume of distribution.
+DB06817	Approximately 83% bound to human plasma protein and is minimally distributed into red blood cells (blood-to-plasma partitioning ratio of 0.6).
+DB06822	Anti-Xa activity is 4 L. Anti-IIa activity is 10.9 L
+DB06825	After a single IV dose of 0.5mg, the volume of distribution of triptorelin peptide in healthy males was 30 - 33L.
+DB08815	6173 L
+DB08816	The steady state volume of distribution of ticagrelor is 88 L.[L14201]
+DB08818	There is limited information in the literature regarding the human pharmacokinetics of hyaluronic acid.[A230128] After a dermal filler injection, HA distributes rapidly into the superficial and deep dermis.[A230633] Hyaluronic acid is distributed to skin of rats after intestinal metabolism into oligosaccharides.[A230613] In rats and beagle dogs receiving oral hyaluronic acid, HA accumulated in the thyroid gland, kidneys, bladder, and stomach. HA was found to be concentrated in the vertebrae, joints, and salivary glands within 4 hours after a single dose. It is suggested by pharmacokinetic studies in animals that HA distributes into the lymphatic system.[A230128,A230628]
+DB08820	After oral administration of 150 mg every 12 hours for 7 days to healthy volunteers in a fed state, the mean (±SD) for apparent volume of distribution was 353 (122) L.[L6979]
+DB08822	The volume of distribution of azilsartan is approximately 16 L. In rats, a minimal amount of radiolabelled drug crossed the blood-brain barrier. Azilsartan crossed the placental barrier in pregnant rats and was distributed to the fetus.[L32918]
+DB08826	In healthy patients, the volume of distribution is 1L/kg, and in thalassemia patients, the volume of distribution is 1.6L/kg.
+DB08827	The steady state volume of distribution is about 985-1292 L.
+DB08828	The volume of distribution of vismodegib ranges between 16.4 and 26.6 L.[L45803]
+DB08864	In HIV-1 patients, the apparent volume of distribution in the central compartment was 152-173 L.[L1032]
+DB08865	Following a single intravenous dose, the mean volume of distribution (Vss) of crizotinib was 1772 L.[L42460]
+DB08868	The volume of distribution of fingolimod is about 1200±260 L. It is approximately 86% distributed in the red blood cells (RBC).[A38022,L12651]
+DB08870	MMAE is unlikely to displace or to be displaced by highly protein-bound drugs. In vitro studies show that MMAE is a substrate of P-gp and was not a potent inhibitor of P-gp.[L39789]
+DB08871	43 L/m2 to 114 L/m2
+DB08873	The mean apparent volume of distribution for Bocepravir is 772 litres at steady state [FDA Label].
+DB08874	Fidaxomicin is mainly confined to the gastrointestinal tract when orally administered.[L11575] There is limited information on the volume of distribution of fidaxomicin.
+DB08875	The volume of distribution is 349L.
+DB08876	The steady state volume of distribution is between 7.30 to 11.7 L.
+DB08877	The mean volume of distribution (%coefficient of variation) at steady-state is 72 L (29%) in patients with myelofibrosis and 75 L (23%) in patients with polycythemia vera.[L31938] It is not known whether ruxolitinib crosses the blood-brain barrier.[L14787]
+DB08879	Following administration of 10 mg/kg belimumab via intravenous infusion or 200 mg belimumab once-weekly in adults with SLE, the volume of distribution (V<sub>ss</sub>) was 5 L.[L42630]
+DB08880	After a single intravenous dose, the volume of distribution is 11 L.
+DB08881	The estimation of the volume of distribution for Vemurafenib is 106 L.[A31274]
+DB08882	A single intravenous dose of 5mg results in a volume of distribution of 1110L[A37050]. However an intravenous infusion of 0.5-10mg results in a volume of distribution of 380-1540L[A37050].
+DB08883	The volume of distribution of perampanel was not quantified.
+DB08884	The total volume of distribution at steady state of gadoxetate disodium is 0.21 L/kg.[L49926]
+DB08885	The volume of distribution of free aflibercept following intravenous (I.V.) administration of aflibercept is approximately 7 L.[L47915]
+DB08886	The volume of distribution of asparaginase _Erwinia chrysanthemi_ can be up to 5 L/m<sup>2</sup>.[L1448] The geometric mean (%CV) apparent volume of distribution of asparaginase _Erwinia chrysanthemi_ (recombinant)-rywn was 1.48 L/m<sup>2</sup> (49%).[L34719] While asparaginases are not detectable in cerebrospinal fluid, asparagine in cerebrospinal fluid is depleted with systemic administration of any formulation of asparaginases.[L1448]
+DB08887	Steady state volume of distribution of active EPA is 88 L
+DB08889	Vd, steady state, 20 mg/m^2 = 28 L
+DB08893	Following intravenous administration, mirabegron has an apparent steady-state volume of distribution (Vd) of 1670 L indicating extensive distribution.[L32853]
+DB08895	Vd= 87L after intravenous administration. Distribution is equal between red blood cells and plasma.
+DB08896	Regorafenib undergoes enterohepatic circulation with multiple plasma concentration peaks observed across the 24-hour dosing interval.
+DB08897	Following IV administration, the volume of distribution is 300 L
+DB08898	In healthy adults who received glucarpidase 50 units/kg, the mean volume of distribution (Vd) was 3.6 L. [L39855]
+DB08899	The mean (%CV) volume of distribution after a single oral dose is 110 L (29%).[L43227]
+DB08901	After oral administration of 45 mg ponatinib once daily for 28 days in cancer patients, the steady state volume of distribution is 1223 L.[L52425] Ponatinib is a weak substrate for P-gp and ABCG2.[L52425]
+DB08904	Certolizumab pegol volume of distribution is reported to be in the range of 4-8 L.[A176666] It is known to have a very good distribution in the joints when compared to other TNF-alpha inhibitors.[A176645]
+DB08906	Following intravenous administration to healthy subjects, the mean volume of distribution at steady state was 661 L.[L40838,L44456,L46481] A study of 24 healthy Caucasian males showed a volume of distribution at steady state of 704L following intravenous administration.[A7490]
+DB08907	This drug is extensively distributed throughout the body. On average, the volume of distribution of canagliflozin at steady state following a single intravenous dose in healthy patients was measured to be 83.5 L [FDA label].
+DB08908	In healthy people, monomethyl fumarate (MMF) has a variable volume of distribution of 53 to 73 litres.[L43757]
+DB08910	Mean apparent volume of distribution (Vd/F), steady-state = 62 - 138 L
+DB08911	The apparent volume of distribution (V<sub>c</sub>/F) is 214 L.[L45558]
+DB08912	The apparent volume of distribution (Vc/F) is 70.3 L.[L41955]Distribution to the brain is restricted because dabrafenib is a substrate and undergoes efflux by P-glycoprotein and breast cancer resistance protein.[A17986]
+DB08913	The volume of distribution was not quantified, but after 24 hours, there is only 1% radium-223 remaining in the blood. The rest of the radium-223 is distributed to bone (61% of the radioactive dose after 4 hours) and intestine (49% of the radioactive dose after 4 hours). No other organs were found to have significant uptake.
+DB08916	The volume of distribution of afatinib recorded in healthy male volunteers is documented as 4500 L [A33298]. Such a high volume of distribution in plasma suggests a potentially high tissue distribution [A33298].
+DB08917	The estimated volume of distribution after a single dose was 3 liters.[L49379]
+DB08918	Levomilnacipran is widely distributed, with an apparent volume of distribution ranging from 387 to 473 L.[L47946]
+DB08930	The administration of a dose of 50 mg of dolutegravir presents an apparent volume of distribution of 17.4 L. The median dolutegravir concentration in CSF was 18 ng/mL after 2 weeks of treatment.[A7514]
+DB08931	Volume of distribution at steady state = 30 L
+DB08932	Macitentan has an apparent volume of distribution of 40-50L.[L39105, A174082]
+DB08934	The volume of distribution for sofosbuvir has yet to be determined [FDA Label].
+DB08935	The volume of distribution was 4.1 L in patients with CLL and 4.3 L in patients with relapsed or refractory FL.[L54521]
+DB08936	After a single oral dose of 2 mg/kg to 4 subjects, average peak plasma concentrations of about 0.05 mg/L and 0.03 mg/L were attained in 5 h for unchanged drug and norchlorcyclizine, respectively. After oral administration of 50 mg 3 times a day for 6 days, plasma concentrations of norchlorcyclizine of 0.05 to 0.11 mg/L were reported on the first day after the cessation of treatment and plasma concentrations of 0.02 to 0.04 mg/L were found on the 10th day after cessation of treatment [Kuntzman et al. 1973].
+DB09020	Data regarding the volume of distribution of bisacodyl is not readily available. However, the volume of distribution of the active metabolite, BHPM, in lactating women is 181 L after a single dose and 289 L at steady state.[A207700]
+DB09029	The mean volume of distribution during the terminal phase (V<sub>z</sub>) ranged from 7.10 to 8.60 L in plaque psoriasis subjects who received secukinumab intravenously.[L39600] These values suggest that secukinumab undergoes limited distribution to peripheral compartments.[L42280] The volume of distribution increases with body weight. Following subcutaneous administration of a single 300 mg dose, drug concentrations in interstitial fluid in lesional and non-lesional skin of plaque psoriasis subjects ranged from 27% to 40% of those in serum at one and two weeks.[L39600]
+DB09033	Serum apparent volume of distribution at steady-state has been found to be moderately greater than the serum volume (approximately 5L).[L48216,L48221] It is therefore expected to be confined to the systemic circulation, as expected for a high molecular weight protein.[L48221]
+DB09035	The volume of distribution at steady state when a dose of 10 mg/kg of nivolumab is administered is reported to be 91.1 mL/kg.[A35285] At doses ranging from 0.1 to 20 mg/kg the volume of distribution is reported to be 8L.[A35290]
+DB09037	The steady-state volume of distribution of pembrolizumab is approximately 6 liters.[L38934]
+DB09038	The estimated apparent steady-state volume of distribution is 73.8 L.[L13688]
+DB09045	The apparent volume of distribution of dulaglutide was 3.09 L in a pharmacokinetic study; the apparent population mean peripheral volume of distribution was approximately 6 L.[L30380]
+DB09048	In cancer patients, Vz/F: 1982 ± 906 L (mean ± SD).
+DB09049	968 to 2140 L.
+DB09051	396 mL/kg, standard deviation 316.
+DB09052	Blinatumomab has a volume of distribution based on terminal phase of 4.35 L.[L44311]
+DB09053	The volume of distribution at steady-state of ibrutinib is in approximately 10,000 L.[T148]
+DB09061	Cannabinoids are distributed throughout the body; they are highly lipid soluble and accumulate in fatty tissue. The release of cannabinoids from fatty tissue is responsible for the prolonged terminal elimination half-life.
+DB09063	The apparent volume of distribution (Vd/F) is 4230 L following a single 750 mg dose.
+DB09066	Distribution, metabolism and elimination of corifollitropin alfa are very similar to other gonadotropins, such as FSH, hCG and LH [L2273]. After absorption into the blood, corifollitropin alfa is distributed mainly to the ovaries and the kidneys. The steady-state volume of distribution is 9.2 L [L2273]. Exposure to corifollitropin alfa increases in a linear fashion with the dose within a range of 60 micrograms - 240 micrograms [L2270].
+DB09068	The apparent volume of distribution of vortioxetine is approximately 2600 L, indicating extensive extravascular distribution.
+DB09073	The mean apparent distribution of palbociclib is 2583 L which suggests that palbociclib penetrates extensively into peripheral tissues.[L5876]
+DB09074	The mean (± standard deviation) apparent volume of distribution of olaparib is 158 ± 136 L following a single 300 mg dose.[L41100]
+DB09075	The steady state volume of distribution is 107 L.
+DB09076	Following intravenous administration to healthy subjects, the mean volume of distribution was 86 L.[L44466]
+DB09077	The mean volume of distribution at steady state (Vdss) is 5.4 L
+DB09079	Nintedanib appears to follow biphasic disposition kinetics - the observed volume of distribution following intravenous administration is 1050 L[L8453,L8459], indicating extensive distribution into peripheral tissues. In rats, nintedanib was shown to rapidly and homogeneously distribute into peripheral tissues with the exception of the CNS, suggestive of an inability of nintedanib to cross the blood-brain barrier.[A185123]
+DB09082	Following intravenous administration to healthy subjects, the mean volume of distribution at steady-state was 165 L.[L44461]
+DB09083	~100 L.
+DB09084	The volume of distribution of benzydamine is 10 L [A27273, A31528].
+DB09085	Tetracaine is rapidly hydrolyzed in the plasma; therefore, volume of distribution could not be determined.
+DB09089	Trimebutine is most likely to be accumulated in the stomach and the intestinal walls in highest concentrations. The fetal transfer is reported to be low [A19692].
+DB09090	It is selectively distributed to the digestive tract due to poor absorption and marked hepatobiliary excretion [L873].
+DB09099	This pharmacokinetic data is irrelevant.
+DB09100	Data regarding the volume of distribution of thyroid extract is not readily available as it is a mixture of many compounds.[L11755] Levothyroxine, a synthetic form of T4, has a volume of distribution of 11-15L.[A190894] L-triiodothyronine, a synthetic form of T3, has an apparent volume of distribution of 14.9±4.2L.[A190900]
+DB09102	The approximate volume of distribution of daclatasvir is 47 L in patients who was orally administered 60 mg tablet followed by 100 µg [13C,15N]-daclatasvir intravenously.
+DB09104	The peak action and distribution of magnesium hydroxide are variable.
+DB09107	~94.74 ml/kg
+DB09108	It is observed that simoctocog alfa is mainly distributed in the intravascular compartment. At initial assessment following administration of 50 IU/kg simoctocog alfa in adolescent or adult patients with severe haemophilia A, the mean ± SD volume of distribution at steady state is 59.75 ± 19.76 mL/kg [L1115]. The value in pediatric patients was 67.18 ± 13.27 mL/kg [L1115]. At 6-month assessment in adolescent or adult patients with the same dose, the value was 56.90 ± 9.07 mL/kg [L1115].
+DB09119	The apparent volume of distribution of eslicarbazepine is 61.3 L for a body weight of 70 kg based on population PK analysis.
+DB09122	The volume of distribution of peginterferon beta-1a is about 481 L.[L31428] One pharmacokinetic study of patients administered interferon beta-1a revealed a volume of distribution in the range of 248-726 L, depending on the week of treatment.[A227983]
+DB09123	The apparent volume of distribution (Vd/F) of dienogest is 40 L [L931].
+DB09128	The volume of distribution of brexpiprazole following intravenous administration is 1.56 ± 0.42 L/kg, indicating extravascular distribution.[L46417]
+DB09134	In adults, the volume of distribution of ioversol was 0.26 L/kg body weight, consistent with its extracellular space distribution[L41780].
+DB09143	Estimated volume of distribution = 9166 L (2)
+DB09146	Vd is 7.3 L
+DB09153	The volume of distribution is 0.64 L/kg.
+DB09154	19-39L [A19414].
+DB09156	The total volume of distribution at steady state is about 16 L, suggesting distribution into extracellular space.[L46906]
+DB09166	Apparent distribution volume was 0.9 ± 0.2 L/kg following a single oral doing of 0.5mg etizolam [L884].
+DB09220	After oral (and i.v.) administration of the drug, the apparent volume of distribution is approximately 1.0-1.4 L/kg body weight [A20328].
+DB09268	Not available.
+DB09270	Ubidecarenone is distributed to the various tissues of the body and it is able to enter the brain.[L1065] In preclinical studies with intravenous administration of ubidecarenone, it is reported a volume of distribution of 20.4 L/kg which reflects its ability to penetrate extensively into organs and tissues.[A31415] AS a general rule, tissues with high-energy requirements or metabolic activity tend to presents higher amounts of ubidecarenone, these organs can be heart, kidney, liver and muscle.[A31416]
+DB09282	98 L [L1369]
+DB09287	Following a two-day split-dosing regimen of an oral suspension containing 140 grams of PEG 3350 in healthy subjects, the mean volume of distribution was 48,481 L.[L6421]
+DB09292	103 L
+DB09299	In clinical trials, the reported volume of distribution of tenofovir alafenamide was higher than 100 L.[A178438]
+DB09300	The volume of distribution is 128 liters [A7905].
+DB09302	Alirocumab is mainly distributed through the circulatory system, with minimal extravascular distribution.
+DB09312	During infusion of 10 to 15 mg/kg/day, the mean peak value (n = 27 renal transplant patients) was found to be 727 ± 310 μg/mL.
+DB09320	The drug is distributed throughout the body tissues in widely varying amounts and spinal fluid to a lesser degree. Highest levels are found in the kidneys with lesser amounts in the liver, skin, and intestines. It displays low solubility thus results in blood serum levels much lower but more prolonged than other parenteral penicillins.
+DB09325	Fluoride distributes to the saliva, bones, and teeth, and is also found in lesser quantities in the breastmilk and sweat.[A181652] After the ingestion of sodium fluoridated drinking water, the fluoride ions are found to distribute to the plasma and blood cells. Plasma levels of fluoride concentrations are twice as the concentrations found in blood cells.[L7685] Adults have been found to retain 36% of ingested fluoride and children have been found to retain about 50% of a dose. Most of the retained fluoride is localized to bone and teeth and 1% accumulates in soft tissues.[A181652] Fluoride crosses the placenta and the blood-brain barrier. The central nervous system concentrations of sodium fluoride are estimated to reach 20% the plasma concentrations.[L7685] Studies conducted in communities with high levels of fluoride in water did not show any increase in birth defects.[L7670] The placenta is able to regulate the accumulation of excess fluoride, possibly protecting the fetus from high levels of fluoride.[A181670] Despite this, excessively high exposure to fluoride in utero may lead to skeletal fluorosis.[L7670]
+DB09329	At steady state: 0.56 ± 0.18 dL/Kg in children aged 12 to <18 years [FDA label] 0.43 ± 0.11 dL/kg in adults aged ≥18 years [FDA label]
+DB09330	The mean volume of distribution at steady state is 918 L.[L43453]
+DB09331	Daratumumab intravenous monotherapy has a volume of distribution of 4.7 ± 1.3L and the combination therapy has a volume of distribution of 4.4 ± 1.5L.[L13290] Subcutaneous daratumumab has a volume of distribution of the central compartment of 5.2L and a volume of distribution of the peripheral compartment of 3.8L.[L13296]
+DB09353	Intended for local use only, no systemic absorption.
+DB09407	Bone (50% to 60%); extracellular fluid (1% to 2%)
+DB09422	After triglycerides are hydrolyzed, fatty acids can enter the tissues where they may be oxidized or resynthesized into triglcerides and stored.
+DB09462	Glycerin is distributed throughout the blood. Although glycerin generally does not appear in ocular fluids, it may enter the orbital sac when the eye is inflamed, with a consequent decrease in osmotic effect.
+DB09481	Vd for magnesium is 0.2-0.4L/kg [L593]. About 50% distributes to bone.
+DB09488	0.46 ± 0.05 L/kg
+DB09493	Following intravenous injection, the technetium Tc 99m-labeled red blood cells distribute within the blood pool with an estimated volume of distribution of approximately 5.6% of bodyweight [FDA Label].
+DB09512	Simethicone is not systemically absorbed and so these data are not readily available.[A228308]
+DB09517	Using single-dose pharmacokinetics of either 1.5 or 3 mg/kg in pediatric patients (mean age 12.3 ± 2.5 yr), the volume of distribution was estimated to be 1.6 ± 0.6 L.[A18900]
+DB09532	The volume of distribution is 2.7 L [FDA Label].
+DB09543	After absorption, methyl salicylate is distributed throughout most body tissues and most transcellular fluids, primarily by pH dependent passive processes. Salicylate is actively transported by a low-capacity, saturable system out of the CSF across the choroid plexus. The drug readily crosses the placental barrier.
+DB09564	Using a one-compartment pharmacokinetics model, the apparent volume of distribution was estimated to be 10.6 L for the pediatric population and 13.9 L for the adult population.[L42560]
+DB09570	The steady-state volume of distribution is 543 L.[L51234]
+DB11059	No pharmacokinetic data available.
+DB11061	This pharmacokinetic data does not apply to povidone.
+DB11073	No readily available data regarding the volume of distribution of cetylpyridinium chloride is available [L2757] and various products that actually contain cetylpyridinium chloride as an active ingredient suggest that no pharmacokinetic data are available for the agent [L2760].
+DB11074	Following injection of [14C]dimethicone fluid in the hind limb of rats, the radioactivity was distributed primarily in the gastrointestinal tract, and no evidence of metabolism was observed. When [14C]dimethicone was administered through i.p. injection in rats, the following distribution of radioactivity was observed at 25 days after dosing: 51% in adipose tissue, 27% in gastrointestinal tissues, and 15% in liver [L1770].
+DB11079	Topical administration of 1 gram of 10% trolamine salicylate in abdominal rat skin resulted in an approximate extravascular volume of distribution (V/F) of 24.0 mL [A32191].
+DB11082	Intended for local use only, no systemic absorption.
+DB11091	Target organs affected by hydrogen peroxide include the lungs, intestine, thymus, liver, and kidney [L2024].
+DB11092	Stannous fluoride is cleared from saliva rapidly but very well retained in gingival plaque for a prolonged period of time [A19597].
+DB11097	Psyllium husk when administered as intended largely undergoes little absorption into the body and plasma.
+DB11104	In a study of healthy subjects, the mean values for the apparent steady-state volume of distribution of SF6 were 341 L and 710 L for Lumason doses of 0.03 mL/kg and 0.3 mL/kg, respectively. Preferential distribution to the lung is likely responsible for these values.
+DB11105	When applied as a topical antibacterial, antiseptic, disinfectant, or sanitizer it is believed that molecules of benzalkonium chloride are poorly absorbed (perhaps due to their large, positively charged nature [L1816]), especially considering expectations for such topical applications to keep their biocidal agents available for action at the topical level and to not be absorbed significantly beyond it. When benzalkonium chloride is implemented as an excipient preservative ingredient in various eye, nose, and ear aqueous products, such products will always have other active pharmacological agents whose volume of distribution will be of greater importance. In these cases the excipients will only ever be present at the minimal levels necessary to maintain the integrity of the product substance. Moreover, Benzalkonium chloride is currently listed as a Category III ingredient by the United States Food and Drug Administration [L1826]. Ingredients are listed in the FDA Category III when the data available about them are insufficient to classify as safe and effective, requiring further testing to determine more formal details about elements like human pharmacokinetic studies, and studies on the ingredients' absorption, distribution, metabolism, and excretion.
+DB11117	No information regarding volume of distribution.
+DB11124	To refer to the pharmacokinetic data of L-epinephrine, refer to the drug entry for [DB00668].
+DB11126	Not available
+DB11130	Opium presents a large volume of distribution that exceeds the total body water.[T136]
+DB11133	Vd of EPA is aproximately 82L
+DB11158	Pharmacokinetic studies have not been performed as pectin is not absorbed.
+DB11168	The apparent total volume of distribution following a single oral dose of 2025 mg calcium theronate in healthy adult Chinese subjects was approximately 53.6 L [A27266].
+DB11181	No pharmacokinetic data available.
+DB11312	Volume of distribution at steady state = 0.74 dL/kg
+DB11321	As cod liver oil consists of the component compounds of eicosapentaenoic acid (EPA), docosahexaenoic acid (DHA), vitamin A, and vitamin D [A33159, L2872, L2871] further information about the volumes of distribution of these cod liver oil components can be found by searching for fish oil, vitamin A, and vitamin D on DrugBank.
+DB11326	Volume of distribution ranges from 0.17 to 0.5 L/kg in humans, where large amounts of boric acid are localized in brain, liver, and kidney [L2140].
+DB11358	No pharmacokinetic data available.
+DB11363	4016 L
+DB11365	The volume of distribution of radiolabelled intravenous sennoside B in rats was 0.802±0.124L/kg[A176990].
+DB11431	Moxidectin presents a larger volume of distribution and mean residence time when compared to ivermectin. The reported volume of distribution is of 1.2 l/kg.[A33398]
+DB11563	In patients 4-11 years old, the central volume of distribution was approximately 3.6 L.[L39337] In patients ≥12 years old, the central volume of distribution ranged from approximately 5.3 to 5.4 L.[L39337]
+DB11569	The mean (geometric CV%) volume of distribution at steady-state was 7.11 L (29%) in subjects with plaque psoriasis.
+DB11580	The mean (%CV) volume of distribution at steady state was 5.30 (17.9) L in patients with paroxysmal nocturnal hemoglobinuria and 5.22 (35.4) L in patients with atypical hemolytic uremic syndrome.[L39690]
+DB11581	The population estimate for apparent volume of distribution (Vdss/F) of venetoclax ranged from 256-321 L [FDA label].
+DB11595	The volume of distribution of atezolizumab is 6.91L.[A18492,A181223]
+DB11597	A single dose of 300ug Rho(D) Immune Globulin through intramuscular injection displays a Vd of 8.59L [L805].
+DB11607	Following a single intravenous dose of 50 IU/kg in previously-treated adult patients with severe haemophilia A, mean volume of distribution at steady state (Vss) ranged from 49.1 to 52.6 mL/kg. Mean Vss in adolescent patients 12 to 18 years of age ranged from 57.6 to 59.4mL/kg. Mean Vss in pediatric patients < 12 years of age ranged from 49.5 to 63.1 mL/kg [FDA Label].
+DB11608	Following administration of a single intravenous dose of 50 IU/kg of eftrenonacog alfa in patients ≥19 years of age with hemophilia B, the mean volume of distribution at steady-state (Vss) was 303.4 mL/kg [FDA Label]. In pediatric and adolescent patients (< 18 years of age) receiving the same dose, the mean Vss ranged from 289 to 365.1 mL/kg [FDA Label].
+DB11614	The apparent volume of distribution is 9799 L [FDA Label].
+DB11627	Evaluation of pharmacokinetic properties is not required for vaccines.
+DB11640	In healthy volunteers, the volume of distribution for plasma amifampridine indicated that RUZURGI is a drug with a moderate to a high volume of distribution.[L36425] After a 2 mg/kg infusion in rats, the volume of distribution at steady-state was 2.8 ± 0.7 L/kg.[A252822] Drug concentrations were highest in organs of excretion, including the liver, kidney, and the gastrointestinal tract, and some tissues of glandular function, such as lacrimal, salivary, mucous, pituitary, and thyroid glands [F272]. Concentrations in tissues are generally similar to or greater than concentrations in plasma [F272].
+DB11642	Following single and multiple oral dosing of pitolisant to healthy male adults at doses between 1 and 240 mg, the apparent volume of distribution (V/F) ranges from 1100 to 2825 L. Pitolisant is thought to be equally distributed between red blood cells and plasma.[L1471] Following intravenous administration of pitolisant in rats and monkeys, the apparent Vd at steady-state was approximately 10-fold greater than total body water. Pitolisant crosses the blood-brain barrier and placenta, and was found in milk in rats.
+DB11644	The apparent volume of distribution at steady state is 18.5L.[L11280]
+DB11652	The volume of distribution of tucatinib is about 1670 L.[L12945] This drug penetrates the blood-brain barrier.[A193605]
+DB11660	Unfortunately there have been no formal ocular distribution studies performed in humans at this time [FDA Label].
+DB11689	The mean apparent volume of distribution of selumetinib at steady state in pediatric patients ranged from 78 L to 171 L.[L12852] A study in healthy adult males found a mean apparent volume of distribution of 146 L.[A193422] Another study observing the pharmacokinetic effects of various selumetinib doses and regimens in select Japanese patients found that the apparent volume of distribution values at steady-state ranged from 73.2 - 148.1 L.[A193536]
+DB11700	The apparent volume of distribution of setmelanotide is 48.7 L.[L24569]
+DB11703	The mean steady-state volume of distribution is approximately 34 L.[L10241]
+DB11712	The apparent volume of distribution of tezacaftor was 271 L in a study of patients in the fed state who received 100 mg of tezacaftor every 12 hours.[L6814]
+DB11714	In patients receiving the dose range of ≥ 10 mg/kg every 2 weeks, the mean steady state volume of distribution (Vss) was 5.64 L.[L12621,L12627]
+DB11718	The blood-to-plasma concentration ratio is 0.58. The geometric mean (CV%) of apparent volume of distribution is 164 L (70%).[L12216]
+DB11730	At steady-state, the apparent volume of distribution of ribociclib was 1090 L.[L51529]
+DB11751	Data regarding the volume of distribution of cabotegravir is not readily available.[A227663,L31193,L31203]
+DB11753	The reported volume of distribution after measured after a dosage of 250 mg of rifamycin is 101.8 L.[A39998]
+DB11763	The mean (%CV) apparent volume of distribution at steady-state is 984 L (118%).[L48186]
+DB11767	In patients with rheumatoid arthritis, the apparent volume of distribution at steady state was 7.3 L.[L45454]
+DB11771	The geometric mean (% coefficient of variation [CV%]) of tremelimumab for central (V1) and peripheral (V2) volume of distribution was 3.45 (24%) and 2.66 (34%) L, respectively.[L43652]
+DB11776	4.62 L.
+DB11793	The average (±SD) apparent volume of distribution (Vd/F) was 1,220 (±1,114) L. In a population pharmacokinetic analysis, the Vd/F of niraparib was 1,074 L in patients with cancer.[L43277]
+DB11817	Following intravenous administration, the volume of distribution was 76 L, indicating distribution into tissues.[L41760]
+DB11823	The average steady-state volume of distribution of esketamine administered by the intravenous route is 709 L.[L12999]
+DB11828	The apparent volume of distribution at steady state is 6433 L [FDA Label].
+DB11834	The apparent volume of distribution is 13.5 L [L52700].
+DB11866	3.92L[L9554].
+DB11901	The mean apparent volume of distribution at steady state of apalutamide was approximately 276 L.[L45538]
+DB11914	Based on a population PK analysis, the total volume of distribution at steady-state was 5.14 L.[L49369]
+DB11921	One study determined the volume of distribution to be 204 ± 84 L.[A18725]
+DB11942	The mean apparent volume of distribution is 125 L.[label] A phase 1 study reported mean apparent volumes of distribution ranging from 1.9-2.9 L/kg in their investigation of food and formulation effects.[A180154]
+DB11945	The geometric mean volume of distribution at steady state for a subject receiving 10 mg/kg is 4.72 L.[L48121] Avelumab is expected to be distributed in the systemic circulation and, to a lesser extent, in the extracellular space.[L48171]
+DB11951	The volume of distribution of lemborexant is 1970 L, indicating extensive tissue distribution.[L10863]
+DB11967	The geometric mean (CV%) of the apparent volume of distribution of binimetinib is 92 L (45%).[L48606]
+DB11976	Based on population PK analysis, the estimated volume of distribution at steady state for a typical patient with SLE (69.1 kg) is 6.23 L.[L49286]
+DB11978	Glasdegib reported volume of distribution in a dose of 50 mg is 225 L.[A173857] The geometric mean (%CV) apparent volume of distribution (Vz/F) was 188 L (20%) in patients with hematologic malignancies.[L45728]
+DB11979	The apparent volume of distribution at steady state (Vdss/F) of elagolix is reported to be 1674 for a 150 mg daily regimen and 881 for a 200 mg twice daily regimen [FDA Label].
+DB11986	Entrectinib has an apparent volume of distribution of 551 L.[L8081] The active metabolite, M5, has an apparent volume of distribution of 81.1 L. Entrectinib is known to cross the blood-brain barrier.[A183797]
+DB11988	In a population pharmacokinetic estimate, the central volume of distribution of ocrelizumab was 2.78 L.[L42895]
+DB11994	15-60L [A19300].
+DB11995	Avatrombopag has an estimated mean volume of distribution (%CV) of 180 L (25%).[L49941]
+DB12001	The geometric mean systemic volume of distribution is approximately 690.3 L (49% CV) [FDA Label].
+DB12010	R406 has an apparent oral volume of distribution of approximately 400 L [A32934].
+DB12015	The apparent volume of distribution at steady state is 114L.[L6652]
+DB12023	Pharmacokinetic reports of Benralizumab showed a volume of distribution in a range of 52-93ml/kg. For a 70kg individual, the central volume of distribution of Benralizumab is 3.2 L while the peripheral volume of distribution is reported to be 2.5 L.[A31297]
+DB12095	The estimated apparent total volume of distribution for the active metabolite from the Population PK model of 428.1 L in a typical healthy fasted subject and 348.7 L in patients with carcinoid syndrome.[L43357]
+DB12130	The mean (CV%) steady-state volume of distribution (Vss) was 305 L (28%) following a single intravenous dose [FDA Label].
+DB12141	The estimated apparent central and peripheral volume of distribution is 1092 L and 1100 L respectively. This value indicated an extensive tissue distribution.[L4834]
+DB12159	The estimated volume of distribution is 4.8 ± 1.3 L.[A180478]
+DB12169	The volume of distribution of tralokinumab as estimated by population pharmacokinetic analysis was 4.2 L.[L39287]
+DB12218	The steady-state oral volume of distribution is 1,847 L (36%).[L48691]
+DB12240	The estimated central volume of distribution of polatuzumab vedotin based on population PK analysis is 3.15 L.[L6658]
+DB12243	After intravenous administration, edaravone has a mean volume of distribution of 63.1 L, suggesting substantial tissue distribution. Edaravone has an apparent volume of distribution of 164 L following oral administration.[L43952] Edaravone readily crosses the blood-brain barrier.[A19141]
+DB12267	The apparent volume of distribution at steady state is 153 L.[A31320]
+DB12278	In one study, the volume of distribution was calculated in 21 healthy volunteers after intravenous (IV) administration of propiverine hydrochloride was measured to range from 125 to 4731 (average 2791) indicating, that a large amount of available propiverine is distributed to peripheral compartments [L2324].
+DB12281	The average apparent volume of distribution is 7.1 L.[L42455]
+DB12301	The steady-state volume of distribution of doravirine following intravenous administration is 60.5 L.[L12729]
+DB12371	Siponimod distributes to body tissues with an average volume of distribution of 124 L. Siponimod fraction mesaured in plasma is 68% in humans. Animal studies demonstrate that siponimod readily crosses the blood-brain-barrier [FDA label].
+DB12499	There is no information available on the volume of distribution.
+DB12500	The apparent volume of distribution is 1770L.[L8090]
+DB12513	Omaveloxolone has an apparent volume of distribution of 7361 L.[L45424]
+DB12597	At steady-state, the apparent volume of distribution of asciminib is 151 L.[L38995]
+DB12612	The average volume of distribution of ozanimod is 5590L.[L12582] Another reference mentions a volume of distribution ranging from 73-101 L/kg.[A189321] This drug crosses the blood-brain barrier.[A192744]
+DB12893	Sacituzumab govitecan has a mean volume of distribution of 0.045 L/kg.[L13002]
+DB12917	In patients with plaque psoriasis, the median volume of distribution at steady-state was 11.2 L.[L39665]
+DB12941	After intravenous administration, the apparent volume of distribution of darolutamide is about 119L.[L10872]
+DB13007	The estimated steady-state volume of distribution is 11 L.[L10836]
+DB13133	The volume of distribution of the human concentrate vWF is 69.7 mL/kg.[A32270]
+DB13147	Please refer to [DB00085].
+DB13161	CSF: 0.4 L Plasma: 29 L
+DB13170	Concentrations of plecanatide and its active metabolite in plasma are below the limit of quantitation after an oral dose of 3 mg. Therefore, the volume of distribution can not be calculated.
+DB13173	Following intraventricular infusions of 300 mg of cerliponase alfa, the median CSF volume of distribution at steady state was 245, 196 and 186 ml on day 1, week 5 and week 13, respectively.[A264354, L51319]
+DB13192	The pharmacokinetic profile of the human antihemophilic factor needed to be studied by the two-compartment theory as not all of it stays just in blood plasma. The central and peripheral volume of distribution in adults weight an average of 68 kg were 2.81 L and 1.90 L respectively.[A31392]
+DB13231	The majority of calcium absorbed (99%) is stored in the skeleton and teeth for structural integrity [F59].
+DB13761	Tilactase is not absorbed and thus the volume of distribution is not relevant.
+DB13853	Despite the medication being studied and discussed as early as the 1980s, detailed pharmacokinetic information about it is not readily accessible and limited new pharmacokinetic data has only been determined for the drug for the first time only very recently (as recently as 2007) [A32615]. Nevertheless, the poor absorption and bioavailability of anethole trithione suggests any kind of volume of distribution measurement may not be entirely accurate.
+DB13867	608L at steady state for intravenous administration of [DB08906][F4361]. Other reports suggest the mean volume of distribution at steady state is 661L[F4364]. A study of 24 healthy Caucasian males showed a volume of distribution at steady state of 704L following intravenous administration[A7490]. The volume of distribution of intravenous [DB00588] is 4.2L/kg[F4358][FDA Label]. A study of 24 healthy Caucasian males showed a volume of distribution at steady state of 577L following intravenous administration[A7490].
+DB13874	The mean volume of distribution (Vd) of enasidenib is 55.8 L (CV% 29).[L49981]
+DB13881	The drug is found to be distributed in the blood as well as the bone marrow. Blood to bone marrow partitioning suggested that tisagenlecleucel distribution in bone marrow was 44% of that present in blood at Day 28 while at Months 3 and 6 tisagenlecleucel distributed at 67% and 69%, respectively, indicating high distribution to bone marrow.[L41230]
+DB13886	IgG is distributed from the plasma to various other body compartments [L2227].
+DB13923	The apparent volume of distribution is 11.4 L when administered subcutaneously and there are reports indicating that this value can increase with increasing body weight.[A39524] When emicizumab is administered intravenously, the volume of distribution at steady state is 106 ml/kg.[F1947]
+DB13928	The volume of distribution of semaglutide is 8L to 9.4L. It crosses the placenta in rats.[A31425,L8681]
+DB13932	VN-rzyl was shown to be distributed in serum.[FDA label]
+DB13944	The volume of distribution following intravenous administration of testosterone is of approximately 1 L/kg.[L1155]
+DB13961	The volume of distribution of EPA is documented as being approximately 82 L [A18890].
+DB13968	The registered volume of distribution is reported to be of approximately 25-50 ml/kg. This value depends on the studied factor.[L2266]
+DB13985	The mean volume of distribution is 460 L (CV 54%). Within 4 hours of administration, distribution in kidneys, tumor lesions, liver, spleen, and, in some patients, pituitary gland and thyroid was observed. High uptake of the radiolabeled peptide in the pancreas in animal biodistribution studies was observed due to high expression of SSTR2 [L42160]. Co-administration of amino acids with lutetium Lu 177 dotatate may decrease the extent of drug distribution to the kidneys.
+DB14004	The geometric mean (CV%) volume of distribution is 10.8 L (24%) [L1858].
+DB14007	The volume of distribution of DPTA is 17 L.[T168]
+DB14012	Burosumab is comprised solely of amino acids and carbohydrates as a native immunoglobulin and is not likeluy to be eliminated by hepatic metabolic mechanisms. The metabolism of burosumab and elimination are expected to follow the immunoglobulin clearance pathways, which results in its degradation to smaller peptides and amino acids [L2347].
+DB14039	After a single 140 mg intravenous dose, the mean (SD) volume of distribution during the terminal phase (Vz) was estimated to be approximately 3.86 (0.77) L [FDA Label].
+DB14040	The central volume of distribution for eptinezumab is approximately 3.7 L.[L12318]
+DB14041	Fremanezumab has an apparent volume of distribution of approximately 6 liters which indicates very little distribution into tissue.[L11749]
+DB14042	The apparent volume of distribution of galcanezumab is 7.3 L, with 34% inter-individual variability.[L42060]
+DB14112	The volume of distribution was determined to be approximately 6630 mL [FDA Label].
+DB14126	Accumulation of tenofovir in plasma is related to the presence of nephrotoxic effects.[A178060] It is reported that tenofovir presents a volume of distribution of 0.813 L/kg.[A16539]
+DB14500	Potassium is present in almost all body tissues.[A32167,A32222] Approximately 98% of potassium is maintained intracellularly in muscular tissue, the liver, and red blood cells. The remainder is distributed extracellularly.[A186967]
+DB14509	Apparent volume of distribution is 0.7 to 1.0L/kg[FDA Label][L5858].
+DB14512	Steady state volume of distribution of 152L[FDA Label].
+DB14513	According to a pharmacokinetic review, the volume of distribution of magnesium sulphate when used to manage patients with pre-eclampsia and eclampsia ranged from 13.65 to 49.00 L.[A188087]
+DB14568	The apparent volume of distribution at steady state is 403 L in patients with relapsed or refractory AML, 504 L in patients with newly diagnosed AML who were also treated with azacitidine, and 706 L in patients with cholangiocarcinoma.[L41870]
+DB14582	The steady state volume of distribution of patisiran is 0.26 ± 0.20 L/kg observed with chronic dosing at 0.3 mg/kg every 3 weeks [FDA Label].
+DB14597	The apparent volume of distribution of lanadelumab is approximately 14 - 16 L depending on the dose administered.[L45108]
+DB14669	The volume of distribution of betamethasone in an intramuscular injection of 3mg betamethasone acetate and 3mg betamethasone phosphate is 226.00 ± 61.64 L.[A214277]
+DB14707	The volume of distribution (coefficient of variation, CV%) of cemiplimab at steady-state is 5.3 L (26%).[L39804]
+DB14713	Based on animal studies (mouse, rat, and monkey), inotersen rapidly distributes broadly to tissues, with the highest concentrations observed in the kidney and liver. Inotersen does not cross the blood-brain barrier. The apparent volume of distribution of inotersen at steady-state (mean and 90% confidence interval) is 293 (268, 320) L in patients with hATTR.[L49711]
+DB14723	Following intravenous administration to healthy subjects, the mean volume of distribution of larotrectinib at steady-state was approximately 48L.[L49816]
+DB14740	Data regarding the volume of distribution of hyaluronidase are not readily available.[L13338]
+DB14754	199L[FDA Label]. Other studies have found the volume of distribution to be 158.2L ± 37.3L in fasted subjects and 159.8L ± 38.9L in fed subjects[A176744].
+DB14761	Data regarding the volume of distribution of remdesivir is not readily available.
+DB14762	The estimated steady-state volume of distribution (inter-subject CV%) was 11.2 L (34%) in subjects with plaque psoriasis, and 7.68 L (64%) in subjects with Crohn’s disease.[L39885]
+DB14766	The mean apparent volume of distribution of etrasimod is 66 (24) L.[L48496]
+DB14811	The predicted volume of distribution of isatuximab is 8.13 L.[L12099]
+DB14840	The mean volume of distribution of ripretinib is 307 L.[L13769]
+DB14864	Data regarding the volume of distribution is not readily available.[L9089]
+DB14901	The apparent volume of distribution was approximately 500 L following subcutaneous administration of a single 284 mg dose of inclisiran in healthy adults. According to non-clinical studies, inclisiran is highly taken up by the liver.[L30468]
+DB14910	The geometric mean total volume of distribution in patients with ulcerative colitis was approximately 4.83 L.[L48646]
+DB14921	Through the use of a simple 4-species (mouse, rat, dog, and cynomolgus monkey) allometric scaling of unbound blood steady-state volume of distribution, the human volume of distribution of mavacamten is predicted to be 9.5 L/kg.[A247155]
+DB14960	Following subcutaneous administration of 0.66 mg/kg/wk in pediatric patients with growth hormone deficiency, the apparent central volume of distribution (Vc) was 0.812 L/kg and the apparent peripheral volume of distribution (Vt) was 0.169 L/kg. Somatrogon does not accumulate after once-weekly administration.[L39362]
+DB14962	The estimated volume of distribution of trastuzumab deruxtecan in the central compartment is 2.77 L, according to a population based pharmacokinetic study.[L10842] Pharmacokinetic studies found that the unchanged drug is distributed in the blood and is not significantly retained in tissues.[A188979]
+DB14973	After intravenous administration, the volume of distribution of abrocitinib was approximately 100 L.[L39769]
+DB14999	The average state volume of distribution for beta interferon is 0.25 L/kg to 2.88 L/kg.[L12081,L12096] Another reference mentions a volume of distribution of 120 L.[A191859] Beta interferon is distributed throughout the body after extravasation across the vascular wall into the tissue after injection. It likely does not cross the blood-brain barrier, and it is unclear whether beta interferon crosses the placenta.[A191859]
+DB15011	Avacopan has an apparent volume of distribution of 345 L.[L38919]
+DB15035	The geometric mean (%CV) apparent steady-state Vd is 881 (95%) L. The blood-to­ plasma ratio is about 0.7 to 0.8.[L10163]
+DB15044	The total volume of distribution of tafasitamab following intravenous injection is approximately 9.3 L.[L15292]
+DB15090	Tezepelumab has a central V<sub>d</sub> of 3.9 L and a peripheral V<sub>d</sub> of 2.2 L (for a 70 kg individual).[L39504]
+DB15091	The volume of distribution of upadacitinib in a patient with rheumatoid arthritis and a body weight of 74 kg is estimated to be 224 L following oral administration of an extended-release formula.[L10905] In a pharmacokinetic study consisting of healthy volunteers receiving the extended-release formulation, the steady-state volume of distribution was 294 L.[A184043] Upadacitinib partitions similarly between plasma and blood cellular components with a blood to plasma ratio of 1.0.[L10896]
+DB15102	The apparent volume of distribution was 235 L (60.8% CV) following a single oral dose of 13.5 mg pemigatinib.[L13050]
+DB15171	Following subcutaneous administration, the mean steady-state volume of distribution was 9.5 L.[A246260] The mean apparent steady-state volume of distribution of tirzepatide following subcutaneous administration in patients with type 2 diabetes mellitus was approximately 10.3 L.[L41815]
+DB15233	The mean apparent volume of distribution is 1200L.[L40363]
+DB15270	The volume of distribution of efgartigimod alfa ranges from 15 to 20 liters.[L39496]
+DB15283	The geometric mean (%CV) steady-state volume of distribution is 7.56 L (24%).[L39985]
+DB15305	Following oral administration, risdiplam distributes well into the central nervous system and peripheral tissues.[A192750] The apparent volume of distribution at steady-state is 6.3 L/kg.[L15336]
+DB15328	The apparent central volume of distribution following oral administration is approximately 350 L.[L10926]
+DB15395	The mean (CV%) steady-state volume of distribution of elranatamab was 7.76 L (33%).[L47815]
+DB15401	The apparent volume of distribution of danicopan for a 75 kg person was 395 liters.[L50381]
+DB15463	The steady-state volume of distribution of belzutifan following oral administration is approximately 130 L.[L35995]
+DB15528	There is limited pharmacokinetic information on onasemnogene abeparvovec. When biodistribution was evaluated in autopsy studies, the highest levels of vector DNA were found in the liver. Vector DNA was also detected in the spleen, heart, pancreas, inguinal lymph node, skeletal muscles, peripheral nerves, kidney, lung, intestines, spinal cord, brain, and thymus.[L9194]
+DB15566	The volume of distribution of the active metabolite, prednisolone, is 0.22/0.7L/kg.[L9449]
+DB15568	Adagrasib has an apparent volume of distribution of 942 L.[L44361]
+DB15569	The volume of distribution of sotorasib is 211 L.[L34288]
+DB15617	Ferric derisomaltose or released iron that was released is found in cells of the reticuloendothelial system (RES). It is found to be highly concentrated in the liver and spleen.[L11617] The volume of distribution of other forms of intravenous iron is 3L, on average, in a 70 kg adult.[A32524] Though the specific volume of distribution of ferric derisomaltose is not readily available in the literature, it is likely similar to other intravenous forms of iron.[A32524]
+DB15626	Based on the population pharmacokinetic analysis, the typical total volume of distribution at steady state was 6.4 L.[L43090]
+DB15627	At steady-state, the mean volume of distribution of dostarlimab is 5.3L.[L33320]
+DB15654	There is limited pharmacokinetic information.
+DB15673	The steady state volume of distribution was 976 L in heavily treatment-experienced patients with an HIV-1 infection.[L42990]
+DB15685	Selpercatinib has an apparent volume of distribution of 191 L; the volume of distribution increases with increasing body weight.[L13604]
+DB15719	The mean steady state volume of distribution of belantamab mafodotin was 11 L.[L15326]
+DB15762	Satralizumab is subject to biphasic distribution - the estimated volume of distribution for the central and peripheral compartments are 3.46 L and 2.07 L, respectively.[L15546]
+DB15766	At steady-state, retifanlimab has a mean volume of distribution of 6.0 L.[L45603]
+DB15822	Pralsetinib has a mean apparent volume of distribution of 228 L (CV 75%).[L15986]
+DB15874	The volume of distribution at steady state in non end stage renal disease patients was approximately 17% of body weight regardless of sex.[A220338,L16398]
+DB15935	The apparent central volume of distribution based on population estimate is 4.9 L.[L23519]
+DB15982	The blood to plasma ratio was approximately 0.92 following a single 300 mg dose administration of radiolabeled berotralstat.[L26661]
+DB16098	The mean apparent volume of distribution of atogepant is 292 L.[L38739]
+DB16165	The volume of distribution of finerenone as steady state is 52.6L.[L34739]
+DB16199	Eplontersen is expected to distribute primarily to the liver and kidney cortex after subcutaneous dosing. The population estimate for the apparent central volume of distribution is 12 L and the apparent peripheral volume of distribution is 11,100 L.[L49479]
+DB16200	After administration of iptacopan 200 mg twice daily, the apparent volume of distribution at steady state was approximately 288 L.[L49066]
+DB16258	For an infant weighing 5 kg, nirsevimab has a central and peripheral volume of distribution of 249 mL and 241 mL, respectively. The volume of distribution of nirsevimab increases with body weight.[L44146]
+DB16371	Following intravenous administration, population pharmacokinetic modeling estimated the central and peripheral volumes of distribution to be 3.33 L and 2.18 L, respectively, with an intercompartmental clearance of 0.674 L/day.[L45698]
+DB16394	Tixagevimab has an apparent volume of distribution of 7.7 ± 1.97 L.[L39411]
+DB16650	The volume of distribution of deucravacitinib at steady state is 140 L.[L43150]
+DB16655	The mean (CV%) volume of distribution of teclistamab was 5.63 L (29%). The volume of distribution of teclistamab increases with increasing body weight.[L43622]
+DB16672	Epcoritamab has an apparent total volume of distribution of 25.6 L.[L46516]
+DB16678	The geometric mean (CV%) volume of distribution of talquetamab was 10.1 L (25%).[L47765]
+DB16691	The mean volume of distribution of nirmatrelvir, when given with ritonavir, is 104.7 liters.[L39544]
+DB16693	According to population pharmacokinetic modelling, the steady-state volume of distribution of insulin icodec is 9.79 L.[L50758]
+DB16694	The volume of distribution in patients with PNH is 3.9 L.[L34095]
+DB16695	The mean volume of distribution of amivantamab-vmjw is 5.13 ±1.78 L.[L34193]
+DB16699	Based on a population pharmacokinetic model estimation, the apparent volume of distribution of vutrisiran is 10.1 L.[L42065]
+DB16703	Following a single oral dose of belumosudil in healthy subjects, the mean geometric volume of distribution was 184 L.[L34749]
+DB16778	The mean volume of distribution (%CV) is 123 L (78.1%). Within 2.5 hours of administration, lutetium Lu 177 vipivotide tetraxetan distributes to gastrointestinal tract, liver, lungs, kidneys, heart wall, bone marrow, and salivary glands.[L41280]
+DB17097	The mean (CV%) volume of distribution at steady-state of vorasidenib is 3,930 L (40%).[L51139] Vorasidenib penetrates the blood-brain barrier: The brain tumour-to-plasma concentration ratio is 1.6.[L51139]
+DB17256	At steady-state, the volume of distribution of tarlatamab-dlle is 8.6 liters.[L50743]
+DB17447	The estimated geometric mean (CV%) of volume of distribution at steady-state (Vdss) of linvoseltamab is 7.05 L (33.6%).[L53348]
+DB17831	There is no information available.

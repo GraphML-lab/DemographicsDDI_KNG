@@ -1,0 +1,1529 @@
+id,CAS_ID,drug_type
+DB00002,205923-56-4,biotech
+DB00003,143831-71-4,biotech
+DB00005,185243-69-0,biotech
+DB00006,128270-60-0,small molecule
+DB00007,53714-56-0,biotech
+DB00008,198153-51-4,biotech
+DB00009,105857-23-6,biotech
+DB00012,209810-58-2,biotech
+DB00014,65807-02-5,small molecule
+DB00016,11096-26-7,biotech
+DB00019,208265-92-3,biotech
+DB00020,123774-72-1,biotech
+DB00026,143090-92-0,biotech
+DB00027,1405-97-6,small molecule
+DB00028,308067-58-5,biotech
+DB00030,11061-68-0,biotech
+DB00031,191588-94-0,biotech
+DB00035,16679-58-6,small molecule
+DB00036,102786-61-8,biotech
+DB00040,16941-32-5,biotech
+DB00043,242138-07-4,biotech
+DB00044,152923-57-4,biotech
+DB00046,133107-64-9,biotech
+DB00047,160337-95-1,biotech
+DB00050,120287-85-6,small molecule
+DB00051,331731-18-1,biotech
+DB00053,154248-97-2,biotech
+DB00059,130167-69-0,biotech
+DB00060,145258-61-3,biotech
+DB00062,9048-46-8,biotech
+DB00065,170277-31-3,biotech
+DB00066,146479-72-3,biotech
+DB00067,11000-17-2,biotech
+DB00068,145155-23-3,biotech
+DB00071,12584-58-6,biotech
+DB00072,180288-69-1,biotech
+DB00073,174722-31-7,biotech
+DB00074,179045-86-4,biotech
+DB00080,103060-53-3,small molecule
+DB00082,218620-50-9,biotech
+DB00083,93384-43-1,biotech
+DB00085,53608-75-6,biotech
+DB00087,216503-57-0,biotech
+DB00090,210589-09-6,biotech
+DB00091,59865-13-3,small molecule
+DB00098,308067-60-9,biotech
+DB00099,121181-53-1,biotech
+DB00103,,biotech
+DB00104,83150-76-9,biotech
+DB00105,98530-12-2,biotech
+DB00107,50-56-6,biotech
+DB00108,189261-10-7,biotech
+DB00110,188039-54-5,biotech
+DB00112,216974-75-3,biotech
+DB00115,68-19-9,small molecule
+DB00120,63-91-2,small molecule
+DB00121,58-85-5,small molecule
+DB00123,56-87-1,small molecule
+DB00125,74-79-3,small molecule
+DB00126,50-81-7,small molecule
+DB00131,61-19-8,small molecule
+DB00135,60-18-4,small molecule
+DB00136,32222-06-3,small molecule
+DB00140,83-88-5,small molecule
+DB00143,70-18-8,small molecule
+DB00145,56-40-6,small molecule
+DB00148,57-00-1,small molecule
+DB00150,73-22-3,small molecule
+DB00152,70-16-6,small molecule
+DB00153,50-14-6,small molecule
+DB00155,372-75-8,small molecule
+DB00156,72-19-5,small molecule
+DB00158,59-30-3,small molecule
+DB00159,10417-94-4,small molecule
+DB00162,68-26-8,small molecule
+DB00163,59-02-9,small molecule
+DB00165,65-23-6,small molecule
+DB00169,67-97-0,small molecule
+DB00170,58-27-5,small molecule
+DB00171,56-65-5,small molecule
+DB00175,81093-37-0,small molecule
+DB00176,54739-18-3,small molecule
+DB00177,137862-53-4,small molecule
+DB00178,87333-19-5,small molecule
+DB00181,1134-47-0,small molecule
+DB00182,300-62-9,small molecule
+DB00184,54-11-5,small molecule
+DB00186,846-49-1,small molecule
+DB00187,81147-92-4,small molecule
+DB00188,179324-69-7,small molecule
+DB00190,28860-95-9,small molecule
+DB00193,27203-92-5,small molecule
+DB00195,63659-18-7,small molecule
+DB00196,86386-73-4,small molecule
+DB00198,196618-13-0,small molecule
+DB00199,114-07-8,small molecule
+DB00200,13422-51-0,small molecule
+DB00201,58-08-2,small molecule
+DB00202,306-40-1,small molecule
+DB00203,139755-83-2,small molecule
+DB00207,83905-01-5,small molecule
+DB00209,47608-32-2,small molecule
+DB00211,42794-76-3,small molecule
+DB00213,102625-70-7,small molecule
+DB00215,59729-33-8,small molecule
+DB00216,143322-58-1,small molecule
+DB00218,151096-09-2,small molecule
+DB00220,159989-64-7,small molecule
+DB00222,93479-97-1,small molecule
+DB00223,2557-49-5,small molecule
+DB00225,131410-48-5,small molecule
+DB00227,75330-75-5,small molecule
+DB00230,148553-50-8,small molecule
+DB00231,846-50-4,small molecule
+DB00233,65-49-6,small molecule
+DB00235,78415-72-2,small molecule
+DB00242,4291-63-8,small molecule
+DB00243,95635-55-5,small molecule
+DB00244,89-57-6,small molecule
+DB00245,86-13-5,small molecule
+DB00246,146939-27-7,small molecule
+DB00248,81409-90-7,small molecule
+DB00250,80-08-0,small molecule
+DB00252,57-41-0,small molecule
+DB00254,564-25-0,small molecule
+DB00257,23593-75-1,small molecule
+DB00259,63-74-1,small molecule
+DB00260,68-41-7,small molecule
+DB00264,51384-51-1,small molecule
+DB00268,91374-21-9,small molecule
+DB00271,117-96-4,small molecule
+DB00273,97240-79-4,small molecule
+DB00275,144689-24-7,small molecule
+DB00276,51264-14-3,small molecule
+DB00277,58-55-9,small molecule
+DB00278,74863-84-6,small molecule
+DB00279,6893-02-3,small molecule
+DB00281,137-58-6,small molecule
+DB00282,40391-99-9,small molecule
+DB00284,56180-94-0,small molecule
+DB00285,93413-69-5,small molecule
+DB00286,12126-59-9,small molecule
+DB00287,157283-68-6,small molecule
+DB00288,51022-69-6,small molecule
+DB00289,83015-26-3,small molecule
+DB00290,11056-06-7,small molecule
+DB00291,305-03-3,small molecule
+DB00292,33125-97-2,small molecule
+DB00293,112887-68-0,small molecule
+DB00294,54048-10-1,small molecule
+DB00295,57-27-2,small molecule
+DB00296,84057-95-4,small molecule
+DB00297,38396-39-3,small molecule
+DB00300,201341-05-1,small molecule
+DB00301,5250-39-5,small molecule
+DB00302,1197-18-8,small molecule
+DB00303,153832-46-3,small molecule
+DB00305,50-07-7,small molecule
+DB00310,77-36-1,small molecule
+DB00312,76-74-4,small molecule
+DB00313,99-66-1,small molecule
+DB00315,139264-17-8,small molecule
+DB00316,103-90-2,small molecule
+DB00317,184475-35-2,small molecule
+DB00318,76-57-3,small molecule
+DB00319,66258-76-2,small molecule
+DB00320,511-12-6,small molecule
+DB00321,50-48-6,small molecule
+DB00324,426-13-1,small molecule
+DB00327,466-99-9,small molecule
+DB00328,53-86-1,small molecule
+DB00330,74-55-5,small molecule
+DB00331,657-24-9,small molecule
+DB00332,60205-81-4,small molecule
+DB00333,76-99-3,small molecule
+DB00334,132539-06-1,small molecule
+DB00335,29122-68-7,small molecule
+DB00337,137071-32-0,small molecule
+DB00338,73590-58-6,small molecule
+DB00341,83881-51-0,small molecule
+DB00343,42399-41-7,small molecule
+DB00346,81403-80-7,small molecule
+DB00348,104206-65-7,small molecule
+DB00349,22316-47-8,small molecule
+DB00350,38304-91-5,small molecule
+DB00351,595-33-5,small molecule
+DB00355,78110-38-0,small molecule
+DB00356,95-25-0,small molecule
+DB00359,68-35-9,small molecule
+DB00360,62989-33-7,small molecule
+DB00361,71486-22-1,small molecule
+DB00363,5786-21-0,small molecule
+DB00364,54182-58-0,small molecule
+DB00366,469-21-6,small molecule
+DB00367,797-63-7,small molecule
+DB00368,51-41-2,small molecule
+DB00369,113852-37-2,small molecule
+DB00370,85650-52-8,small molecule
+DB00373,26839-75-8,small molecule
+DB00374,81846-19-7,small molecule
+DB00375,26658-42-4,small molecule
+DB00381,88150-42-9,small molecule
+DB00384,396-01-0,small molecule
+DB00388,59-42-7,small molecule
+DB00390,20830-75-5,small molecule
+DB00393,66085-59-4,small molecule
+DB00394,5534-09-8,small molecule
+DB00396,57-83-0,small molecule
+DB00398,284461-73-0,small molecule
+DB00399,118072-93-8,small molecule
+DB00402,138729-47-2,small molecule
+DB00404,28981-97-7,small molecule
+DB00405,132-21-8,small molecule
+DB00408,1977-10-2,small molecule
+DB00410,12650-69-0,small molecule
+DB00412,122320-73-4,small molecule
+DB00413,104632-26-0,small molecule
+DB00415,69-53-4,small molecule
+DB00417,87-08-1,small molecule
+DB00420,58-40-2,small molecule
+DB00421,52-01-7,small molecule
+DB00422,113-45-1,small molecule
+DB00424,101-31-5,small molecule
+DB00425,82626-48-0,small molecule
+DB00426,104227-87-4,small molecule
+DB00432,70-00-8,small molecule
+DB00433,58-38-8,small molecule
+DB00434,129-03-3,small molecule
+DB00435,10102-43-9,small molecule
+DB00437,315-30-0,small molecule
+DB00438,72558-82-8,small molecule
+DB00440,738-70-5,small molecule
+DB00441,95058-81-4,small molecule
+DB00442,142217-69-4,small molecule
+DB00443,378-44-9,small molecule
+DB00445,56420-45-2,small molecule
+DB00448,103577-45-3,small molecule
+DB00451,51-48-9,small molecule
+DB00454,57-42-1,small molecule
+DB00455,79794-75-5,small molecule
+DB00457,19216-56-9,small molecule
+DB00458,50-49-7,small molecule
+DB00459,55079-83-9,small molecule
+DB00461,42924-53-8,small molecule
+DB00464,139-88-8,small molecule
+DB00465,74103-06-3,small molecule
+DB00468,130-95-0,small molecule
+DB00471,158966-92-8,small molecule
+DB00472,54910-89-3,small molecule
+DB00475,58-25-3,small molecule
+DB00476,116539-59-4,small molecule
+DB00477,50-53-3,small molecule
+DB00479,37517-28-5,small molecule
+DB00480,191732-72-6,small molecule
+DB00481,84449-90-1,small molecule
+DB00482,169590-42-5,small molecule
+DB00484,59803-98-4,small molecule
+DB00486,51022-71-0,small molecule
+DB00489,3930-20-9,small molecule
+DB00490,36505-84-7,small molecule
+DB00492,98048-97-6,small molecule
+DB00493,63527-52-6,small molecule
+DB00494,130929-57-6,small molecule
+DB00495,30516-87-1,small molecule
+DB00497,76-42-6,small molecule
+DB00501,51481-61-9,small molecule
+DB00502,52-86-8,small molecule
+DB00512,1404-90-6,small molecule
+DB00514,125-71-3,small molecule
+DB00515,15663-27-1,small molecule
+DB00519,87679-37-6,small molecule
+DB00520,162808-62-0,small molecule
+DB00523,5300-03-8,small molecule
+DB00524,17560-51-9,small molecule
+DB00525,2398-96-1,small molecule
+DB00526,61825-94-3,small molecule
+DB00529,4428-95-9,small molecule
+DB00530,183321-74-6,small molecule
+DB00531,50-18-0,small molecule
+DB00533,162011-90-7,small molecule
+DB00537,85721-33-1,small molecule
+DB00540,72-69-5,small molecule
+DB00541,57-22-7,small molecule
+DB00544,51-21-8,small molecule
+DB00545,155-97-5,small molecule
+DB00547,382-67-2,small molecule
+DB00548,123-99-9,small molecule
+DB00550,51-52-5,small molecule
+DB00553,298-81-7,small molecule
+DB00554,36322-90-4,small molecule
+DB00555,84057-84-1,small molecule
+DB00556,76-19-7,small molecule
+DB00557,68-88-2,small molecule
+DB00559,147536-97-8,small molecule
+DB00560,220620-09-7,small molecule
+DB00563,59-05-2,small molecule
+DB00564,298-46-4,small molecule
+DB00567,15686-71-2,small molecule
+DB00569,104993-28-4,small molecule
+DB00570,865-21-4,small molecule
+DB00571,525-66-6,small molecule
+DB00572,51-55-8,small molecule
+DB00573,29679-58-1,small molecule
+DB00575,4205-90-7,small molecule
+DB00577,124832-26-4,small molecule
+DB00581,4618-18-2,small molecule
+DB00582,137234-62-9,small molecule
+DB00584,75847-73-3,small molecule
+DB00585,76963-41-2,small molecule
+DB00586,15307-86-5,small molecule
+DB00588,80474-14-2,small molecule
+DB00589,18016-80-3,small molecule
+DB00590,74191-85-8,small molecule
+DB00591,67-73-2,small molecule
+DB00592,110-85-0,small molecule
+DB00593,77-67-8,small molecule
+DB00594,2609-46-3,small molecule
+DB00596,98651-66-2,small molecule
+DB00597,120066-54-8,small molecule
+DB00598,36894-69-6,small molecule
+DB00601,165800-03-3,small molecule
+DB00602,70288-86-7,small molecule
+DB00603,71-58-9,small molecule
+DB00604,81098-60-4,small molecule
+DB00605,38194-50-2,small molecule
+DB00608,54-05-7,small molecule
+DB00611,42408-82-2,small molecule
+DB00612,66722-44-9,small molecule
+DB00615,72559-06-9,small molecule
+DB00619,152459-95-5,small molecule
+DB00620,124-94-7,small molecule
+DB00623,69-23-8,small molecule
+DB00624,58-22-0,small molecule
+DB00625,154598-52-4,small molecule
+DB00626,1405-87-4,small molecule
+DB00627,59-67-6,small molecule
+DB00630,66376-36-1,small molecule
+DB00633,113775-47-6,small molecule
+DB00634,144-80-9,small molecule
+DB00635,53-03-2,small molecule
+DB00636,637-07-0,small molecule
+DB00638,9005-80-5,biotech
+DB00641,79902-63-9,small molecule
+DB00642,137281-23-3,small molecule
+DB00643,31431-39-7,small molecule
+DB00644,33515-09-2,biotech
+DB00646,1400-61-9,small molecule
+DB00648,53-19-0,small molecule
+DB00650,58-05-9,small molecule
+DB00652,359-83-1,small molecule
+DB00653,7487-88-9,small molecule
+DB00654,130209-82-4,small molecule
+DB00655,53-16-7,small molecule
+DB00656,19794-93-5,small molecule
+DB00658,52757-95-6,small molecule
+DB00661,52-53-9,small molecule
+DB00662,138-56-7,small molecule
+DB00666,76932-56-4,small molecule
+DB00668,51-43-4,small molecule
+DB00669,103628-46-2,small molecule
+DB00671,79350-37-1,small molecule
+DB00673,170729-80-3,small molecule
+DB00674,357-70-0,small molecule
+DB00675,10540-29-1,small molecule
+DB00676,120-51-4,small molecule
+DB00678,114798-26-4,small molecule
+DB00679,50-52-2,small molecule
+DB00681,1397-89-3,small molecule
+DB00682,81-81-2,small molecule
+DB00683,59467-70-8,small molecule
+DB00684,32986-56-4,small molecule
+DB00686,37300-21-3,small molecule
+DB00687,127-31-1,small molecule
+DB00688,128794-94-5,small molecule
+DB00690,17617-23-1,small molecule
+DB00692,50-60-2,small molecule
+DB00694,20830-81-3,small molecule
+DB00695,54-31-9,small molecule
+DB00696,113-15-5,small molecule
+DB00697,51322-75-9,small molecule
+DB00698,67-20-9,small molecule
+DB00700,107724-20-9,small molecule
+DB00702,337376-15-5,small molecule
+DB00703,554-57-4,small molecule
+DB00704,16590-41-3,small molecule
+DB00706,106133-20-4,small molecule
+DB00709,134678-17-4,small molecule
+DB00712,5104-49-4,small molecule
+DB00714,58-00-4,small molecule
+DB00715,61869-08-7,small molecule
+DB00717,68-22-4,small molecule
+DB00719,3964-81-6,small molecule
+DB00720,10596-23-3,small molecule
+DB00721,59-46-1,small molecule
+DB00722,76547-98-3,small molecule
+DB00724,99011-02-6,small molecule
+DB00727,55-63-0,small molecule
+DB00728,143558-00-3,small molecule
+DB00734,106266-06-2,small molecule
+DB00736,119141-88-7,small molecule
+DB00738,100-33-4,small molecule
+DB00740,1744-22-5,small molecule
+DB00741,50-23-7,small molecule
+DB00742,69-65-8,small molecule
+DB00743,113662-23-0,small molecule
+DB00745,68693-11-8,small molecule
+DB00746,70-51-9,small molecule
+DB00747,51-34-3,small molecule
+DB00750,721-50-6,small molecule
+DB00752,155-09-9,small molecule
+DB00753,26675-46-7,small molecule
+DB00755,302-79-4,small molecule
+DB00758,113665-84-2,small molecule
+DB00759,60-54-8,small molecule
+DB00760,96036-03-2,small molecule
+DB00761,7447-40-7,small molecule
+DB00762,97682-44-5,small molecule
+DB00763,60-56-0,small molecule
+DB00764,105102-22-5,small molecule
+DB00766,58001-44-8,small molecule
+DB00768,113806-05-6,small molecule
+DB00773,33419-42-0,small molecule
+DB00776,28721-07-5,small molecule
+DB00780,51-71-8,small molecule
+DB00782,298-50-0,small molecule
+DB00783,50-28-2,small molecule
+DB00784,61-68-7,small molecule
+DB00787,59277-89-3,small molecule
+DB00788,22204-53-1,small molecule
+DB00789,80529-93-7,small molecule
+DB00790,82834-16-0,small molecule
+DB00794,125-33-7,small molecule
+DB00795,599-79-1,small molecule
+DB00796,145040-37-5,small molecule
+DB00798,1403-66-3,small molecule
+DB00799,118292-40-3,small molecule
+DB00803,1066-17-7,biotech
+DB00804,77-19-0,small molecule
+DB00806,6493-05-6,small molecule
+DB00807,499-67-2,small molecule
+DB00808,26807-65-8,small molecule
+DB00811,36791-04-5,small molecule
+DB00813,437-38-7,small molecule
+DB00814,71125-38-7,small molecule
+DB00818,2078-54-8,small molecule
+DB00819,59-66-5,small molecule
+DB00820,171596-29-5,small molecule
+DB00828,23155-02-4,small molecule
+DB00829,439-14-5,small molecule
+DB00831,117-89-5,small molecule
+DB00833,53994-73-3,small molecule
+DB00834,84371-65-3,small molecule
+DB00836,53179-11-6,small molecule
+DB00841,34368-04-2,small molecule
+DB00842,604-75-1,small molecule
+DB00843,120014-06-4,small molecule
+DB00845,2030-63-9,small molecule
+DB00847,60-23-1,small molecule
+DB00851,4342-03-4,small molecule
+DB00852,90-82-4,small molecule
+DB00853,85622-93-1,small molecule
+DB00857,91161-71-6,small molecule
+DB00859,52-67-5,small molecule
+DB00860,50-24-8,small molecule
+DB00863,66357-35-5,small molecule
+DB00864,104987-11-3,small molecule
+DB00868,104-31-4,small molecule
+DB00871,23031-25-6,small molecule
+DB14596,82034-46-6,small molecule
+DB00874,93-14-1,small molecule
+DB00875,2709-56-0,small molecule
+DB00877,53123-88-9,small molecule
+DB00878,55-56-1,small molecule
+DB00879,143491-57-0,small molecule
+DB00881,85441-61-8,small molecule
+DB00883,87-33-2,small molecule
+DB00884,105462-24-6,small molecule
+DB00888,51-75-2,small molecule
+DB00889,109889-09-0,small molecule
+DB00893,9004-66-4,small molecule
+DB00897,28911-01-5,small molecule
+DB00898,64-17-5,small molecule
+DB00899,132875-61-7,small molecule
+DB00904,99614-02-5,small molecule
+DB00905,155206-00-1,small molecule
+DB00907,50-36-2,small molecule
+DB00911,19387-91-8,small molecule
+DB00912,135062-02-1,small molecule
+DB00915,768-94-5,small molecule
+DB00916,443-48-1,small molecule
+DB00917,363-24-6,small molecule
+DB00918,154323-57-6,small molecule
+DB00920,34580-13-7,small molecule
+DB00921,52485-79-7,small molecule
+DB00924,303-53-7,small molecule
+DB00927,76824-35-6,small molecule
+DB00928,320-67-2,small molecule
+DB00929,59122-46-2,small molecule
+DB00930,182815-43-6,small molecule
+DB00935,1491-59-4,small molecule
+DB00936,69-72-7,small molecule
+DB00938,89365-50-4,small molecule
+DB00945,50-78-2,small molecule
+DB00947,129453-61-8,small molecule
+DB00950,83799-24-0,small molecule
+DB00951,54-85-3,small molecule
+DB00952,121679-13-8,small molecule
+DB00953,144034-80-0,small molecule
+DB00956,125-29-1,small molecule
+DB00957,35189-28-7,small molecule
+DB00958,41575-94-4,small molecule
+DB00959,83-43-2,small molecule
+DB00960,13523-86-9,small molecule
+DB00961,96-88-8,small molecule
+DB00966,144701-48-4,small molecule
+DB00967,100643-71-8,small molecule
+DB00970,50-76-0,small molecule
+DB00972,58581-89-8,small molecule
+DB00973,163222-33-1,small molecule
+DB00975,58-32-2,small molecule
+DB00977,57-63-6,small molecule
+DB00979,512-15-2,small molecule
+DB00982,4759-48-2,small molecule
+DB00983,73573-87-2,small molecule
+DB00985,523-87-5,small molecule
+DB00986,740028-90-4,small molecule
+DB00987,147-94-4,small molecule
+DB00988,51-61-6,small molecule
+DB00989,123441-03-2,small molecule
+DB00990,107868-30-4,small molecule
+DB00992,33320-16-0,small molecule
+DB00993,446-86-6,small molecule
+DB00996,60142-96-3,small molecule
+DB00997,23214-92-8,small molecule
+DB00998,158747-02-5,small molecule
+DB00999,58-93-5,small molecule
+DB01001,18559-94-9,small molecule
+DB01003,16110-51-3,small molecule
+DB01004,82410-32-0,small molecule
+DB01005,127-07-1,small molecule
+DB01006,112809-51-5,small molecule
+DB01008,55-98-1,small molecule
+DB01009,22071-15-4,small molecule
+DB01012,226256-56-0,small molecule
+DB01013,25122-46-7,small molecule
+DB01015,723-46-6,small molecule
+DB01016,10238-21-8,small molecule
+DB01017,10118-90-8,small molecule
+DB01018,29110-47-2,small molecule
+DB01022,84-80-0,small molecule
+DB01024,24280-93-1,small molecule
+DB01026,65277-42-1,small molecule
+DB01028,76-38-0,small molecule
+DB01029,138402-11-6,small molecule
+DB01030,123948-87-8,small molecule
+DB01032,57-66-9,small molecule
+DB01033,50-44-2,small molecule
+DB01035,51-06-9,small molecule
+DB01036,124937-51-5,small molecule
+DB01039,49562-28-9,small molecule
+DB01041,50-35-1,small molecule
+DB01042,148-82-3,small molecule
+DB01043,19982-08-2,small molecule
+DB01044,112811-59-3,small molecule
+DB01045,13292-46-1,small molecule
+DB01046,136790-76-6,small molecule
+DB01047,356-12-7,small molecule
+DB01048,136470-78-5,small molecule
+DB01050,15687-27-1,small molecule
+DB01053,61-33-6,small molecule
+DB01058,55268-74-1,small molecule
+DB01060,26787-78-0,small molecule
+DB01062,5633-20-5,small molecule
+DB01065,73-31-4,small molecule
+DB01068,1622-61-3,small molecule
+DB01069,60-87-7,small molecule
+DB01072,198904-31-3,small molecule
+DB01073,21679-14-1,small molecule
+DB01075,58-73-1,small molecule
+DB01076,134523-00-5,small molecule
+DB01080,68506-86-5,small molecule
+DB01083,96829-58-2,small molecule
+DB01085,92-13-7,small molecule
+DB01086,94-09-7,small molecule
+DB01095,93957-54-1,small molecule
+DB01097,75706-12-6,small molecule
+DB01098,287714-41-4,small molecule
+DB01099,2022-85-7,small molecule
+DB01101,154361-50-9,small molecule
+DB01104,79617-96-2,small molecule
+DB01107,125-64-4,small molecule
+DB01109,9005-49-6,small molecule
+DB01110,22916-47-8,small molecule
+DB01112,55268-75-2,small molecule
+DB01114,132-22-9,small molecule
+DB01115,21829-25-4,small molecule
+DB01117,95233-18-4,small molecule
+DB01118,1951-25-3,small molecule
+DB01119,364-98-7,small molecule
+DB01120,21187-98-4,small molecule
+DB01126,164656-23-9,small molecule
+DB01128,90357-06-5,small molecule
+DB01129,117976-89-3,small molecule
+DB01136,72956-09-3,small molecule
+DB01137,100986-85-4,small molecule
+DB01140,50370-12-2,small molecule
+DB01142,1668-19-5,small molecule
+DB01147,61-72-3,small molecule
+DB01150,92665-29-7,small molecule
+DB01151,50-47-5,small molecule
+DB01156,34911-55-2,small molecule
+DB01159,151-67-7,small molecule
+DB01162,63590-64-7,small molecule
+DB01164,10043-52-4,small molecule
+DB01167,84625-61-6,small molecule
+DB01168,671-16-9,small molecule
+DB01169,1327-53-3,small molecule
+DB01171,71320-77-9,small molecule
+DB01173,83-98-7,small molecule
+DB01174,50-06-6,small molecule
+DB01175,128196-01-0,small molecule
+DB01177,58957-92-9,small molecule
+DB01181,3778-73-2,small molecule
+DB01182,54063-53-5,small molecule
+DB01183,465-65-6,small molecule
+DB01184,57808-66-9,small molecule
+DB01188,29342-05-0,small molecule
+DB01190,18323-44-9,small molecule
+DB01192,76-41-5,small molecule
+DB01193,37517-30-9,small molecule
+DB01194,138890-62-7,small molecule
+DB01195,54143-55-4,small molecule
+DB01197,62571-86-2,small molecule
+DB01198,43200-80-2,small molecule
+DB01200,25614-03-3,small molecule
+DB01202,102767-28-2,small molecule
+DB01203,42200-33-9,small molecule
+DB01204,65271-80-9,small molecule
+DB01205,78755-81-4,small molecule
+DB01206,13010-47-4,small molecule
+DB01211,81103-11-9,small molecule
+DB01212,73384-59-5,small molecule
+DB01213,7554-65-6,small molecule
+DB01216,98319-26-7,small molecule
+DB01217,120511-73-1,small molecule
+DB01220,80621-81-4,small molecule
+DB01221,6740-88-1,small molecule
+DB01222,51333-22-3,small molecule
+DB01224,111974-69-7,small molecule
+DB01225,9005-49-6,small molecule
+DB01229,33069-62-4,small molecule
+DB01233,364-62-5,small molecule
+DB01234,50-02-2,small molecule
+DB01235,59-92-7,small molecule
+DB01236,28523-86-6,small molecule
+DB01238,129722-12-9,small molecule
+DB01240,35121-78-9,small molecule
+DB01242,303-49-1,small molecule
+DB01248,114977-28-5,small molecule
+DB01249,92339-11-2,small molecule
+DB01250,15722-48-2,small molecule
+DB01254,302962-49-8,small molecule
+DB01255,608137-32-2,small molecule
+DB01257,219685-50-4,biotech
+DB01259,231277-92-2,small molecule
+DB01260,638-94-8,small molecule
+DB01261,486460-32-6,small molecule
+DB01262,2353-33-5,small molecule
+DB01263,171228-49-2,small molecule
+DB01264,206361-99-1,small molecule
+DB01267,144598-75-4,small molecule
+DB01268,557795-19-4,small molecule
+DB01269,339177-26-3,biotech
+DB01270,347396-82-1,biotech
+DB01271,50936-59-9,biotech
+DB01273,249296-44-4,small molecule
+DB01275,86-54-4,small molecule
+DB01276,141758-74-9,biotech
+DB01280,121032-29-9,small molecule
+DB01281,332348-12-6,biotech
+DB01284,16960-16-0,small molecule
+DB01285,12427-33-7,biotech
+DB01294,14882-18-9,small molecule
+DB01295,59170-23-9,small molecule
+DB01296,3416-24-8,small molecule
+DB01306,116094-23-6,biotech
+DB01307,169148-63-4,biotech
+DB01309,207748-29-6,biotech
+DB01323,84082-80-4,biotech
+DB01327,25953-19-9,small molecule
+DB01340,88768-40-5,small molecule
+DB01356,7439-93-2,small molecule
+DB01362,66108-95-0,small molecule
+DB01370,7429-90-5,small molecule
+DB01373,7440-70-2,small molecule
+DB01377,1309-48-4,small molecule
+DB01380,50-04-4,small molecule
+DB01390,144-55-8,small molecule
+DB01393,41859-67-0,small molecule
+DB01394,64-86-8,small molecule
+DB01395,67392-87-4,small molecule
+DB01403,60-99-1,small molecule
+DB01406,17230-88-5,small molecule
+DB01409,186691-13-4,small molecule
+DB01410,126544-47-6,small molecule
+DB01413,88040-23-7,small molecule
+DB01416,80210-62-4,small molecule
+DB01418,152-72-7,small molecule
+DB01421,7542-37-2,small molecule
+DB01432,11041-12-6,small molecule
+DB01436,41294-56-8,small molecule
+DB01438,94-78-0,small molecule
+DB01440,591-81-1,small molecule
+DB01452,561-27-3,small molecule
+DB01488,61-50-7,small molecule
+DB01509,4764-17-4,small molecule
+DB01558,1812-30-2,small molecule
+DB01576,51-64-9,small molecule
+DB01577,537-46-2,small molecule
+DB01586,128-13-2,small molecule
+DB01590,159351-69-6,small molecule
+DB01591,242478-37-1,small molecule
+DB01592,7439-89-6,small molecule
+DB01593,7440-66-6,small molecule
+DB01595,146-22-5,small molecule
+DB01597,82009-34-5,small molecule
+DB01603,61-32-5,small molecule
+DB01609,201530-41-8,small molecule
+DB01610,175865-60-8,small molecule
+DB01611,118-42-3,small molecule
+DB01620,86-21-5,small molecule
+DB01624,53772-83-1,small molecule
+DB01628,202409-33-4,small molecule
+DB01656,162401-32-3,small molecule
+DB01708,53-43-0,small molecule
+DB01744,464-49-3,small molecule
+DB01775,96-26-4,small molecule
+DB01839,57-55-6,small molecule
+DB01914,50-99-7,small molecule
+DB01992,85-61-0,small molecule
+DB02065,,small molecule
+DB02145,71-36-3,small molecule
+DB02176,,small molecule
+DB02300,112965-21-6,small molecule
+DB02325,67-63-0,small molecule
+DB02362,150-13-0,small molecule
+DB02377,73-40-5,small molecule
+DB02513,89-83-8,small molecule
+DB02546,149647-78-9,small molecule
+DB02576,78-96-6,small molecule
+DB02667,15713-12-9,small molecule
+DB02703,6990-06-3,small molecule
+DB02938,111-14-8,small molecule
+DB02959,4350-09-8,small molecule
+DB02968,,small molecule
+DB02981,,small molecule
+DB03107,107-95-9,small molecule
+DB03128,51-84-3,small molecule
+DB03166,64-19-7,small molecule
+DB03255,108-95-2,small molecule
+DB03256,73951-54-9,small molecule
+DB03336,,small molecule
+DB03419,66-22-8,small molecule
+DB03550,58678-43-6,small molecule
+DB03634,,small molecule
+DB03754,77-86-1,small molecule
+DB03904,57-13-6,small molecule
+DB03995,7585-39-9,small molecule
+DB04173,,small molecule
+DB04272,77-92-9,small molecule
+DB04339,638-23-3,small molecule
+DB04398,50-21-5,small molecule
+DB04439,,small molecule
+DB04465,63-42-3,small molecule
+DB04540,57-88-5,small molecule
+DB04573,50-27-1,small molecule
+DB04665,91-64-5,small molecule
+DB04703,520-26-3,small molecule
+DB04794,60628-96-8,small molecule
+DB04824,77-09-8,small molecule
+DB04835,376348-65-1,small molecule
+DB04837,791-35-5,small molecule
+DB04839,427-51-0,small molecule
+DB04841,52468-60-7,small molecule
+DB04849,288383-20-0,small molecule
+DB04854,144060-53-7,small molecule
+DB04861,118457-14-0,small molecule
+DB04868,641571-10-0,small molecule
+DB04908,167933-07-5,small molecule
+DB04911,171099-57-3,small molecule
+DB04918,209467-52-7,small molecule
+DB04930,52645-53-1,small molecule
+DB04932,83712-60-1,biotech
+DB04951,53179-13-8,small molecule
+DB05018,108147-54-2,small molecule
+DB05039,312753-06-3,small molecule
+DB05109,114899-77-3,small molecule
+DB05219,906673-24-3,small molecule
+DB05239,934660-93-2,small molecule
+DB05258,,biotech
+DB05259,28704-27-0,biotech
+DB05271,99755-59-6,small molecule
+DB05311,460738-38-9,biotech
+DB05332,267639-76-9,biotech
+DB05351,138530-94-6,small molecule
+DB05368,,biotech
+DB05381,51-45-6,small molecule
+DB05382,7553-56-2,small molecule
+DB05441,,biotech
+DB05481,,biotech
+DB05521,402957-28-2,small molecule
+DB05541,357336-20-0,small molecule
+DB05578,947687-13-0,biotech
+DB05676,608141-41-9,small molecule
+DB05679,815610-63-0,biotech
+DB05732,183133-72-4,small molecule
+DB05812,154229-19-3,small molecule
+DB05829,9002-64-6,biotech
+DB05889,635715-01-4,biotech
+DB05990,459789-99-2,small molecule
+DB06016,839712-12-8,small molecule
+DB06043,1024603-93-7,biotech
+DB06081,915810-67-2,biotech
+DB06119,913088-80-9,small molecule
+DB06151,616-91-1,small molecule
+DB06153,15574-96-6,small molecule
+DB06168,914613-48-2,biotech
+DB06186,477202-00-9,biotech
+DB06196,130308-48-4,biotech
+DB06204,175591-23-8,small molecule
+DB06206,343306-71-8,small molecule
+DB06207,160970-54-7,small molecule
+DB06209,150322-43-3,small molecule
+DB06210,496775-61-2,small molecule
+DB06212,150683-30-0,small molecule
+DB06216,65576-45-6,small molecule
+DB06218,175481-36-4,small molecule
+DB06228,366789-02-8,small molecule
+DB06234,176161-24-3,small molecule
+DB06243,70052-12-9,small molecule
+DB06273,375823-41-9,biotech
+DB06282,130018-77-8,small molecule
+DB06285,52232-67-4,biotech
+DB06287,162635-04-3,small molecule
+DB06288,71675-85-9,small molecule
+DB06290,923604-59-5,small molecule
+DB06292,461432-26-8,small molecule
+DB06335,361442-04-8,small molecule
+DB06349,639520-46-0,small molecule
+DB06366,380610-27-5,biotech
+DB06401,198481-32-2,small molecule
+DB06403,177036-94-1,small molecule
+DB06404,,biotech
+DB06470,533-45-9,small molecule
+DB06480,179474-81-8,small molecule
+DB06589,444731-52-6,small molecule
+DB06590,229016-73-3,small molecule
+DB06595,120685-11-2,small molecule
+DB06602,241473-69-8,biotech
+DB06605,503612-47-3,small molecule
+DB06612,196078-29-2,biotech
+DB06616,380843-75-4,small molecule
+DB06626,319460-85-0,small molecule
+DB06636,742049-41-8,small molecule
+DB06637,504-24-5,small molecule
+DB06643,615258-40-7,biotech
+DB06650,679818-59-8,biotech
+DB06655,204656-20-2,biotech
+DB06663,396091-73-9,small molecule
+DB06674,476181-74-5,biotech
+DB06680,199396-76-4,small molecule
+DB06684,163521-12-8,small molecule
+DB06690,10024-97-2,small molecule
+DB06692,9087-70-1,biotech
+DB06694,526-36-3,small molecule
+DB06695,211915-06-9,small molecule
+DB06698,5638-76-6,small molecule
+DB06699,214766-78-6,small molecule
+DB06700,93413-62-8,small molecule
+DB06702,286930-02-7,small molecule
+DB06703,770691-21-9,small molecule
+DB06704,80663-95-2,small molecule
+DB06711,835-31-4,small molecule
+DB06713,53016-31-2,small molecule
+DB06720,884604-91-5,biotech
+DB06723,21645-51-2,small molecule
+DB06724,471-34-1,small molecule
+DB06735,15690-57-0,small molecule
+DB06742,18683-91-5,small molecule
+DB06756,107-43-7,small molecule
+DB06764,84-22-0,small molecule
+DB06769,16506-27-7,small molecule
+DB06770,100-51-6,small molecule
+DB06772,183133-96-2,small molecule
+DB06774,404-86-4,small molecule
+DB06779,9005-49-6,small molecule
+DB06781,23674-86-4,small molecule
+DB06782,59-52-9,small molecule
+DB06785,124904-93-4,small molecule
+DB06791,108736-35-2,small molecule
+DB06795,138-39-6,small molecule
+DB06802,78281-72-8,small molecule
+DB06804,26027-38-3,small molecule
+DB06812,25655-41-8,small molecule
+DB06815,1121-31-9,small molecule
+DB06817,518048-05-0,small molecule
+DB06822,9041-08-1,small molecule
+DB06825,57773-63-4,small molecule
+DB07402,13539-59-8,small molecule
+DB07668,125769-41-7,small molecule
+DB08604,3380-34-5,small molecule
+DB08815,367514-87-2,small molecule
+DB08816,274693-27-5,small molecule
+DB08818,9004-61-9,small molecule
+DB08820,873054-44-5,small molecule
+DB08822,863031-21-4,small molecule
+DB08826,30652-11-0,small molecule
+DB08827,182431-12-5,small molecule
+DB08828,879085-55-9,small molecule
+DB08864,500287-72-9,small molecule
+DB08865,877399-52-5,small molecule
+DB08867,159811-51-5,small molecule
+DB08868,162359-55-9,small molecule
+DB08870,914088-09-8,biotech
+DB08871,253128-41-5,small molecule
+DB08873,394730-60-0,small molecule
+DB08874,873857-62-6,small molecule
+DB08875,849217-68-1,small molecule
+DB08876,37228-64-1,biotech
+DB08877,941678-49-5,small molecule
+DB08879,356547-88-1,biotech
+DB08880,163451-81-8,small molecule
+DB08881,918504-65-1,small molecule
+DB08882,668270-12-0,small molecule
+DB08883,380917-97-5,small molecule
+DB08884,135326-11-3,small molecule
+DB08885,862111-32-8,biotech
+DB08886,1349719-22-7,biotech
+DB08887,86227-47-6,small molecule
+DB08889,868540-17-4,small molecule
+DB08893,223673-61-8,small molecule
+DB08895,477600-75-2,small molecule
+DB08896,755037-03-7,small molecule
+DB08897,727649-81-2,small molecule
+DB08898,9074-87-7,biotech
+DB08899,915087-33-1,small molecule
+DB08901,943319-70-8,small molecule
+DB08904,428863-50-7,biotech
+DB08906,397864-44-7,small molecule
+DB08907,842133-18-0,small molecule
+DB08908,624-49-7,small molecule
+DB08909,611168-24-2,small molecule
+DB08910,19171-19-8,small molecule
+DB08911,871700-17-3,small molecule
+DB08912,1195765-45-7,small molecule
+DB08913,444811-40-9,small molecule
+DB08916,850140-72-6,small molecule
+DB08917,9007-72-1,small molecule
+DB08918,96847-54-0,small molecule
+DB08930,1051375-16-6,small molecule
+DB08931,625115-55-1,small molecule
+DB08932,441798-33-0,small molecule
+DB08934,1190307-88-0,small molecule
+DB08935,949142-50-1,biotech
+DB08936,82-93-9,small molecule
+DB08947,60166-93-0,small molecule
+DB08992,64840-90-0,small molecule
+DB09020,603-50-9,small molecule
+DB09029,1229022-83-6,biotech
+DB09033,943609-66-3,biotech
+DB09035,946414-94-4,biotech
+DB09037,1374853-91-4,biotech
+DB09038,864070-44-0,small molecule
+DB09040,164650-44-6,small molecule
+DB09045,923950-08-7,biotech
+DB09048,290297-26-6,small molecule
+DB09049,854601-70-0,small molecule
+DB09051,9025-60-9,biotech
+DB09052,853426-35-4,biotech
+DB09053,936563-96-1,small molecule
+DB09061,13956-29-1,small molecule
+DB09063,1032900-25-6,small molecule
+DB09064,52214-84-3,small molecule
+DB09065,1004316-88-4,small molecule
+DB09066,195962-23-3,biotech
+DB09068,508233-74-7,small molecule
+DB09070,5630-53-5,small molecule
+DB09073,571190-30-2,small molecule
+DB09074,763113-22-0,small molecule
+DB09075,480449-70-5,small molecule
+DB09076,869185-19-3,small molecule
+DB09077,1363687-32-4,biotech
+DB09078,417716-92-8,small molecule
+DB09079,656247-17-5,small molecule
+DB09082,503068-34-6,small molecule
+DB09083,155974-00-8,small molecule
+DB09084,642-72-8,small molecule
+DB09085,94-24-6,small molecule
+DB09089,39133-31-8,small molecule
+DB09090,59995-65-2,small molecule
+DB09096,94-36-0,small molecule
+DB09099,38916-34-6,small molecule
+DB09100,,biotech
+DB09102,1009119-64-5,small molecule
+DB09104,1309-42-8,small molecule
+DB09105,1174277-80-5,biotech
+DB09107,677324-53-7,biotech
+DB09108,1219013-68-9,biotech
+DB09119,236395-14-5,small molecule
+DB09122,1211327-92-2,biotech
+DB09123,65928-58-7,small molecule
+DB09125,866-84-2,small molecule
+DB09126,9002-61-3,biotech
+DB09128,913611-97-9,small molecule
+DB09130,7440-50-8,small molecule
+DB09134,87771-40-2,small molecule
+DB09140,7782-44-7,small molecule
+DB09143,956697-53-3,small molecule
+DB09145,7732-18-5,small molecule
+DB09146,8047-67-4,small molecule
+DB09153,7647-14-5,small molecule
+DB09154,68-04-2,small molecule
+DB09156,73334-07-3,small molecule
+DB09161,109581-73-9,small molecule
+DB09166,40054-69-1,small molecule
+DB09217,189954-96-9,small molecule
+DB09218,17737-65-4,small molecule
+DB09220,65141-46-0,small molecule
+DB09222,9001-32-5,biotech
+DB09263,1260643-52-4,small molecule
+DB09268,10040-34-3,small molecule
+DB09270,303-98-0,small molecule
+DB09272,864821-90-9,small molecule
+DB09278,64365-11-3,small molecule
+DB09282,25717-80-0,small molecule
+DB09285,65847-85-0,small molecule
+DB09287,25322-68-3,small molecule
+DB09292,149709-62-6,small molecule
+DB09299,379270-37-8,small molecule
+DB09300,7182-53-8,small molecule
+DB09302,1245916-14-6,biotech
+DB09303,1256937-27-5,biotech
+DB09312,,biotech
+DB09320,54-35-3,small molecule
+DB09325,7681-49-4,small molecule
+DB09329,1628187-15-4,biotech
+DB09330,1421373-65-0,small molecule
+DB09331,945721-28-8,biotech
+DB09335,146961-76-4,small molecule
+DB09345,140-65-8,small molecule
+DB09353,10544-50-0,small molecule
+DB09393,65072-01-7,small molecule
+DB09395,127-09-3,small molecule
+DB09407,7786-30-3,small molecule
+DB09422,8001-22-7,biotech
+DB09449,7558-80-7,small molecule
+DB09462,56-81-5,small molecule
+DB09481,546-93-0,small molecule
+DB09488,87848-99-5,small molecule
+DB09493,,biotech
+DB09512,8050-81-5,small molecule
+DB09517,34089-81-1,small molecule
+DB09526,123-31-9,small molecule
+DB09532,108153-74-8,biotech
+DB09543,119-36-8,small molecule
+DB09564,844439-96-9,biotech
+DB09570,1072833-77-2,small molecule
+DB10062,,biotech
+DB10076,,biotech
+DB10283,,biotech
+DB10299,,biotech
+DB10300,,biotech
+DB10310,,biotech
+DB10317,,biotech
+DB10318,,biotech
+DB10319,,biotech
+DB10326,,biotech
+DB10342,,biotech
+DB10343,,biotech
+DB10351,,biotech
+DB10357,,biotech
+DB10370,,biotech
+DB10394,,biotech
+DB10400,,biotech
+DB10415,,biotech
+DB10459,,biotech
+DB10494,,biotech
+DB10499,,biotech
+DB10518,,biotech
+DB10523,,biotech
+DB10532,8008-99-9,biotech
+DB10533,,biotech
+DB10534,,biotech
+DB10546,,biotech
+DB10549,,biotech
+DB10563,,biotech
+DB10571,,biotech
+DB10583,,biotech
+DB10584,308079-75-6,biotech
+DB10609,,biotech
+DB10621,,biotech
+DB10631,,biotech
+DB10632,,biotech
+DB10633,,biotech
+DB10639,,biotech
+DB10710,8037-19-2,biotech
+DB10767,,biotech
+DB10787,,biotech
+DB10795,,biotech
+DB10803,,biotech
+DB10982,,biotech
+DB10984,,biotech
+DB10989,,biotech
+DB11004,,biotech
+DB11017,,biotech
+DB11050,,biotech
+DB11057,8042-47-5,small molecule
+DB11058,8009-03-8,small molecule
+DB11059,9000-11-7,small molecule
+DB11061,9003-39-8,small molecule
+DB11067,,small molecule
+DB11073,7773-52-6,small molecule
+DB11074,63148-62-9,small molecule
+DB11075,9004-65-3,small molecule
+DB11077,25322-68-3,small molecule
+DB11079,2174-16-5,small molecule
+DB11082,8007-45-2,small molecule
+DB11089,10041-19-7,small molecule
+DB11091,7722-84-1,small molecule
+DB11092,7783-47-3,small molecule
+DB11094,1406-16-2,small molecule
+DB11097,8063-16-9,biotech
+DB11098,298-14-6,small molecule
+DB11100,97-59-6,small molecule
+DB11104,2551-62-4,small molecule
+DB11105,,small molecule
+DB11110,3344-18-1,small molecule
+DB11112,8006-54-0,small molecule
+DB11117,112-38-9,small molecule
+DB11118,7664-41-7,small molecule
+DB11124,329-65-7,small molecule
+DB11126,299-28-5,small molecule
+DB11130,8008-60-4,small molecule
+DB11132,7631-86-9,small molecule
+DB11133,329042-31-1,small molecule
+DB11156,15686-83-6,small molecule
+DB11158,9000-69-5,biotech
+DB11168,70753-61-6,small molecule
+DB11181,87-00-3,small molecule
+DB11189,14783-68-7,small molecule
+DB11191,13870-90-1,small molecule
+DB11242,9000-70-8,small molecule
+DB11276,8000-26-8,biotech
+DB11286,,biotech
+DB11311,9001-26-7,biotech
+DB11312,,biotech
+DB11321,8001-69-2,small molecule
+DB11325,129311-52-0,biotech
+DB11326,10043-35-3,small molecule
+DB11329,246538-76-1,small molecule
+DB11348,10103-46-5,small molecule
+DB11358,308064-97-3,biotech
+DB11362,475086-01-2,small molecule
+DB11363,1256580-46-7,small molecule
+DB11365,517-43-1,small molecule
+DB11395,169590-41-4,small molecule
+DB11400,117704-25-3,small molecule
+DB11404,93106-60-6,small molecule
+DB11405,123997-26-2,small molecule
+DB11410,43210-67-9,small molecule
+DB11431,113507-06-5,small molecule
+DB11447,92-84-2,small molecule
+DB11473,52-68-6,small molecule
+DB11563,1276027-63-4,biotech
+DB11569,1143503-69-8,biotech
+DB11580,1803171-55-2,biotech
+DB11581,1257044-40-8,small molecule
+DB11588,630-08-0,small molecule
+DB11591,202189-78-4,small molecule
+DB11595,1380723-44-3,biotech
+DB11597,,biotech
+DB11601,92129-86-7,biotech
+DB11603,,biotech
+DB11607,1270012-79-7,biotech
+DB11608,1270012-74-2,biotech
+DB11611,1025967-78-5,small molecule
+DB11614,158876-82-5,small molecule
+DB11627,,biotech
+DB11640,54-96-6,small molecule
+DB11642,362665-56-3,small molecule
+DB11644,594839-88-0,small molecule
+DB11652,937263-43-9,small molecule
+DB11660,860005-21-6,small molecule
+DB11664,520-52-5,small molecule
+DB11677,620-67-7,small molecule
+DB11689,606143-52-6,small molecule
+DB11700,920014-72-8,small molecule
+DB11703,1420477-60-6,small molecule
+DB11712,1152311-62-0,small molecule
+DB11714,1428935-60-7,biotech
+DB11718,1269440-17-6,small molecule
+DB11730,1211441-98-3,small molecule
+DB11742,90729-43-4,small molecule
+DB11750,25122-41-2,small molecule
+DB11751,1051375-10-0,small molecule
+DB11753,6998-60-3,small molecule
+DB11761,1234423-95-0,small molecule
+DB11763,1056634-68-4,small molecule
+DB11767,1189541-98-7,biotech
+DB11771,745013-59-6,biotech
+DB11776,1174395-19-7,biotech
+DB11793,1038915-60-4,small molecule
+DB11808,801283-95-4,small molecule
+DB11817,1187594-09-7,small molecule
+DB11823,33643-46-8,small molecule
+DB11828,698387-09-6,small molecule
+DB11834,1350289-85-8,biotech
+DB11846,60-27-5,small molecule
+DB11856,1322627-61-1,biotech
+DB11866,909395-70-6,biotech
+DB11901,956104-40-8,small molecule
+DB11914,953400-68-5,biotech
+DB11921,14484-47-0,small molecule
+DB11942,1393477-72-9,small molecule
+DB11945,1537032-82-8,biotech
+DB11951,1369764-02-2,small molecule
+DB11967,606143-89-9,small molecule
+DB11976,1326232-46-5,biotech
+DB11978,1095173-27-5,small molecule
+DB11979,834153-87-6,small molecule
+DB11980,1333-86-4,small molecule
+DB11986,1108743-60-7,small molecule
+DB11988,637334-45-3,biotech
+DB11994,13739-02-1,small molecule
+DB11995,570406-98-3,small molecule
+DB12001,1231929-97-7,small molecule
+DB12010,901119-35-5,small molecule
+DB12015,1217486-61-7,small molecule
+DB12023,1044511-01-4,biotech
+DB12025,38748-32-2,small molecule
+DB12091,7440-54-2,small molecule
+DB12095,1033805-22-9,small molecule
+DB12130,1454846-35-5,small molecule
+DB12141,1254053-43-4,small molecule
+DB12159,1190264-60-8,biotech
+DB12169,1044515-88-9,biotech
+DB12208,1370654-58-2,small molecule
+DB12218,1143532-39-1,small molecule
+DB12240,1313206-42-6,biotech
+DB12243,89-25-8,small molecule
+DB12257,7440-06-4,small molecule
+DB12266,958646-17-8,small molecule
+DB12267,1197953-54-0,small molecule
+DB12278,60569-19-9,small molecule
+DB12281,1373715-00-4,biotech
+DB12301,1338225-97-0,small molecule
+DB12371,1230487-00-9,small molecule
+DB12445,175033-36-0,small molecule
+DB12499,19608-29-8,small molecule
+DB12500,936091-26-8,small molecule
+DB12513,1474034-05-3,small molecule
+DB12553,807-38-5,small molecule
+DB12597,1492952-76-7,small molecule
+DB12612,1306760-87-1,small molecule
+DB12768,,biotech
+DB12789,551-11-1,small molecule
+DB12867,2062-84-2,small molecule
+DB12893,1491917-83-9,biotech
+DB12907,3458-28-4,small molecule
+DB12917,1418205-77-2,biotech
+DB12941,1297538-32-9,small molecule
+DB12950,1613273-96-3,biotech
+DB13007,1346452-25-2,biotech
+DB13075,2124-57-4,small molecule
+DB13132,63968-64-9,small molecule
+DB13133,109319-16-6,biotech
+DB13139,34391-04-3,small molecule
+DB13147,9001-62-1,biotech
+DB13161,1258984-36-9,small molecule
+DB13170,467426-54-6,small molecule
+DB13173,151662-36-1,biotech
+DB13179,2751-09-9,small molecule
+DB13192,,biotech
+DB13213,653-03-2,small molecule
+DB13217,18046-21-4,small molecule
+DB13231,814-80-2,small molecule
+DB13234,1421-14-3,small molecule
+DB13256,2058-52-8,small molecule
+DB13260,12650-88-3,biotech
+DB13337,147-55-7,small molecule
+DB13352,108-01-0,small molecule
+DB13373,65589-70-0,small molecule
+DB13423,1309-33-7,small molecule
+DB13588,31329-57-4,small molecule
+DB13657,5003-48-5,small molecule
+DB13691,5511-98-8,small molecule
+DB13700,9012-00-4,small molecule
+DB13761,9031-11-2,biotech
+DB13792,636-54-4,small molecule
+DB13853,532-11-6,small molecule
+DB13867,90566-53-3,small molecule
+DB13874,1446502-11-9,small molecule
+DB13879,1365970-03-1,small molecule
+DB13881,1823078-37-0,biotech
+DB13886,339086-15-6,biotech
+DB13904,,biotech
+DB13910,60364-28-5,small molecule
+DB13915,,biotech
+DB13919,139481-59-7,small molecule
+DB13923,1610943-06-0,biotech
+DB13924,,biotech
+DB13928,910463-68-2,biotech
+DB13932,1646819-03-5,biotech
+DB13944,315-37-7,small molecule
+DB13961,,biotech
+DB13968,,biotech
+DB13982,14265-75-9,small molecule
+DB13985,437608-50-9,small molecule
+DB14004,1326244-10-3,biotech
+DB14007,67-43-6,small molecule
+DB14012,1610833-03-8,biotech
+DB14022,,biotech
+DB14028,1088-11-5,small molecule
+DB14039,1582205-90-0,biotech
+DB14040,1644539-04-7,biotech
+DB14041,1655501-53-3,biotech
+DB14042,1578199-75-3,biotech
+DB14090,67-71-0,small molecule
+DB14092,41325-63-7,small molecule
+DB14098,13408-78-1,small molecule
+DB14100,,biotech
+DB14112,,biotech
+DB14123,89-78-1,small molecule
+DB14126,147127-20-6,small molecule
+DB14154,7440-57-5,small molecule
+DB14160,7440-32-6,small molecule
+DB14164,,biotech
+DB14218,1033805-28-5,small molecule
+DB14222,,biotech
+DB14223,,biotech
+DB14234,,biotech
+DB14239,,biotech
+DB14240,,biotech
+DB14256,,biotech
+DB14258,,biotech
+DB14276,,biotech
+DB14278,,biotech
+DB14279,,biotech
+DB14317,,biotech
+DB14326,9000-02-6,biotech
+DB14332,,biotech
+DB14357,,biotech
+DB14375,65666-07-1,biotech
+DB14427,,biotech
+DB14473,9001-27-8,biotech
+DB14488,299-29-6,small molecule
+DB14491,141-01-5,small molecule
+DB14500,7440-09-7,small molecule
+DB14509,554-13-2,small molecule
+DB14510,15438-31-0,small molecule
+DB14512,83919-23-7,small molecule
+DB14513,7439-95-4,small molecule
+DB14522,14280-30-9,small molecule
+DB14539,50-03-3,small molecule
+DB14540,13609-67-1,small molecule
+DB14544,57524-89-7,small molecule
+DB14547,16887-00-6,small molecule
+DB14554,177943-88-3,small molecule
+DB14564,,biotech
+DB14568,1448347-49-6,small molecule
+DB14575,104746-04-5,small molecule
+DB14582,1420706-45-1,biotech
+DB14585,,biotech
+DB14597,1426055-14-2,biotech
+DB14646,125-10-0,small molecule
+DB14649,1177-87-3,small molecule
+DB14669,360-63-4,small molecule
+DB14678,3836-23-5,small molecule
+DB14681,53-06-5,small molecule
+DB14690,8007-08-7,biotech
+DB14694,,biotech
+DB14695,20344-49-4,small molecule
+DB14707,1801342-60-8,biotech
+DB14711,,biotech
+DB14713,1492984-65-2,biotech
+DB14723,1223403-58-4,small molecule
+DB14726,211914-51-1,small molecule
+DB14740,9001-54-1,biotech
+DB14745,,biotech
+DB14754,178429-62-4,small molecule
+DB14758,,biotech
+DB14761,1809249-37-3,small molecule
+DB14762,1612838-76-2,biotech
+DB14766,1206123-37-6,small molecule
+DB14785,1434048-34-6,small molecule
+DB14811,1461640-62-9,biotech
+DB14812,56645-65-9,biotech
+DB14836,68424-04-4,small molecule
+DB14840,1442472-39-0,small molecule
+DB14864,1531589-13-5,biotech
+DB14896,2097002-61-2,small molecule
+DB14901,1639324-58-5,biotech
+DB14910,1884201-71-1,biotech
+DB14921,1642288-47-8,small molecule
+DB14960,1663481-09-1,biotech
+DB14962,1826843-81-5,biotech
+DB14973,1622902-68-4,small molecule
+DB14999,74899-71-1,biotech
+DB15011,1346623-17-3,small molecule
+DB15035,1691249-45-2,small molecule
+DB15044,1422527-84-1,biotech
+DB15090,1572943-04-4,biotech
+DB15091,1310726-60-3,small molecule
+DB15102,1513857-77-6,small molecule
+DB15171,2023788-19-2,biotech
+DB15233,1703793-34-3,small molecule
+DB15270,1821402-21-4,biotech
+DB15274,,biotech
+DB15283,1874157-95-5,biotech
+DB15303,1607793-29-2,biotech
+DB15305,1825352-65-5,small molecule
+DB15328,1374248-77-7,small molecule
+DB15395,2408850-14-4,biotech
+DB15401,1903768-17-1,small molecule
+DB15463,1672668-24-4,small molecule
+DB15528,1922968-73-7,biotech
+DB15537,9000-20-8,biotech
+DB15540,,biotech
+DB15555,869-06-7,small molecule
+DB15566,52-21-1,small molecule
+DB15568,2326521-71-3,small molecule
+DB15569,2252403-56-6,small molecule
+DB15573,80-56-8,small molecule
+DB15576,118-61-6,small molecule
+DB15581,480-40-0,small molecule
+DB15588,77-52-1,small molecule
+DB15617,1345510-43-1,small molecule
+DB15626,2097104-58-8,biotech
+DB15627,2022215-59-2,biotech
+DB15648,1305-78-8,small molecule
+DB15654,,biotech
+DB15656,2420395-83-9,biotech
+DB15673,2189684-44-2,small molecule
+DB15680,,biotech
+DB15685,2152628-33-4,small molecule
+DB15696,2417899-77-3,biotech
+DB15699,,biotech
+DB15719,2050232-20-5,biotech
+DB15746,,biotech
+DB15759,13182-89-3,small molecule
+DB15762,1535963-91-7,biotech
+DB15766,2079108-44-2,biotech
+DB15810,,biotech
+DB15822,2097132-94-8,small molecule
+DB15823,68333-16-4,biotech
+DB15857,,biotech
+DB15860,,biotech
+DB15874,,biotech
+DB15889,,biotech
+DB15935,1834610-13-7,biotech
+DB15936,,biotech
+DB15937,,biotech
+DB15974,15283-45-1,small molecule
+DB15982,1809010-50-1,small molecule
+DB16007,1417412-83-9,biotech
+DB16098,1374248-81-3,small molecule
+DB16165,1050477-31-0,small molecule
+DB16199,1637600-16-8,biotech
+DB16200,1644670-37-0,small molecule
+DB16225,2169232-81-7,biotech
+DB16226,716313-53-0,small molecule
+DB16258,1989556-22-0,biotech
+DB16343,1383816-29-2,small molecule
+DB16363,,biotech
+DB16371,2229047-91-8,biotech
+DB16394,2420564-02-7,biotech
+DB16520,,biotech
+DB16550,,biotech
+DB16559,8046-97-7,biotech
+DB16592,,biotech
+DB16596,,biotech
+DB16604,9001-31-4,biotech
+DB16650,1609392-27-9,small molecule
+DB16655,2119595-80-9,biotech
+DB16672,2134641-34-0,biotech
+DB16678,2226212-40-2,biotech
+DB16691,2628280-40-8,small molecule
+DB16693,1188379-43-2,biotech
+DB16694,2019171-69-6,biotech
+DB16695,2171511-58-1,biotech
+DB16699,1867157-35-4,biotech
+DB16703,911417-87-3,small molecule
+DB16711,,biotech
+DB16714,,biotech
+DB16778,1703749-62-5,biotech
+DB17090,2763208-92-8,biotech
+DB17097,1644545-52-7,small molecule
+DB17244,,biotech
+DB17256,2307488-83-9,biotech
+DB17289,74-79-3,small molecule
+DB17447,2408319-25-3,biotech
+DB17753,,biotech
+DB17762,,biotech
+DB17813,,biotech
+DB17831,2241888-62-8,biotech
+DB17913,,biotech
+DB17966,,biotech
+DB18001,503621-56-5,biotech
+DB18050,91-22-5,small molecule
+DB18111,1868138-66-2,small molecule
+DB18228,2887554-49-4,biotech
+DB18369,,biotech
+DB18598,,biotech
+DB18665,66-97-7,small molecule
+DB18819,353-09-3,small molecule
+DB18912,78854-41-8,small molecule
+DB19088,2064121-65-7,small molecule
+DB19131,1848266-71-6,biotech
+DB19171,96702-03-3,small molecule
+DB19173,17465-86-0,small molecule
+DB19197,1905452-78-9,biotech
+DB19246,68038-65-3,biotech
+DB19279,106362-32-7,small molecule
+DB19357,138-52-3,small molecule
+DB19378,3562-63-8,small molecule
+DB19413,,biotech
+DB19415,,biotech
+DB19453,138660-99-8,biotech
